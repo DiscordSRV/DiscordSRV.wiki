@@ -1,1 +1,132 @@
-Welcome to the DiscordSRV wiki!
+![DiscordSRV](https://camo.githubusercontent.com/9cc1efdcac8dbb65b27fce0fd960e9bb306484d3/687474703a2f2f692e696d6775722e636f6d2f56544a746c6c692e706e67)
+
+# DiscordSRV
+**The most powerful, configurable, open-source Discord bridge plugin out there.**
+
+![Discord-icon](https://androkai.net/bilder/discord_favicon.ico) [DiscordSRV's Discord channel](https://discord.gg/0kyJX9eYcsFcdzPa) - come here for quick support and to tell us feature requests  
+![Jenkins-icon](https://androkai.net/bilder/jenkins_favicon.ico) [Build server](http://scarsz.tech:8080/job/DiscordSRV/) - get the absolute latest builds (or old ones) here  
+![BukkitDev-icon](https://androkai.net/bilder/bukkitdev_favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/bukkit-plugins/discordsrv/) - projectpage on dev.bukkit.org  
+![SpigotMC-icon](https://androkai.net/bilder/spigotmc_favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - projectpage on spigotmc.org
+
+_All versions of DiscordSRV support Craftbukkit/Spigot up from Minecraft 1.7.9_
+
+## Features
+- Bridge Minecraft and Discord chats
+- Console-channel - manage your server from everywhere
+- Highly customize-able
+- Support for popular chat-plugins (EssentialsChat, HeroChat, LegendChat, VentureChat, MChat, ...)
+- Support for popular vanish-plugins (Essentials, VanishNoPacket, SuperVanish, PremiumVanish)
+
+## Intended usage
+Using this plugin, you are able to give players the ability to chat in-game to chat with players on your Discord server as well as having people on the Discord server be able to chat with people in the server- this is useful for the situation of someone not being at their computer and being able to talk in-game.
+
+As well as that, this plugin also has a remote console feature. You can designate a text channel for the plugin to listen on where messages sent to that channel are run as commands by the server console. You should restrict sending this channel to a developer or high ranking role only. Due to how Discord's permissions work, though, you can have some server roles being able to see the console, yet not being able to send messages in that channel, thus creating a read-only console for trusted staff members.
+
+Both the chat and console link are togglable through the configuration file. Some, but not all, options can be refreshed with /discordsrv reload, by an op. VanishNoPacket permissions like silent join/quit, fake join/quit, and join without announce are checked when sending player join messages in the chat channel.
+
+## Installation
+- Create a new application at https://discordapp.com/developers/applications/me/create
+- On the application's page, click "Create a Bot User" and confirm
+- Install the plugin, run & stop the server, then open the configuration file
+- Paste in the token from the application page to the config
+- Go to https://discordapp.com/oauth2/authorize?scope=bot&client_id=1234567890, replacing the client_id value with your application's client ID and authorize the bot to your server
+- In the channels.json file, input your global chat channel's ID under "global"  
+If you use a chat-plugin with channel-support like HeroChat, LegendChat or VentureChat you can set up more channels here with their linked Discord-channels.  
+For reference, to obtain a channel ID, go to the cog on the bottom left of Discord, go to the appearences tab, enable developer mode. From there you can right click a guild, channel, user or role and there will be a "Copy ID" option
+- Optionally add a console channel's ID in the main config.yml
+- Run through all the config's options, you'll be surprised with how many features this plugin has
+- Have fun!
+
+## Commands
+`/discord`  
+Get a full list of DiscordSRV's commands you're allowed to use.
+
+`/discord toggle`  
+`/discord subscribe`  
+`/discord unsubscribe`  
+Enable/disable receiving messages from Discord for yourself.
+
+`/discord bcast <message>` - AdminCommand  
+Send a message from console to your Discord-server's global-channel.
+
+`/discord setpicture <url>` - AdminCommand  
+Set the avatar for the bot within Discord.
+
+`/discord reload` - AdminCommand  
+Reload the plugin - Keep in mind that some changes need a restart!
+
+`/discord debug` - AdminCommand  
+This sends information for debugging to hastebin.com and returns you a link. If you need help with debugging visit us on [Discord](https://discord.gg/0kyJX9eYcsFcdzPa) and send us the link.
+
+## Permissions
+`discordsrv.chat`  
+Allows people to have their chat sent to Discord. Go figure. Given by default, only exists so you can negate this permission from people/groups.
+
+`OP`  
+All the admin commands for DiscordSRV require you to be an OP.
+
+`vanish.fakeannounce`  
+If you're using a vanish-plugin this permission is needed to fake join/quit messages.
+
+`vanish.silentjoin`  
+`vanish.silentquit`  
+`vanish.joinwithoutannounce`  
+If you have VanishNoPacket installed DiscordSRV checks for this permissions to hide join/quit messages.
+
+`essentials.silentjoin`  
+`essentials.silentquit`  
+If you have Essentials installed DiscordSRV checks for this permissions to hide join/quit messages.
+
+## FAQ
+### How do I fix the error "Unsupported major.minor version 52.0?"
+Update the server's Java JRE version to `Java 8` or contact your server provider and ask for an upgrade.
+
+### I reloaded the plugin/server and now it won't work.
+Restart your server.
+
+### When I join/quit my server, a message isn't sent in the chat channel for me. What gives?
+You have one of VanishNoPacket's/Essentials' permissions to join/quit silently. To disallow this, give yourself or the group one of the following permissions depending on what you want to allow.
+```
+groups:
+  Owner:
+    permissions:
+    - -vanish.silentjoin
+    - -vanish.silentquit
+    - -vanish.joinwithoutannounce
+    - -essentials.silentjoin
+    - -essentials.silentquit
+    - '*' <-- every other "positive" permission like this one must be AFTER the negated ones
+```
+
+### My console is spamming "waiting 1 ms"- how do I turn that off?
+Open the config and change the `RateLimitSleepVerbose` option to `false`
+
+## Donations
+First off, thank you from the bottom of my heart for the pizza. If you would like to donate, please send it as friends/family through PayPal to truescarsz@gmail.com - in the note put your Discord username and if you're in DiscordSRV's channel you'll be set as a donator and you'll receive some neat perks in the future. If you donated without the note, send me a PM on Discord and I'll manually check it.
+
+## Developers
+If you want to interface DiscordSRV with your plugin, you can do so by adding the Maven dependency or adding the plugin jar (DiscordSRV version 11.0+) to your project, extending `DiscordSRVListener`, then overriding the methods in it. For an example of this, see https://github.com/Scarsz/DiscordSRV-ApiTest. Be sure to add "DiscordSRV" to your plugin's plugin.yml depends or softdepends list.
+```
+<repository>
+    <id>Scarsz-Jenkins</id>
+    <url>http://scarsz.tech:8080/plugin/repository/everything/</url>
+</repository>
+
+...
+
+<dependency>
+    <groupId>com.scarsz.discordsrv</groupId>
+    <artifactId>DiscordSRV</artifactId>
+    <version>11.666</version>
+    <scope>provided</scope>
+</dependency>
+```
+
+## Data usage
+### Data collection
+Anything and everything shown at http://mcstats.org/plugin/DiscordSRV/view will be visible to the public with your server included in the statistics. This is only for statistics, no private information of your server is sent. If you don't want your server included in this, specify the config option `MetricsDisabled` and set it to `true` in the config.
+
+[![statistics](http://i.mcstats.org/DiscordSRV/Global+Statistics.borderless.png)](http://mcstats.org/plugin/DiscordSRV/view#Global+Statistics)
+
+### Update checking
+I have absolutely no clue why you would want to disable this, but if you do, set the `UpdateCheckDisabled` config option to `true`.
