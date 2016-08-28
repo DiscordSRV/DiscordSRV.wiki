@@ -5,8 +5,8 @@
 
 ![Discord-icon](https://androkai.net/bilder/discord_favicon.ico) [DiscordSRV's Discord channel](https://discord.gg/0kyJX9eYcsFcdzPa) - come here for quick support and to tell us feature requests  
 ![Jenkins-icon](https://androkai.net/bilder/jenkins_favicon.ico) [Build server](http://scarsz.tech:8080/job/DiscordSRV/) - get the absolute latest builds (or old ones) here  
-![BukkitDev-icon](https://androkai.net/bilder/bukkitdev_favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/bukkit-plugins/discordsrv/) - projectpage on dev.bukkit.org  
-![SpigotMC-icon](https://androkai.net/bilder/spigotmc_favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - projectpage on spigotmc.org
+![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/bukkit-plugins/discordsrv/) - project page on dev.bukkit.org  
+![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org
 
 _All versions of DiscordSRV support Craftbukkit/Spigot up from Minecraft 1.7.9_
 
