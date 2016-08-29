@@ -71,16 +71,16 @@ Open the Discord-server's settings by clicking on the 3 parallel lines right to 
 ![Open Submenu](https://androkai.net/bilder/discordsrv-docu/Step_10_Open_Server_Options.png)  
 ![Click on Server Settings](https://androkai.net/bilder/discordsrv-docu/Step_11_Open_Server_Settings.png)
 
-Go to the `Roles` tab and create a new role `Bot` or whatever you wish. Add the `Manage Channels` permission to the new role.
+Go to the `Roles` tab and create a new role `Bot`. Add the `Manage Channels` permission to the new role.
 
-_**For experienced users:** it is also possible to set up rights restricted to the used channels. The bot needs this permissions:_  
+![Click on Server Settings](https://androkai.net/bilder/discordsrv-docu/Step_12_Create_Bot_Role.png)
+
+_**For experienced users:** it is also possible to set up rights restricted to single channels. The bot needs this permissions:_  
 `Read Messages` - for chat from Discord to Minecraft  
 `Send Messages` - for chat from Minecraft to Discord, console-channel and some command-output  
 `Manage Channels` - for channel topic updater  
 `Embed Links` - for embedding ingame-posted links and some command-output  
 `Mention Everyone` - for mentioning if activated in config.yml
-
-![Click on Server Settings](https://androkai.net/bilder/discordsrv-docu/Step_12_Create_Bot_Role.png)
 
 [ToDo: Add instructions + pictures how to connect bot-role with bot-user]
 
