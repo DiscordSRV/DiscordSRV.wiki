@@ -82,7 +82,7 @@ _**For experienced users:** it is also possible to set up rights restricted to s
 `Embed Links` - for embedding ingame-posted links and some command-output  
 `Mention Everyone` - for mentioning if activated in config.yml
 
-[ToDo: Add instructions + pictures how to connect bot-role with bot-user]
+[ToDo: Add instructions + pictures about how to connect bot-role with bot-user]
 
 (Re)start your server.
 
