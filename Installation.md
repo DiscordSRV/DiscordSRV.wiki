@@ -26,13 +26,13 @@ Copy the `Client ID` from the application page.
 
 ![Copy applicationID](https://androkai.net/bilder/discordsrv-docu/Step_05_Get_Client_ID.png)
 
-Paste it at the end of the following link:  
+Paste it at the end of the following URL:  
 `https://discordapp.com/oauth2/authorize?scope=bot&client_id=`
 
 Then it should look like this one:  
 `https://discordapp.com/oauth2/authorize?scope=bot&client_id=219519994051035147`
 
-Open the link in your browser, select your server in the drop-down menu and click on `Authorize`
+Open the URL in your browser, select your server in the drop-down menu and click on `Authorize`
 
 ![Authorize the Bot](https://androkai.net/bilder/discordsrv-docu/Step_06_Authorize_Bot.png)
 
@@ -65,6 +65,10 @@ Copy the Channel ID of a second Discord-channel for use as console-channel and p
 ```
 DiscordConsoleChannelId: "219559838890459137"
 ```
+
+**Optionally:** Run `/discord setpicture <url>` to set the bot's avatar.
+
+***
 
 **You're done with installing DiscordSRV!**
 
