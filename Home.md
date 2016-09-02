@@ -39,6 +39,9 @@ For reference, to obtain a channel ID, go to the cog on the bottom left of Disco
 
 ## Commands
 `/discord`  
+Shows the message set for `DiscordCommandFormat` in `config.yml`
+
+`/discord help` or `/discord ?`  
 Get a full list of DiscordSRV's commands you're allowed to use.
 
 `/discord toggle`  
