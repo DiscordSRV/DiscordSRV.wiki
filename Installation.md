@@ -58,13 +58,30 @@ Paste the Channel ID into the `channels.json`
   }
 ]
 ```
-_If you use a chat-plugin with channel-support like HeroChat, LegendChat or VentureChat you can set up more channels here with their linked Discord-channels._
+_If you use a chat-plugin with channel-support like HeroChat, LegendChat or VentureChat you can set up more channels here with their linked Discord-channels. For example if you want to add an admin-channel it should look like this:_
+```
+[
+  {
+    "channelname":"global",
+    "channelid":"219559668236681216"
+  },
+  {
+    "channelname":"admin", 
+    "channelid":"221419146028646401"
+  }
+]
+```
+_Keep in mind that channelnames are case-sensitive!_
+
+***
 
 **Optionally:**
 Copy the Channel ID of a second Discord-channel for use as console-channel and paste it into `config.yml`
 ```
 DiscordConsoleChannelId: "219559838890459137"
 ```
+
+***
 
 Open the Discord-server's settings by clicking on the 3 parallel lines right to the servername in the top left corner within Discord and choose `Server Settings`
 
@@ -82,9 +99,11 @@ _**For experienced users:** it is also possible to set up rights restricted to s
 `Embed Links` - for embedding ingame-posted links and some command-output  
 `Mention Everyone` - for mentioning if activated in config.yml
 
+(Re)start your server.
+
 [ToDo: Add instructions + pictures about how to connect bot-role with bot-user]
 
-(Re)start your server.
+***
 
 **Optionally:** Run `/discord setpicture <url>` to set the bot's avatar.
 
