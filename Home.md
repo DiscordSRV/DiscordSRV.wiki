@@ -37,6 +37,7 @@ _If you wish for more detailed instructions visit the [Installation](https://git
 If you use a chat-plugin with channel-support like HeroChat, LegendChat or VentureChat you can set up more channels here with their linked Discord-channels.  
 _For reference, to obtain a channel ID, go to the cog on the bottom left of Discord, go to the appearences tab, enable developer mode. From there you can right click a guild, channel, user or role and there will be a "Copy ID" option_
 - Optionally add a console channel's ID in the main config.yml
+- Give your bot rights to read/write and manage channels
 - Run through all the config's options, you'll be surprised with how many features this plugin has
 - Have fun!
 
