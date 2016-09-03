@@ -25,6 +25,9 @@ As well as that, this plugin also has a remote console feature. You can designat
 Both the chat and console link are togglable through the configuration file. Some, but not all, options can be refreshed with /discordsrv reload, by an op. VanishNoPacket permissions like silent join/quit, fake join/quit, and join without announce are checked when sending player join messages in the chat channel.
 
 ## Installation
+
+_If you wish for more detailed instructions visit the [Installation](https://github.com/Scarsz/DiscordSRV/wiki/Installation)-page!_
+
 - Create a new application at https://discordapp.com/developers/applications/me/create
 - On the application's page, click "Create a Bot User" and confirm
 - Install the plugin, run & stop the server, then open the configuration file
