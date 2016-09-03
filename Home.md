@@ -69,7 +69,7 @@ This sends information for debugging to hastebin.com and returns you a link. If 
 Allows people to have their chat sent to Discord. Go figure. Given by default, only exists so you can negate this permission from people/groups.
 
 `OP`  
-All the admin commands for DiscordSRV require you to be an OP.
+All admin commands for DiscordSRV require you to be an OP.
 
 `vanish.fakeannounce`  
 If you're using a vanish-plugin this permission is needed to fake join/quit messages.
