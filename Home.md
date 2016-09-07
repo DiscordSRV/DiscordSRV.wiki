@@ -22,7 +22,7 @@ Using this plugin, you are able to give players the ability to chat in-game with
 
 As well as that, this plugin also has a remote console feature. You can designate a text channel for the plugin to listen on where messages sent to that channel are run as commands by the server console. You should restrict sending this channel to a developer or high ranking role only. Due to how Discord's permissions work, though, you can have some server roles being able to see the console, yet not being able to send messages in that channel, thus creating a read-only console for trusted staff members.
 
-Both the chat and console link are togglable through the configuration file. Some, but not all, options can be refreshed with `/discordsrv reload`, by an OP. VanishNoPacket's permissions like silent join/quit, fake join/quit, and join without announce are checked when sending player join messages in the chat channel.
+Both the chat and console link are togglable through the configuration file. Some, but not all, options can be refreshed with `/discord reload`, by an OP. VanishNoPacket's permissions like silent join/quit, fake join/quit, and join without announce are checked when sending player join messages in the chat channel.
 
 ## Installation
 
