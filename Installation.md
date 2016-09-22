@@ -58,7 +58,7 @@ Paste the Channel ID into the `channels.json`
   }
 ]
 ```
-_If you use a chat-plugin with channel-support like HeroChat, LegendChat or VentureChat you can set up more channels here with their linked Discord-channels. For example if you want to add an admin-channel it should look like this:_
+_If you use a chat-plugin with channel-support like HeroChat, LegendChat, VentureChat or LunaChat you can set up more channels here with their linked Discord-channels. For example if you want to add an admin-channel it should look like this:_
 ```
 [
   {
