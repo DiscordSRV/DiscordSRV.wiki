@@ -14,7 +14,7 @@ _All versions of DiscordSRV support Craftbukkit/Spigot up from Minecraft 1.7.9_
 - Bridge Minecraft and Discord chats
 - Console-channel - manage your server from everywhere
 - Highly customize-able
-- Support for popular chat-plugins (EssentialsChat, HeroChat, LegendChat, VentureChat, MChat, ...)
+- Support for popular chat-plugins (EssentialsChat, HeroChat, LegendChat, VentureChat, LunaChat, MChat, ...)
 - Support for popular vanish-plugins (Essentials, VanishNoPacket, SuperVanish, PremiumVanish)
 
 ## Intended usage
@@ -34,7 +34,7 @@ _If you wish for more detailed instructions visit the [Installation](https://git
 - Paste in the token from the application page to the config
 - Go to https://discordapp.com/oauth2/authorize?scope=bot&client_id=1234567890, replacing the client_id value with your application's client ID and authorize the bot to your server
 - In the channels.json file, input your global chat channel's ID under "global"  
-If you use a chat-plugin with channel-support like HeroChat, LegendChat or VentureChat you can set up more channels here with their linked Discord-channels.  
+If you use a chat-plugin with channel-support like HeroChat, LegendChat, VentureChat or LunaChat you can set up more channels here with their linked Discord-channels.  
 _For reference, to obtain a channel ID, go to the cog on the bottom left of Discord, go to the appearences tab, enable developer mode. From there you can right click a guild, channel, user or role and there will be a "Copy ID" option_
 - Optionally add a console channel's ID in the main config.yml
 - Give your bot rights to read/write and manage channels
