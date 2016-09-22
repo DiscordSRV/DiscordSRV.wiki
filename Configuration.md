@@ -50,8 +50,8 @@ DiscordConsoleChannelRegexFilter: "^.*The updater found an update:.*$"
 DiscordConsoleChannelRegexReplacement: ""
 ```
 
-Example 3: Replace the string `The updater found an update:` with `Update:`
+Example 3: Replace variable strings like `Secret: yi!4a,4F` with `Secret: *secret*`
 ```
-DiscordConsoleChannelRegexFilter: "The updater found an update:"
-DiscordConsoleChannelRegexReplacement: "Update:"
+DiscordConsoleChannelRegexFilter: "Secret: [^ ]+"
+DiscordConsoleChannelRegexReplacement: "Secret: *secret*"
 ```
