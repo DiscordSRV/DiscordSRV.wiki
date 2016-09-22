@@ -63,7 +63,7 @@ Set the avatar for the bot within Discord.
 Reload the plugin - Keep in mind that some changes need a restart!
 
 `/discord debug` - AdminCommand  
-This sends information for debugging to hastebin.com and returns you a link. If you need help with debugging visit us on [Discord](https://discord.gg/0kyJX9eYcsFcdzPa) and send us the link.
+This sends information for debugging to hastebin.com and returns you a link. If you need help with debugging visit us on [Discord](https://discord.gg/0kyJX9eYcsFcdzPa) and send us the link. You can also use the command within Discord by typing `debug` in any channel but you need to be owner of the server for this.
 
 ## Permissions
 `discordsrv.chat`  
