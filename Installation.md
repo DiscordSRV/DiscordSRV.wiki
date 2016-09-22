@@ -103,7 +103,9 @@ _**For experienced users:** it is also possible to set up rights restricted to s
 
 (Re)start your server.
 
-[ToDo: Add instructions + pictures about how to connect bot-role with bot-user]
+Switch to the `Members` tab and add the new `Bot` role to your bot by clicking on the `+` under the bots name and choosing the role.
+
+![Add Bot-rule to bot](https://androkai.net/bilder/discordsrv-docu/Step_13_Add_Role_to_Bot.png)
 
 ***
 
