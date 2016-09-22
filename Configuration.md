@@ -22,7 +22,8 @@ DiscordSRV allows you to hide phrases from appearing in console-channel. This ca
 
 Some basic "placeholders" you have to know:  
 `.` Matches any single character.  
-`[ ]` Matches a single character that is contained within the brackets. Ranges can be combined with `-` (e.g. [A-Za-z0-9])  
+`[ ]` Matches a single character that is contained within the brackets.  
+Ranges can be combined with `-` (e.g. [A-Za-z0-9])  
 `[^ ]` Matches a single character that is not contained within the brackets.  
 `^` Matches the starting position of a line.  
 `$` Matches the ending position of a line.  
