@@ -38,7 +38,7 @@ Ranges can be combined with `-` (e.g. [A-Za-z0-9])
 Here are some examples to visualize how it works:
 
 Example 1: Block output of `/save-all`  
-*The `save-all` command creates 2 lines of output. The first one contains `Saving...`, the second one `Saved the world`*
+*The command creates 2 lines of output. The first one contains `Saving...`, the second one `Saved the world`*
 ```
 DiscordConsoleChannelRegexFilter: "^Saving\\.\\.\\.$|^Saved the world$"
 DiscordConsoleChannelRegexReplacement: ""
