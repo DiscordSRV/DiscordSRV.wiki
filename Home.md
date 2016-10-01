@@ -124,7 +124,7 @@ If you want to interface DiscordSRV with your plugin, you can do so by adding th
 <dependency>
     <groupId>com.scarsz.discordsrv</groupId>
     <artifactId>DiscordSRV</artifactId>
-    <version>11.666</version>
+    <version>12.666</version>
     <scope>provided</scope>
 </dependency>
 ```
