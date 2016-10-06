@@ -72,16 +72,20 @@ Allows people to have their chat sent to Discord. Go figure. Given by default, o
 `OP`  
 All admin commands for DiscordSRV require you to be an OP.
 
-`vanish.fakeannounce`  
+`discordsrv.silentjoin` *available since DiscordSRV v12.2*  
+`discordsrv.silentquit`  *available since DiscordSRV v12.2*  
+You need these permissions to hide join/quit messages.
+
+`vanish.fakeannounce` *available till DiscordSRV v12.1*  
 If you're using a vanish-plugin this permission is needed to fake join/quit messages.
 
-`vanish.silentjoin`  
-`vanish.silentquit`  
-`vanish.joinwithoutannounce`  
+`vanish.silentjoin` *available till DiscordSRV v12.1*  
+`vanish.silentquit` *available till DiscordSRV v12.1*  
+`vanish.joinwithoutannounce` *available till DiscordSRV v12.1*  
 If you have VanishNoPacket installed DiscordSRV checks for this permissions to hide join/quit messages.
 
-`essentials.silentjoin`  
-`essentials.silentquit`  
+`essentials.silentjoin` *available till DiscordSRV v12.1*  
+`essentials.silentquit` *available till DiscordSRV v12.1*  
 If you have Essentials installed DiscordSRV checks for this permissions to hide join/quit messages.
 
 ## FAQ
