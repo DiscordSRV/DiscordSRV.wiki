@@ -26,13 +26,9 @@ Copy the `Client ID` from the application page.
 
 ![Copy applicationID](https://androkai.net/bilder/discordsrv-docu/Step_05_Get_Client_ID.png)
 
-Paste it at the end of the following URL:  
-`https://discordapp.com/oauth2/authorize?scope=bot&client_id=`
+Go to the following URL and paste your `Client ID` to the page: http://Scarsz.tech/authorize
 
-Then it should look like this one:  
-`https://discordapp.com/oauth2/authorize?scope=bot&client_id=219519994051035147`
-
-Open the URL in your browser, select your server in the drop-down menu and click on `Authorize`
+Click on `Authorize`
 
 ![Authorize the Bot](https://androkai.net/bilder/discordsrv-docu/Step_06_Authorize_Bot.png)
 
