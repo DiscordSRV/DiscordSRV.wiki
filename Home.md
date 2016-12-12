@@ -120,15 +120,15 @@ If you want to interface DiscordSRV with your plugin, you can do so by adding th
 ```
 <repository>
     <id>Scarsz-Jenkins</id>
-    <url>http://scarsz.tech:8080/plugin/repository/everything/</url>
+    <url>http://scarsz.tech:8080/plugin/repository/project/DiscordSRV/LastSuccessful/repository/</url>
 </repository>
 
 ...
 
 <dependency>
-    <groupId>com.scarsz.discordsrv</groupId>
+    <groupId>github.scarsz.discordsrv</groupId>
     <artifactId>DiscordSRV</artifactId>
-    <version>12.666</version>
+    <version>13.0</version>
     <scope>provided</scope>
 </dependency>
 ```
