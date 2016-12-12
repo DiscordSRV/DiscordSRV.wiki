@@ -120,7 +120,7 @@ If you want to interface DiscordSRV with your plugin, you can do so by adding th
 ```
 <repository>
     <id>Scarsz-Jenkins</id>
-    <url>http://scarsz.tech:8080/plugin/repository/project/DiscordSRV/LastSuccessful/repository/</url>
+    <url>http://scarsz.tech:8080/plugin/repository/everything/</url>
 </repository>
 
 ...
