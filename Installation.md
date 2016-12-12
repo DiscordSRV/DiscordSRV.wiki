@@ -28,7 +28,7 @@ Copy the `Client ID` from the application page.
 
 Go to the following URL and paste your `Client ID` to the page: http://Scarsz.tech/authorize
 
-Click on `Authorize`
+Select your guild then click `Authorize`
 
 ![Authorize the Bot](https://androkai.net/bilder/discordsrv-docu/Step_06_Authorize_Bot.png)
 
