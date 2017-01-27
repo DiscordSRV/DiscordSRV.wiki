@@ -7,7 +7,7 @@ The following part contains some examples to show the possibilities given by Dis
 
 ***
 
-**Only show errors in console-channel**
+### Only show errors in console-channel
 
 If you want to use your console-channel to only inform you about problems you can achieve that by using:
 ```
@@ -16,7 +16,7 @@ DiscordConsoleChannelLevels: ["error"]
 
 ***
 
-**Block special console-output from appearing in console-channel**
+### Block special console-output from appearing in console-channel
 
 DiscordSRV allows you to hide phrases from appearing in console-channel. This can be achieved by making use of [regular expressions](https://en.wikipedia.org/wiki/Regular_expression).
 
