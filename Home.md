@@ -71,28 +71,16 @@ Allows people to have their chat sent to Discord. Go figure. Given by default, o
 `OP`  
 All admin commands for DiscordSRV require you to be an OP.
 
-`discordsrv.silentjoin` *available since DiscordSRV v12.2*  
-`discordsrv.silentquit`  *available since DiscordSRV v12.2*  
+`discordsrv.silentjoin`  
+`discordsrv.silentquit`  
 You need these permissions to hide join/quit messages.
-
-`vanish.fakeannounce` *available till DiscordSRV v12.1*  
-If you're using a vanish-plugin this permission is needed to fake join/quit messages.
-
-`vanish.silentjoin` *available till DiscordSRV v12.1*  
-`vanish.silentquit` *available till DiscordSRV v12.1*  
-`vanish.joinwithoutannounce` *available till DiscordSRV v12.1*  
-If you have VanishNoPacket installed DiscordSRV checks for this permissions to hide join/quit messages.
-
-`essentials.silentjoin` *available till DiscordSRV v12.1*  
-`essentials.silentquit` *available till DiscordSRV v12.1*  
-If you have Essentials installed DiscordSRV checks for this permissions to hide join/quit messages.
 
 ## FAQ
 ### How do I fix the error "Unsupported major.minor version 52.0?"
 Update the server's Java JRE version to `Java 8` or contact your server provider and ask for an upgrade.
 
 ### I reloaded the plugin/server and now it won't work.
-Restart your server.
+Restart your server, some changes need this.
 
 ### When I join/quit my server, a message isn't sent in the chat channel for me. What gives?
 You have one of DiscordSRV's permissions to join/quit silently. To disallow this, give yourself or the group one of the following permissions depending on what you want to deactivate.
