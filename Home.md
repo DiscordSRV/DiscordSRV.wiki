@@ -3,7 +3,7 @@
 # DiscordSRV
 **The most powerful, configurable, open-source Discord bridge plugin out there.**
 
-![Discord-icon](https://androkai.net/bilder/discord_favicon.ico) [DiscordSRV's Discord channel](https://discord.gg/0kyJX9eYcsFcdzPa) - come here for quick support and to tell us feature requests  
+![Discord-icon](https://androkai.net/bilder/discord_favicon.ico) [DiscordSRV's Discord channel](http://scarsz.tech/discord) - come here for quick support and to tell us feature requests  
 ![Jenkins-icon](https://androkai.net/bilder/jenkins_favicon.ico) [Build server](http://scarsz.tech:8080/job/DiscordSRV/) - get the absolute latest builds (or old ones) here  
 ![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/bukkit-plugins/discordsrv/) - project page on dev.bukkit.org  
 ![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org
@@ -62,7 +62,7 @@ Set the avatar for the bot within Discord.
 Reload the plugin - Keep in mind that some changes need a restart!
 
 `/discord debug` - AdminCommand  
-This sends information for debugging to hastebin.com and returns you a link. If you need help with debugging visit us on [Discord](https://discord.gg/0kyJX9eYcsFcdzPa) and send us the link. You can also use the command within Discord by typing `debug` in any channel but you need to be owner of the server for this.
+This sends information for debugging to hastebin.com and returns you a link. If you need help with debugging visit us on [Discord](http://scarsz.tech/discord) and send us the link. You can also use the command within Discord by typing `debug` in any channel but you need to be owner of the server for this.
 
 ## Permissions
 `discordsrv.chat`  
