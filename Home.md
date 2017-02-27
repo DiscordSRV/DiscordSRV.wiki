@@ -111,7 +111,15 @@ Instructions for updating to ASM5:
     5. Rename the jar file you just copied to SpecialSource-1.7-SNAPSHOT.jar
 
 #### Fix for (K)Cauldron
-We're sorry but there is no known fix at the moment. Ask the KCauldron team to update to ASM5.
+The SpecialSource library included with KCauldron uses ASM4. Updating it to the latest version will fix the issue.
+
+Instructions for updating to ASM5:
+
+    1. Navigate to the bin\net\md-5\SpecialSource\1.7-SNAPSHOT folder of the server
+    2. Delete the SpecialSource-1.7-SNAPSHOT.jar jar file
+    3. Download SpecialSource v1.7.4 from http://central.maven.org/maven2/net/md-5/SpecialSource/1.7.4/SpecialSource-1.7.4.jar
+    4. Copy the jar file to the libraries\net\md-5\SpecialSource\1.7-SNAPSHOT folder
+    5. Rename the jar file you just copied to SpecialSource-1.7-SNAPSHOT.jar
 
 ## Donations
 First off, thank you from the bottom of my heart for the pizza. If you would like to donate, please send it as friends/family through PayPal to truescarsz@gmail.com - in the note put your Discord username and if you're in DiscordSRV's channel you'll be set as a donator and you'll receive some neat perks in the future. If you donated without the note, send me a PM on Discord and I'll manually check it.
