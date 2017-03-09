@@ -45,7 +45,7 @@ Right click the Discord-channel you want to use for chat between Discord and Min
 ![Copy Channel ID](https://androkai.net/bilder/discordsrv-docu/Step_09_Copy_Channel_ID.png)
 
 Open the config.yml file again.  
-Search for the option `Channels` and replace `NUMERICALCHANNELID` with the channel ID.
+Search for the option `Channels` and replace `NUMERICALCHANNELID` with the copied channel ID.
 ```
 Channels: {"global": "219559668236681216"}
 ```
@@ -53,7 +53,7 @@ _If you use a chat-plugin with channel-support like HeroChat, LegendChat, LunaCh
 ```
 Channels: {"global": "219559668236681216", "admin": "221419146028646401"}
 ```
-_Keep in mind that channelnames means **ingame** channels, not Discord channels!_
+_Keep in mind that "channelname" means ingame channels, not Discord channels!_
 
 ***
 
@@ -97,4 +97,4 @@ Switch to the `Members` tab and add the new `Bot` role to your bot by clicking o
 
 **You're done with installing DiscordSRV!**
 
-Now run through all the config's options in `config.yml`, you'll be surprised with how many features this plugin has.
+Now run through all the config's options in [`config.yml`](https://github.com/Scarsz/DiscordSRV/blob/master/src/main/resources/config.yml), you'll be surprised with how many features this plugin has.
