@@ -1,27 +1,21 @@
 # BotToken
 This is the token that your bot will use to connect to DiscordSRV. You can find it at the developer page for your bot. https://discordapp.com/developers/applications/me
 
-**Example:**
-```
-BotToken: "MjE5NTE5OTk0MDUxMDM1MTQ3.CqTCYw.SFAbKtfK3ydTy1jx2-fTHUJqsPo"
-```
+**Example:**   
+`BotToken: "MjE5NTE5OTk0MDUxMDM1MTQ3.CqTCYw.SFAbKtfK3ydTy1jx2-fTHUJqsPo"`
 
 # Channels
 This is a list of Minecraft text channels and their discord equivalent. The first channel in the list is used as the main channel there all additional messages like start/stop/join/quit/death/etc goes to.
 
 The format is `"Minecraft-channelname": "Discord-channelID"`. If you have no special chat plugin installed the Minecraft-channelname is always `global`. You can get a channel's ID in Discord by right clicking a channel and choosing "Copy ID" after enabling Developer Mode in settings → Appearance → Developer Mode.
 
-**Example:**
-```
-Channels: {"global": "219559668236681216"}
-```
+**Example:**   
+`Channels: {"global": "219559668236681216"}`
 
 If you have a chatchannel supporting plugin (Herochat, Legendchat, LunaChat, TownyChat or VentureChat) installed you can define more than one pair of linked channels but every channel booth sides can only have one partner, never two or more!
 
-**Example:**
-```
-Channels: {"global": "219559668236681216", "admin": "221419146028646401"}
-```
+**Example:**   
+`Channels: {"global": "219559668236681216", "admin": "221419146028646401"}`
 
 # DiscordConsoleChannelId
 
