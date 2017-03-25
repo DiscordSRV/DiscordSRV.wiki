@@ -26,3 +26,23 @@ Don't touch this options unless you need those.
 Plugin hooks to disable, normally you don't need this
 
 Example: `["PLUGIN"]`
+
+# DiscordGameStatus
+
+Game Information shown for the bot in Discord.
+
+Example: `DiscordGameStatus: "Minecraft"`
+
+# Chat Channel Information
+
+#### DiscordChatChannelDiscordToMinecraft
+
+Whether or not to send messages from Discord to Minecraft. Either true or false
+
+#### DiscordChatChannelMinecraftToDiscord
+
+Whether or not to send messages from Minecraft to Discord. Either true or false
+
+#### DiscordChatChannelTruncateLength
+
+Maximum length of messages from Discord to Minecraft, longer messages are going to be cut off.
