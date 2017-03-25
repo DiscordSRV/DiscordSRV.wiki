@@ -16,7 +16,7 @@ The format is `"Minecraft-channelname": "Discord-channelID"`. If you have no spe
 Channels: {"global": "219559668236681216"}
 ```
 
-If you have a chatchannel supporting plugin (Herochat, Legendchat, LunaChat, TownyChat, VentureChat) installed you can define more than one pair of linked channels but every channel booth sides can only have one partner, never two or more!
+If you have a chatchannel supporting plugin (Herochat, Legendchat, LunaChat, TownyChat or VentureChat) installed you can define more than one pair of linked channels but every channel booth sides can only have one partner, never two or more!
 
 **Example:**
 ```
