@@ -21,33 +21,29 @@ If you have a chatchannel supporting plugin (Herochat, Legendchat, LunaChat, Tow
 This is the ID of the channel in which the Minecraft server console will be output. To disable this feature set it to `""`. Please do not use the same Discord-channel for chat and console!
 
 **Example:**   
-`DiscordConsoleChannelId: "123456789012345678"`
+`DiscordConsoleChannelId: "219559838890459137"`
 
 # Debug Options
 This options allows you to debug several parts of DiscordSRV. Don't touch anything unless you need them.
 
 # DisabledPluginHooks
+This is a list of disabled Plugin hooks. Normally you don't need this but in some cases you maybe want to disable one of them.
 
-Plugin hooks to disable, normally you don't need this
-
-Example: `["PLUGIN"]`
+**Example:**   
+`DisabledPluginHooks: ["townychat"]`
 
 # DiscordGameStatus
+This is the game information "Playing ..." shown for the bot in Discord.
 
-Game Information shown for the bot in Discord.
-
-Example: `DiscordGameStatus: "Minecraft"`
+**Example:**   
+`DiscordGameStatus: "Minecraft"`
 
 # Chat Channel Information
-
 #### DiscordChatChannelDiscordToMinecraft
-
 Whether or not to send messages from Discord to Minecraft. Either true or false
 
 #### DiscordChatChannelMinecraftToDiscord
-
 Whether or not to send messages from Minecraft to Discord. Either true or false
 
 #### DiscordChatChannelTruncateLength
-
 Maximum length of messages from Discord to Minecraft, longer messages are going to be cut off.
