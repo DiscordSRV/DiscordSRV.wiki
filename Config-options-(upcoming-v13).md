@@ -18,14 +18,13 @@ If you have a chatchannel supporting plugin (Herochat, Legendchat, LunaChat, Tow
 `Channels: {"global": "219559668236681216", "admin": "221419146028646401"}`
 
 # DiscordConsoleChannelId
+This is the ID of the channel in which the Minecraft server console will be output. To disable this feature set it to `""`. Please do not use the same Discord-channel for chat and console!
 
-ID of the channel in which the Minecraft server console will be output. Leave empty to disable.
-
-Example: `DiscordConsoleChannelId: "123456789012345678"`
+**Example:**   
+`DiscordConsoleChannelId: "123456789012345678"`
 
 # Debug Options
-
-Don't touch this options unless you need those.
+This options allows you to debug several parts of DiscordSRV. Don't touch anything unless you need them.
 
 # DisabledPluginHooks
 
