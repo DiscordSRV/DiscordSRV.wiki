@@ -70,7 +70,7 @@ Open the Discord-server's settings by clicking on the 3 parallel lines right to 
 ![Open Submenu](https://androkai.net/bilder/discordsrv-docu/Step_10_Open_Server_Options.png)  
 ![Click on Server Settings](https://androkai.net/bilder/discordsrv-docu/Step_11_Open_Server_Settings.png)
 
-Go to the `Roles` tab and create a new role `Bot`. Add the `Administrator` permission to the new role. Make sure that the new Bot role is `on top` of the list or role synchronization feature will probably not work!
+Go to the `Roles` tab and create a new role `Bot`. Add the `Administrator` permission to the new role. Make sure that the new Bot role is on top of the list or role synchronization feature will probably not work!
 
 ![Click on Server Settings](https://androkai.net/bilder/discordsrv-docu/Step_12_Create_Bot_Role_v2.png)
 
