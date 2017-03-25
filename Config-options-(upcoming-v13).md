@@ -12,10 +12,13 @@ The format is `"Minecraft-channelname": "Discord-channelID"`. If you have no spe
 **Example:**   
 `Channels: {"global": "219559668236681216"}`
 
-If you have a chatchannel supporting plugin (Herochat, Legendchat, LunaChat, TownyChat or VentureChat) installed you can define more than one pair of linked channels but every channel booth sides can only have one partner, never two or more!
+If you have a chatchannel supporting plugin installed you can define more than one pair of linked channels but every channel booth sides can only have one partner, never two or more!
 
 **Example:**   
 `Channels: {"global": "219559668236681216", "admin": "221419146028646401"}`
+
+**Supported chatchannel plugins:**   
+Herochat, Legendchat, LunaChat, TownyChat and VentureChat
 
 # DiscordConsoleChannelId
 This is the ID of the channel in which the Minecraft server console will be output. To disable this feature set it to `""`. Please do not use the same Discord-channel for chat and console!
@@ -31,6 +34,9 @@ This is a list of disabled Plugin hooks. Normally you don't need this but in som
 
 **Example:**   
 `DisabledPluginHooks: ["townychat"]`
+
+**Available hooks are:**   
+herochat, legendchat, lunachat, placeholderapi, townychat and venturechat
 
 # DiscordGameStatus
 This is the game information "Playing ..." shown for the bot in Discord.
