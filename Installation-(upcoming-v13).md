@@ -82,7 +82,7 @@ _**For experienced users:** it is also possible to set up rights restricted to s
 `Read Messages` - for chat from Discord to Minecraft  
 `Send Messages` - for chat from Minecraft to Discord, console-channel and some command-output  
 `Embed Links` - optional for embedding ingame-posted links  
-`Read Message History` - for clearchat command
+`Read Message History` - for clearchat command  
 `Mention Everyone` - for mentioning if activated in config.yml
 
 ***
