@@ -39,11 +39,11 @@ This is the game information "Playing ..." shown for the bot in Discord.
 `DiscordGameStatus: "Minecraft"`
 
 # Chat Channel Information
-#### DiscordChatChannelDiscordToMinecraft
+**DiscordChatChannelDiscordToMinecraft:**   
 Whether or not to send messages from Discord to Minecraft. Either true or false
 
-#### DiscordChatChannelMinecraftToDiscord
+**DiscordChatChannelMinecraftToDiscord:**   
 Whether or not to send messages from Minecraft to Discord. Either true or false
 
-#### DiscordChatChannelTruncateLength
+**DiscordChatChannelTruncateLength:**   
 Maximum length of messages from Discord to Minecraft, longer messages are going to be cut off.
