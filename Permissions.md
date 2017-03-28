@@ -1,0 +1,114 @@
+# Master permissions
+These are super permissions that grant a bunch of standard permissions for the use case. Generally, these two permissions are the ones you need to mess with.
+
+## discordsrv.player
+**Description:** parent permission of player-related functions of DiscordSRV
+
+**Default:** true
+
+**Children:**
+* [discordsrv.chat](#discordsrvchat)
+* [discordsrv.help](#discordsrvhelp)
+* [discordsrv.subscribe](#discordsrvsubscribe)
+* [discordsrv.unsubscribe](#discordsrvunsubscribe)
+* [discordsrv.toggle](#discordsrvtoggle)
+* [discordsrv.link](#discordsrvlink)
+* [discordsrv.linked](#discordsrvlinked)
+
+## discordsrv.admin
+
+**Description:** parent permission of admin-related functions of DiscordSRV
+
+**Default:** op
+
+**Children:**
+* [discordsrv.player](#discordsrvplayer)
+* [discordsrv.updatenotification](#discordsrvupdatenotification)
+* [discordsrv.bcast](#discordsrvbcast)
+* [discordsrv.setpicture](#discordsrvsetpicture)
+* [discordsrv.reload](#discordsrvreload)
+* [discordsrv.debug](#discordsrvdebug)
+* [discordsrv.linked.others](#discordsrv.linkedothers)
+
+# Singular permissions
+These are individual permissions that can be given or taken away to fine tune what players are able to do.
+
+## discordsrv.chat
+**Description:** whether or not the user is able to have their chat forwarded to Discord
+
+**Default:** true
+
+## discordsrv.silentjoin
+**Description:** whether or not to have join messages for players with this permission to be silenced
+
+**Default:** false
+
+## discordsrv.silentquit
+**Description:** whether or not to have quit messages for players with this permission to be silenced
+
+**Default:** false
+
+## discordsrv.help
+**Description:** whether or not the player is able to display command help for DiscordSRV
+
+**Default:** true
+
+## discordsrv.updatenotification
+**Description:** whether or not the player should be told if there's an update to DiscordSRV when joining
+
+**Default:** op
+
+## discordsrv.bcast
+**Description:** whether or not the player is able to broadcast messages to the main text channel of DiscordSRV
+
+**Default:** op
+
+## discordsrv.setpicture
+**Description:** whether or not the player is able to set the bot's avatar picture
+
+**Default:** op
+
+## discordsrv.reload
+**Description:** whether or not the player is able to reload DiscordSRV's configuration
+
+**Default:** op
+
+## discordsrv.debug
+**Description:** whether or not the player is able to run a debug report
+
+**Default:** op
+
+## discordsrv.subscribe
+**Description:** whether or not the player is able to subscribe to Discord messages being sent to them
+
+**Default:** true
+
+## discordsrv.unsubscribe
+**Description:** whether or not the player is able to unsubscribe from Discord messages being sent to them
+
+**Default:** true
+
+## discordsrv.toggle
+**Description:** whether or not the player is able to toggle their subscription status to Discord messages
+
+**Default:** true
+
+## discordsrv.link
+**Description:** whether or not the player is able to link their Minecraft account to their Discord account
+
+**Default:** true
+
+## discordsrv.unlink
+**Description:** whether or not the player is able to unlink their Minecraft account from their Discord account
+
+**Default:** op
+
+## discordsrv.linked
+**Description:** whether or not the player is able to check what Discord account their Minecraft account is linked to
+
+**Default:** true
+
+## discordsrv.linked.others
+**Description:** whether or not the player is able to check what Discord account other Minecraft accounts are linked to
+
+**Default:** op
