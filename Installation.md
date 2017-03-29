@@ -101,4 +101,4 @@ Switch to the `Members` tab and add the new `Bot` role to your bot by clicking o
 
 **You're done with installing DiscordSRV!**
 
-Now run through all the config's options in [`config.yml`](https://github.com/Scarsz/DiscordSRV/blob/master/src/main/resources/config.yml), you'll be surprised with how many features this plugin has.
+Now run through all the config's options in [`config.yml`](https://github.com/Scarsz/DiscordSRV/blob/master/src/main/resources/config/en.yml), you'll be surprised with how many features this plugin has.
