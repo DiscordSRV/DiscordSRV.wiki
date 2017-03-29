@@ -36,7 +36,7 @@ This is a list of disabled Plugin hooks. Normally you don't need this but in som
 `DisabledPluginHooks: ["townychat"]`
 
 **Available hooks are:**   
-herochat, legendchat, lunachat, placeholderapi, townychat and venturechat
+essentials, herochat, legendchat, lunachat, placeholderapi, premiumvanish, supervanish, townychat, vanishnopacket and venturechat
 
 # DiscordGameStatus
 This is the game information "Playing ..." shown for the bot in Discord.
