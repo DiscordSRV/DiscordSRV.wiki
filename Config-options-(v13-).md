@@ -53,3 +53,92 @@ Whether or not to send messages from Minecraft to Discord. Either true or false
 
 **DiscordChatChannelTruncateLength:**   
 Maximum length of messages from Discord to Minecraft, longer messages are going to be cut off.
+
+**DiscordChatChannelPrefix**
+The character(s) required at the start of a message for it to be sent from Minecraft to Discord. Set to "" to not require a prefix.
+
+**DiscordChatChannelRolesAllowedToUseColorCodesInChat**
+States which roles are enabled to use colors when sending messages from Discord to Minecraft. Set to [] to disable.
+
+**DiscordChatChannelBroadcastDiscordMessagesToConsole**
+Whether or not to print messages sent to Discord in Minecraft console.
+
+**DiscordChatChannelColorTranslations**
+States which codes are replaced with which colors. Author needs to have at least one of the roles stated in DiscordChatChannelRolesAllowedToUseColorCodesInChat for this to work. Don't change unless you know what you are doing.
+
+# Console Channel Information
+The console channel is the text channel that receives messages which are then run as server commands by the console as well as having the server's console being streamed to line by line.
+
+**DiscordConsoleChannelLogRefreshRateInSeconds**
+Rate in seconds between new lines being sent. Unless you want really fast log, leave it at default. If you change it below 1.5 you can get ratelimited, so the bot is blocked from sending messages for a short time.
+
+**DiscordConsoleChannelUsageLog**
+The file that logs all commands being executed by users in the console channel, and only those commands. Commands executed either in Minecraft or using the server console directly are not logged.
+
+**DiscordConsoleChannelBlacklistActsAsWhitelist**
+If the command blacklist should be interpreted as whitelist, so that only the commands on the list can be executed using the console channel. Either true (whitelist mode) or false (blacklist mode).
+
+**DiscordConsoleChannelBlacklistedCommands**
+The blacklisted (or whitelisted) commands for the console channel. Include commands with huge outputs (Discord messages can only be 2000 characters long), commands bypassing the security system, etc. Replace with [] to not blacklist any commands.
+
+**DiscordConsoleChannelDoNotSendPhrasesActsAsWhitelist**
+If the DoNotSendPhrases-List is used as whitelist. If true, only matching messages are sent.
+
+**DiscordConsoleChannelDoNotSendPhrases**
+Phrases wrapped in quotation marks that should not be sent to the console channel
+
+**DiscordConsoleChannelRegexFilter**
+The Regex-Filter to be applied to messages from the console sent to Discord. If you are unfamiliar with Regex, it is likely that you don't need this option.
+
+**DiscordConsoleChannelRegexReplacement**
+What the Regex-Filter matches are replaced with.
+
+**DiscordConsoleChannelLevels**
+The different debug levels send to the console. Options are "debug", "info", "warn", "error". If you have no idea what those are, leave at default.
+
+# Chat Channel Command Execute Command
+These options control the ability to say "!c kick Notch", or whatever the prefix is to run a command, as the console, from a registered chat channel.
+
+**DiscordChatChannelConsoleCommandEnabled**
+If this feature is enabled at all. Set to false to disable.
+
+**DiscordChatChannelConsoleCommandNotifyErrors**
+Whether or not to send a user who tries to run a command without permission a message that they don't have permission.
+
+**DiscordChatChannelConsoleCommandPrefix**
+Prefix to use for console commands, for example `!console`, `?c` or `command`.
+
+**DiscordChatChannelConsoleCommandRolesAllowed**
+List of roles for which this feature is enabled. If you don't want anyone to be able to use it, set DiscordChatChannelConsoleCommandEnabled to false.
+
+**DiscordChatChannelConsoleCommandWhitelist**
+List of commands that can be run using the prefix set in DiscordChatChannelConsoleCommandPrefix and the command, e.g. `!c tps`
+
+**DiscordChatChannelConsoleCommandWhitelistBypassRoles**
+List of roles which can bypass the whitelist, e.g. execute any command. Set to [] to disable.
+
+**DiscordChatChannelConsoleCommandWhitelistActsAsBlacklist**
+Whether or not to use the whitelist in blacklist mode, e.g. all commands except for listed ones can be run.
+
+**DiscordChatChannelConsoleCommandExpiration**
+Time in seconds until the response to a command is automatically removed. Set to 0 to disable.
+
+**DiscordChatChannelConsoleCommandExpirationDeleteRequest**
+Whether or not to also remove the original, user-sent command as well.
+
+# Chat Channel Playerlist Command
+All the config stuff for the playerlist command
+
+**DiscordChatChannelListCommandEnabled**
+Whether or not this command is enabled.
+
+**DiscordChatChannelListCommandMessage**
+The required message for the playerlist to be sent, for example `!playerlist`, `list`, `[players]` (don't actually use the last one, it is hard to type on non-english keyboards)
+
+**DiscordChatChannelListCommandExpiration**
+Time in seconds until the playerlist-message is going to be deleted again. Set to 0 to disable.
+
+**DiscordChatChannelListCommandExpirationDeleteRequest**
+Whether or not the requesting message should be deleted as well.
+
+# Chat Channel Blacklisted Phrases & RegEx
