@@ -29,6 +29,8 @@ These are super permissions that grant a bunch of standard permissions for the u
 * [discordsrv.reload](#discordsrvreload)
 * [discordsrv.debug](#discordsrvdebug)
 * [discordsrv.linked.others](#discordsrv.linkedothers)
+* [discordsrv.unlink](#discordsrv.unlink)
+* [discordsrv.unlink.others](#discordsrv.unlink.others)
 
 # Singular permissions
 These are individual permissions that can be given or taken away to fine tune what players are able to do.
@@ -100,6 +102,11 @@ These are individual permissions that can be given or taken away to fine tune wh
 
 ## discordsrv.unlink
 **Description:** whether or not the player is able to unlink their Minecraft account from their Discord account
+
+**Default:** op
+
+## discordsrv.unlink.others
+**Description:** whether or not the player is able to unlink other people's accounts
 
 **Default:** op
 
