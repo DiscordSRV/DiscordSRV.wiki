@@ -26,7 +26,7 @@ Copy the `Client ID` from the application page.
 
 ![Copy applicationID](https://androkai.net/bilder/discordsrv-docu/Step_05_Get_Client_ID.png)
 
-Go to the following URL and paste your `Client ID` to the page with `Ctrl + v`: http://Scarsz.tech/authorize
+Go to the following URL and paste your `Client ID` to the page with `Ctrl + v`: https://scarsz.me/authorize
 
 Select your guild, then click `Authorize`
 
