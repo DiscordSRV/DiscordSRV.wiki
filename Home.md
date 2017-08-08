@@ -63,9 +63,7 @@ If you want to interface DiscordSRV with your plugin, you can do so by adding th
 
 ## Data usage
 ### Data collection
-Anything and everything shown at http://mcstats.org/plugin/DiscordSRV/view will be visible to the public with your server included in the statistics. This is only for statistics, no private information of your server is sent. If you don't want your server included in this, specify the config option `MetricsDisabled` and set it to `true` in the config.
-
-[![statistics](http://i.mcstats.org/DiscordSRV/Global+Statistics.borderless.png)](http://mcstats.org/plugin/DiscordSRV/view#Global+Statistics)
+Anything and everything shown at https://bstats.org/plugin/bukkit/DiscordSRV will be visible to the public with your server included in the statistics. This is only for statistics, no private information of your server is sent. If you don't want your server included in this, specify the config option `MetricsDisabled` and set it to `true` in the config.yml file.
 
 ### Update checking
-I have absolutely no clue why you would want to disable this, but if you do, set the `UpdateCheckDisabled` config option to `true`.
+I have absolutely no clue why you would want to disable this, but if you do, specify the config option `UpdateCheckDisabled` and set it to `true` in the config.yml file.
