@@ -7,8 +7,8 @@
 
 ### Troubleshooting:
 * [Frequently Asked Questions](https://github.com/Scarsz/DiscordSRV/wiki/FAQ)
-* [Report bug](https://github.com/Scarsz/DiscordSRV/issues)
-* [Request feature](https://github.com/Scarsz/DiscordSRV/issues)
+* [Report a bug](https://github.com/Scarsz/DiscordSRV/issues)
+* [Request a feature](https://github.com/Scarsz/DiscordSRV/issues)
 * [Ask for support](https://discord.gg/dnEnQAn)
 
 ### Development:
