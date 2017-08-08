@@ -11,6 +11,8 @@
 * [Ask for support](https://discord.gg/dnEnQAn)
 
 ### Development:
+* [Contributing guidelines](https://github.com/Scarsz/DiscordSRV/blob/master/CONTRIBUTING.md)
+* [Using the DiscordSRV-API](https://github.com/Scarsz/DiscordSRV/wiki#developers)
 * [Development builds](https://ci.scarsz.me/job/DiscordSRV/)
 
 ### Connections:
