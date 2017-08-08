@@ -1,0 +1,1 @@
+If you have any questions about how to use or modify DiscordSRV then feel free to visit our [Discord server](https://discord.gg/dnEnQAn) and write us your questions in the *#support* channel.
