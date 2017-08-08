@@ -120,7 +120,7 @@ These are individual permissions that can be given or taken away to fine tune wh
 
 **Default:** op
 
-## discordsrv.sync.<roleid>
+## discordsrv.sync.\<roleid\>
 **Description:** roles which should be added to the player after account was linked, each role-id must be added to config.yml first
 
 **Default:** false
