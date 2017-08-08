@@ -40,41 +40,6 @@ _For reference, to obtain a channel ID, go to the cog on the bottom left of Disc
 - Run through all the config's options, you'll be surprised with how many features this plugin has
 - Have fun!
 
-## Commands
-`/discord`  
-Shows the message set for `DiscordCommandFormat` in `config.yml`
-
-`/discord help` or `/discord ?`  
-Get a full list of DiscordSRV's commands you're allowed to use.
-
-`/discord toggle`  
-`/discord subscribe`  
-`/discord unsubscribe`  
-Enable/disable receiving messages from Discord for yourself.
-
-`/discord bcast <message>` - AdminCommand  
-Send a message from console to your Discord-server's global-channel.
-
-`/discord setpicture <url>` - AdminCommand  
-Set the avatar for the bot within Discord.
-
-`/discord reload` - AdminCommand  
-Reload the plugin - Keep in mind that some changes need a restart!
-
-`/discord debug` - AdminCommand  
-This sends information for debugging to hastebin.com and returns you a link. If you need help with debugging visit us on [Discord](http://scarsz.tech/discord) and send us the link. You can also use the command within Discord by typing `debug` in any channel but you need to be owner of the server for this.
-
-## Permissions
-`discordsrv.chat`  
-Allows people to have their chat sent to Discord. Go figure. Given by default, only exists so you can negate this permission from people/groups.
-
-`OP`  
-All admin commands for DiscordSRV require you to be an OP.
-
-`discordsrv.silentjoin`  
-`discordsrv.silentquit`  
-You need these permissions to hide join/quit messages.
-
 ## Donations
 First off, thank you from the bottom of my heart for the pizza. If you would like to donate, please send it as friends/family through PayPal to truescarsz@gmail.com - in the note put your Discord username and if you're in DiscordSRV's channel you'll be set as a donator and you'll receive some neat perks in the future. If you donated without the note, send me a PM on Discord and I'll manually check it.
 
