@@ -1,3 +1,7 @@
+***
+**Note: 🏗 This page is under construction.**
+***
+
 At first start of DiscordSRV a new `config.yml` and `messages.yml` is automatically generated within `plugins/DiscordSRV/` which contains lots of comments to explain all the different config-options.
 
 Latest config from stable branch: [config.yml](https://github.com/Scarsz/DiscordSRV/blob/master/src/main/resources/config/en.yml) | [messages.yml](https://github.com/Scarsz/DiscordSRV/blob/master/src/main/resources/messages/en.yml)  
