@@ -1,7 +1,7 @@
-At first start of DiscordSRV a new `config.yml` is automatically generated within `plugins/DiscordSRV/` which contains lots of comments to explain all the different config-options.
+At first start of DiscordSRV a new `config.yml` and `messages.yml` is automatically generated within `plugins/DiscordSRV/` which contains lots of comments to explain all the different config-options.
 
-Latest config from stable branch: [config.yml](https://github.com/Scarsz/DiscordSRV/blob/master/src/main/resources/config.yml) | [channels.json](https://github.com/Scarsz/DiscordSRV/blob/master/src/main/resources/channels.json) | [colors.json](https://github.com/Scarsz/DiscordSRV/blob/master/src/main/resources/colors.json)  
-Latest config from development branch: [config.yml](https://github.com/Scarsz/DiscordSRV/blob/develop/src/main/resources/config.yml) | [channels.json](https://github.com/Scarsz/DiscordSRV/blob/develop/src/main/resources/channels.json) | [colors.json](https://github.com/Scarsz/DiscordSRV/blob/develop/src/main/resources/colors.json)
+Latest config from stable branch: [config.yml](https://github.com/Scarsz/DiscordSRV/blob/master/src/main/resources/config/en.yml) | [messages.yml](https://github.com/Scarsz/DiscordSRV/blob/master/src/main/resources/messages/en.yml)  
+Latest config from development branch: [config.yml](https://github.com/Scarsz/DiscordSRV/blob/develop/src/main/resources/en/config.yml) | [messages.yml](https://github.com/Scarsz/DiscordSRV/blob/develop/src/main/resources/messages/en.yml)
 
 The following part contains some examples to show the possibilities given by DiscordSRV.
 
