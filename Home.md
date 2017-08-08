@@ -4,7 +4,7 @@
 **The most powerful, configurable, open-source Discord bridge plugin out there.**
 
 ![Discord-icon](https://androkai.net/bilder/discord_favicon.ico) [DiscordSRV's Discord channel](http://scarsz.me/discord) - come here for quick support and to tell us feature requests  
-![Jenkins-icon](https://androkai.net/bilder/jenkins_favicon.ico) [Build server](http://scarsz.tech:8080/job/DiscordSRV/) - get the absolute latest builds (or old ones) here  
+![Jenkins-icon](https://androkai.net/bilder/jenkins_favicon.ico) [DiscordSRV's build server](http://scarsz.tech:8080/job/DiscordSRV/) - get the absolute latest builds (or old ones) here  
 ![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
 ![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org
 
