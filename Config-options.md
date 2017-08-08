@@ -1,3 +1,7 @@
+***
+**Note: 🏗 This page is under construction and some parts are probably not up to date.**
+***
+
 # BotToken
 This is the token that your bot will use to connect to DiscordSRV. You can find it at the developer page for your bot. https://discordapp.com/developers/applications/me
 
