@@ -56,7 +56,7 @@ If you want to interface DiscordSRV with your plugin, you can do so by adding th
 <dependency>
     <groupId>github.scarsz.discordsrv</groupId>
     <artifactId>DiscordSRV</artifactId>
-    <version>13.0</version>
+    <version>[14.8,)</version>
     <scope>provided</scope>
 </dependency>
 ```
