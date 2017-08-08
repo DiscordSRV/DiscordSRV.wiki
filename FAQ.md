@@ -42,3 +42,6 @@ Instructions for updating to ASM5:
     3. Download SpecialSource v1.7.4 from http://central.maven.org/maven2/net/md-5/SpecialSource/1.7.4/SpecialSource-1.7.4.jar
     4. Copy the jar file to the libraries\net\md-5\SpecialSource\1.7-SNAPSHOT folder
     5. Rename the jar file you just copied to SpecialSource-1.7-SNAPSHOT.jar
+
+### How can I disable a feature/message?
+In most cases by clearing a value in the config like `option: ""`
