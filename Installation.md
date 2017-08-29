@@ -45,7 +45,7 @@ Right click the Discord-channel you want to use for chat between Discord and Min
 ![Copy Channel ID](https://androkai.net/bilder/discordsrv-docu/Step_09_Copy_Channel_ID.png)
 
 Open the config.yml file again.  
-Search for the option `Channels` and replace `NUMERICALCHANNELID` with the copied channel ID.
+Search for the option `Channels` and replace `000000000000000000` with the copied channel ID.
 ```
 Channels: {"global": "219559668236681216"}
 ```
