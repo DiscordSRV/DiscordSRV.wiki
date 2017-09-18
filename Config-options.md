@@ -22,7 +22,7 @@ If you have a chatchannel supporting plugin installed you can define more than o
 `Channels: {"global": "219559668236681216", "admin": "221419146028646401"}`
 
 **Supported chatchannel plugins:**   
-Herochat, Legendchat, LunaChat, TownyChat and VentureChat
+Herochat, Legendchat, LunaChat, TownyChat, UltimateChat and VentureChat
 
 # DiscordConsoleChannelId
 This is the ID of the channel in which the Minecraft server console will be output. To disable this feature set it to `""`. Please do not use the same Discord-channel for chat and console!
