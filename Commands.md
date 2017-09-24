@@ -8,15 +8,15 @@ Shows the link to the Discord server or whatever is defined for "DiscordCommandF
 Shows a list of all commands you have permission for.
 * discordsrv.help (true)
 
-#### `/discord subscribe`
+#### `/discord subscribe` (removed since v15.3)
 Enables receiving messages from Discord for yourself.
 * discordsrv.subscribe (true)
 
-#### `/discord unsubscribe`
+#### `/discord unsubscribe` (removed since v15.3)
 Disables receiving messages from Discord for yourself.
 * discordsrv.unsubscribe (true)
 
-#### `/discord toggle`
+#### `/discord toggle` (removed since v15.3)
 Toggles receiving messages from Discord for yourself.
 * discordsrv.toggle (true)
 
