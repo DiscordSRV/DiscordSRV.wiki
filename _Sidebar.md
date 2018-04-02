@@ -9,7 +9,7 @@
 * [Frequently Asked Questions](https://github.com/Scarsz/DiscordSRV/wiki/FAQ)
 * [Report a bug](https://github.com/Scarsz/DiscordSRV/issues)
 * [Request a feature](https://github.com/Scarsz/DiscordSRV/issues)
-* [Ask for support](https://discord.gg/dnEnQAn)
+* [Ask for support](https://scarsz.me/discord)
 
 ### Development:
 * [Contributing guidelines](https://github.com/Scarsz/DiscordSRV/blob/master/CONTRIBUTING.md)
