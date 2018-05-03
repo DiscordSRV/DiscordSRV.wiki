@@ -19,7 +19,7 @@ groups:
 Open the config and change the `RateLimitSleepVerbose` option to `false`
 
 ### The plugin crashs at serverstart reporting "java.lang.NoClassDefFoundError: com/scarsz/discordsrv/jda/managers/AccountManager"
-The Discord-API "[JDA](https://github.com/DV8FromTheWorld/JDA)", DiscordSRV is using needs something called ASM5 to work. You're apparently running a server with an old ASM version like KCauldron / Thermos. Sadly this is a server software dependent problem and we are unable to fix it within DiscordSRV.
+One of the libraries that DiscordSRV uses "[Reflections](https://github.com/ronmamo/reflections)" requires ASM version **5** to work. You're apparently running a server with an old ASM version (i.e. 4.x) such as kCauldron / Thermos. Sadly this is a server software dependent problem and we are unable to fix it within DiscordSRV without violating plugin guidelines.
 
 #### Fix for Thermos, Cauldron and early KCauldron
 The SpecialSource library included with Thermos uses ASM4. Updating it to the latest version will fix the issue.
