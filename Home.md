@@ -25,7 +25,7 @@ Both the chat and console link are togglable through the configuration file. Som
 
 ## Installation
 
-_If you wish for more detailed instructions visit the [Installation](/Installation)-page!_
+_If you wish for more detailed instructions visit the [Installation](Installation)-page!_
 
 - Create a new application at https://discordapp.com/developers/applications/ and click "Create an Application"
 - On the application's `Bot` page, click "Add Bot" and confirm
