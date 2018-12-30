@@ -6,7 +6,7 @@
 ![Discord-icon](https://androkai.net/bilder/discord_favicon.ico) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support and to tell us feature requests  
 ![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org  
 ![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
-![Jenkins-icon](https://androkai.net/bilder/jenkins_favicon.ico) [DiscordSRV's build server](https://ci.scarsz.me/job/DiscordSRV/) - get the absolute latest builds (or old ones) here
+![Jenkins-icon](https://androkai.net/bilder/jenkins_favicon.ico) [DiscordSRV's build server](http://ci.scarsz.me/project.html?projectId=DiscordSRV) - get the absolute latest builds (or old ones) here
 
 _All versions of DiscordSRV support Craftbukkit/Spigot up from Minecraft 1.7.9_
 
@@ -25,13 +25,13 @@ Both the chat and console link are togglable through the configuration file. Som
 
 ## Installation
 
-_If you wish for more detailed instructions visit the [Installation](https://github.com/Scarsz/DiscordSRV/wiki/Installation)-page!_
+_If you wish for more detailed instructions visit the [Installation](/Installation)-page!_
 
-- Create a new application at https://discordapp.com/developers/applications/me/create
-- On the application's page, click "Create a Bot User" and confirm
+- Create a new application at https://discordapp.com/developers/applications/ and click "Create an Application"
+- On the application's `Bot` page, click "Add Bot" and confirm
 - Install the plugin, run & stop the server, then open the configuration file
 - Paste in the token from the application page to the config
-- Go to https://discordapp.com/oauth2/authorize?scope=bot&client_id=1234567890, replacing the client_id value with your application's client ID and authorize the bot to your server
+- Go to https://discordapp.com/oauth2/authorize?scope=bot&client_id=1234567890, replacing the client_id value with your application's client ID (in the `General Information` tab) and authorize the bot to your server
 - In the channels.json file, input your global chat channel's ID under "global"  
 If you use a chat-plugin with channel-support like HeroChat, LegendChat, LunaChat, TownyChat or VentureChat you can set up more channels here with their linked Discord-channels.  
 _For reference, to obtain a channel ID, go to the cog on the bottom left of Discord, go to the appearances tab, enable developer mode. From there you can right click a guild, channel, user or role and there will be a "Copy ID" option_
@@ -44,7 +44,7 @@ _For reference, to obtain a channel ID, go to the cog on the bottom left of Disc
 First off, thank you from the bottom of my heart for the pizza. If you would like to donate, please send it as friends/family through PayPal to truescarsz@gmail.com - in the note put your Discord username and if you're in DiscordSRV's channel you'll be set as a donator and you'll receive some neat perks in the future. If you donated without the note, send me a PM on Discord and I'll manually check it.
 
 ## Developers
-If you want to interface DiscordSRV with your plugin, you can do so by adding the Maven dependency or adding the plugin jar (DiscordSRV version 11.0+) to your project, extending `DiscordSRVListener`, then overriding the methods in it. For an example of this, see https://github.com/Scarsz/DiscordSRV-ApiTest. Be sure to add "DiscordSRV" to your plugin's plugin.yml depends or softdepends list.
+If you want to interface DiscordSRV with your plugin, you can do so by adding the Maven dependency or adding the plugin jar (DiscordSRV version 11.0+) to your project, extending `DiscordSRVListener`, then overriding the methods in it. For an example of this, see https://github.com/DiscordSRV/DiscordSRV-ApiTest. Be sure to add "DiscordSRV" to your plugin's plugin.yml depends or softdepends list.
 ```
 <repository>
     <id>Scarsz-Jenkins</id>
