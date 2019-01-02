@@ -4,10 +4,14 @@ Create a new application at https://discordapp.com/developers/applications/ by c
 
 ![create application](images/create_application.png)
 
-On the application's `Bot` page, click `Add Bot` and confirm with `Yes, do it!`
+On the application's `Bot` page, click `Add Bot` and confirm with `Yes, do it!` 
 
 ![create a bot](images/create_bot.png)
 ![confirm action](images/create_bot_confirm.png)
+
+***
+**Optional**: The bot's avatar can be changed here
+***
 
 Install the plugin by putting the DiscordSRV.jar in the `plugins`-folder and restarting your server. Then open the configuration file which can be found in `plugins/DiscordSRV/config.yml`
 
@@ -92,12 +96,6 @@ _**For experienced users:** it is also possible to set up rights restricted to s
 Switch to the `Members` tab and add the new `Bot` role to your bot by clicking on the `+` next to the bot's name and choosing the role.
 
 ![Add Bot-rule to bot](images/add_role.png)
-
-***
-
-**Optionally:** Run `/discord setpicture <url>` to set the bot's avatar.
-
-***
 
 **You're done with installing DiscordSRV!**
 
