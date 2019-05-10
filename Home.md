@@ -45,20 +45,33 @@ First off, thank you from the bottom of my heart for the pizza. If you would lik
 
 ## Developers
 If you want to interface DiscordSRV with your plugin, you can do so by adding the Maven dependency or adding the plugin jar (DiscordSRV version 11.0+) to your project, extending `DiscordSRVListener`, then overriding the methods in it. For an example of this, see https://github.com/DiscordSRV/DiscordSRV-ApiTest. Be sure to add "DiscordSRV" to your plugin's plugin.yml depends or softdepends list.
+
+### Maven
 ```
 <repository>
-    <id>Scarsz-Jenkins</id>
-    <url>https://ci.scarsz.me/plugin/repository/everything/</url>
+    <id>Scarsz-Nexus</id>
+    <url>https://nexus.scarsz.me/content/groups/public/</url>
 </repository>
 
 ...
 
 <dependency>
-    <groupId>github.scarsz.discordsrv</groupId>
-    <artifactId>DiscordSRV</artifactId>
-    <version>[14.8,)</version>
+    <groupId>com.discordsrv</groupId>
+    <artifactId>discordsrv</artifactId>
+    <version>1.16.6</version>
     <scope>provided</scope>
 </dependency>
+```
+
+### Gradle
+```
+repositories {
+    maven { url 'https://nexus.scarsz.me/content/groups/public/' }
+}
+
+dependencies {
+    compile 'com.discordsrv:discordsrv:1.16.6'
+}
 ```
 
 ## Data usage
