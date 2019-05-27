@@ -33,7 +33,7 @@ Unlink your Minecraft- from your Discord-account.
 * discordsrv.unlink (op)
 
 
-# Commands for stuff
+# Commands for staff
 
 #### `/discord broadcast <message>` or `/discord bcast <message>`
 Broadcasts a message to the default Discord channel.
@@ -52,7 +52,7 @@ Unlink a players Minecraft- from his Discord-account.
 * discordsrv.unlink.others (op)
 
 #### `/discord debug`
-Sends information for debugging to [GitHubGist](https://gist.github.com/) and returns you a link. If you need help with DiscordSRV visit our [Discord server](https://scarsz.me/discord) and send us the link in the *#support* channel.
+Sends information for debugging to [Scarsz's bin](https://bin.scarsz.me) and returns you a link. If you need help with DiscordSRV visit our [Discord server](https://scarsz.me/discord) and send us the link in the *#support* channel.
 * discordsrv.debug (op)
 
 #### `/discord reload`
