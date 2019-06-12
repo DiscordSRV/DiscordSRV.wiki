@@ -6,7 +6,7 @@
 0. The whitelist should be off, controlling players joining is handled by RequireLinked4Gameplay
 1. Download both plugins and put them in the `plugins` folder
 2. Set up DiscordSRV: [Installation guide](https://github.com/DiscordSRV/DiscordSRV/wiki/Installation)  
-* Configuring a chat and console channel __isn't__ required (you can disable them by settings them to: `Channels: {}` / `DiscordConsoleChannelId: ""`
+* Configuring a chat and console channel __isn't__ required (you can disable them by settings them to: `Channels: {}` / `DiscordConsoleChannelId: ""`)
 3. Configure RequireLinked4Gameplay  
   
 **BypassNames**: players that will be able to join the server no matter if they are linked or not (good for staff members)  
