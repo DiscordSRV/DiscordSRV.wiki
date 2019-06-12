@@ -3,7 +3,7 @@
 - RequireLinked4Gameplay (v1.3.0+ [Releases](https://github.com/DiscordSRV/RequireLinked4Gameplay/releases))
 
 ## Setting up
-0. The whitelist should off, controlling players joining is handled by RequireLinked4Gameplay
+0. The whitelist should be off, controlling players joining is handled by RequireLinked4Gameplay
 1. Download both plugins and put them in the `plugins` folder
 2. Set up DiscordSRV: [Installation guide](https://github.com/DiscordSRV/DiscordSRV/wiki/Installation)  
 * Configuring a chat and console channel __isn't__ required (you can disable them by settings them to: `Channels: {}` / `DiscordConsoleChannelId: ""`
