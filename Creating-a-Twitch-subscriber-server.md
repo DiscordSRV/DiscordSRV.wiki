@@ -12,7 +12,7 @@
 **BypassNames**: players that will be able to join the server no matter if they are linked or not (good for staff members)  
 **NotLinkedMessage**: the message that is sent to players that aren't linked (make sure to change the Discord server invite link)  
   
-**SubscriberRoleRequired**: if the player needs a subscriber role or subscriber roles to join the server  
-**SubscriberRolesRequireAll**: _true_: one of the role ids is required, _false_: all of them are required  
+**SubscriberRoleRequired**: if the players need a subscriber role or subscriber roles to join the server  
+**SubscriberRolesRequireAll**: _true_: all of the roles is required, _false_: one of the roles is required  
 **SubscriberMessage**: the message when the player doesn't have the subscriber role or subscriber roles on the Discord server
-**SubscriberRoleIds**: the role ids for the above options
+**SubscriberRoleIds**: the role ids for the roles mentioned above
