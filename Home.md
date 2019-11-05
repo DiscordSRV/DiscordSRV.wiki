@@ -3,10 +3,10 @@
 # DiscordSRV
 **The most powerful, configurable, open-source Discord bridge plugin out there.**
 
-![Discord-icon](https://androkai.net/bilder/discord_favicon.ico) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support and to tell us feature requests  
+![Discord-icon](https://cdn.discordapp.com/emojis/230375733996814336.png?size=16) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support and to tell us feature requests  
 ![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org  
 ![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
-~![Jenkins-icon](https://androkai.net/bilder/jenkins_favicon.ico) [DiscordSRV's build server](http://ci.scarsz.me/project.html?projectId=DiscordSRV) - get the absolute latest builds (or old ones) here~  
+~![Jenkins-icon](https://jenkins.io/favicon-16x16.png) [DiscordSRV's build server](http://ci.scarsz.me/project.html?projectId=DiscordSRV) - get the absolute latest builds (or old ones) here~  
 Currently, builds are handled in the [#builds](https://discordapp.com/channels/135634590575493120/393152728043487243/) channel of our [Discord](http://scarsz.me/discord) server.
 
 _All versions of DiscordSRV support Craftbukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.14.4+_
