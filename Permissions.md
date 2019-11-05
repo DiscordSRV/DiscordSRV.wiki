@@ -1,5 +1,5 @@
 # Master permissions
-These are super permissions that grant a bunch of standard permissions for the use case. Generally, these two permissions are the ones you need to mess with.
+These are super permissions that grant a bunch of standard permissions for your use case. Generally, these two parent permissions are the ones you should use.
 
 ## discordsrv.player
 **Description:** parent permission of player-related functions of DiscordSRV
@@ -9,9 +9,9 @@ These are super permissions that grant a bunch of standard permissions for the u
 **Children:**
 * [discordsrv.chat](#discordsrvchat)
 * [discordsrv.help](#discordsrvhelp)
-* [discordsrv.subscribe](#discordsrvsubscribe) (removed since v15.3)
-* [discordsrv.unsubscribe](#discordsrvunsubscribe) (removed since v15.3)
-* [discordsrv.toggle](#discordsrvtoggle) (removed since v15.3)
+* ~~[discordsrv.subscribe](#discordsrvsubscribe)~~ (removed since v15.3)
+* ~~[discordsrv.unsubscribe](#discordsrvunsubscribe)~~ (removed since v15.3)
+* ~~[discordsrv.toggle](#discordsrvtoggle)~~ (removed since v15.3)
 * [discordsrv.link](#discordsrvlink)
 * [discordsrv.linked](#discordsrvlinked)
 
@@ -41,27 +41,27 @@ These are individual permissions that can be given or taken away to fine tune wh
 **Default:** true
 
 ## discordsrv.silentjoin
-**Description:** whether or not to have join messages for players with this permission to be silenced
+**Description:** whether or not to have join messages silenced for players with this permission
 
 **Default:** false
 
 ## discordsrv.silentquit
-**Description:** whether or not to have quit messages for players with this permission to be silenced
+**Description:** whether or not to have quit messages silenced for players with this permission
 
 **Default:** false
 
 ## discordsrv.help
-**Description:** whether or not the player is able to display command help for DiscordSRV
+**Description:** whether or not the player is able to run DiscordSRV's help command
 
 **Default:** true
 
 ## discordsrv.updatenotification
-**Description:** whether or not the player should be told if there's an update to DiscordSRV when joining
+**Description:** whether or not the player should be told if there's an update to DiscordSRV upon joining
 
 **Default:** op
 
 ## discordsrv.bcast
-**Description:** whether or not the player is able to broadcast messages to the main text channel of DiscordSRV
+**Description:** whether or not the player is able to run DiscordSRV's broadcast command
 
 **Default:** op
 
@@ -109,7 +109,7 @@ These are individual permissions that can be given or taken away to fine tune wh
 **Default:** op
 
 ## discordsrv.unlink.others
-**Description:** whether or not the player is able to unlink other people's accounts
+**Description:** whether or not the player is able to unlink other people's Minecraft accounts from their Discord accounts
 
 **Default:** op
 
@@ -123,7 +123,7 @@ These are individual permissions that can be given or taken away to fine tune wh
 
 **Default:** op
 
-## discordsrv.sync.\<roleid\>
-**Description:** roles which should be added to the player after account was linked, each role-id must be added to config.yml first
+## discordsrv.sync.<roleid\>
+**Description:** roles which should be added to the player after account was linked, each role-id must be added to the [config.yml](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml) first
 
 **Default:** false

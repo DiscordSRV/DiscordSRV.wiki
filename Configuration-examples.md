@@ -2,18 +2,18 @@
 **Note: 🏗 This page is under construction.**
 ***
 
-At first start of DiscordSRV a new `config.yml` and `messages.yml` is automatically generated within `plugins/DiscordSRV/` which contains lots of comments to explain all the different config-options.
+When you first start up DiscordSRV, a new `config.yml` and `messages.yml` is automatically generated within `plugins/DiscordSRV/`. These config files contain lots of comments to explain all the different config options.
 
-Latest config from stable branch: [config.yml](https://github.com/Scarsz/DiscordSRV/blob/master/src/main/resources/config/en.yml) | [messages.yml](https://github.com/Scarsz/DiscordSRV/blob/master/src/main/resources/messages/en.yml)  
-Latest config from development branch: [config.yml](https://github.com/Scarsz/DiscordSRV/blob/develop/src/main/resources/en/config.yml) | [messages.yml](https://github.com/Scarsz/DiscordSRV/blob/develop/src/main/resources/messages/en.yml)
+Latest config from stable branch: [config.yml](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml) | [messages.yml](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/messages/en.yml)  
+Latest config from development branch: [config.yml](https://github.com/DiscordSRV/DiscordSRV/blob/develop/src/main/resources/en/config.yml) | [messages.yml](https://github.com/DiscordSRV/DiscordSRV/blob/develop/src/main/resources/messages/en.yml)  
 
-The following part contains some examples to show the possibilities given by DiscordSRV.
+The following part contains some use cases to showcase the possibilities given by using DiscordSRV.
 
 ***
 
 ### Only show errors in console-channel
 
-If you want to use your console-channel to only inform you about problems you can achieve that by using:
+If you want to use your console-channel to only inform you about problems, you can achieve that by using:
 ```
 DiscordConsoleChannelLevels: ["error"]
 ```
