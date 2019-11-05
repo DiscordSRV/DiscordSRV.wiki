@@ -6,34 +6,35 @@
 ![Discord-icon](https://androkai.net/bilder/discord_favicon.ico) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support and to tell us feature requests  
 ![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org  
 ![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
-![Jenkins-icon](https://androkai.net/bilder/jenkins_favicon.ico) [DiscordSRV's build server](http://ci.scarsz.me/project.html?projectId=DiscordSRV) - get the absolute latest builds (or old ones) here
+~![Jenkins-icon](https://androkai.net/bilder/jenkins_favicon.ico) [DiscordSRV's build server](http://ci.scarsz.me/project.html?projectId=DiscordSRV) - get the absolute latest builds (or old ones) here~  
+Currently, builds are handled in the [#builds](https://discordapp.com/channels/135634590575493120/393152728043487243/) channel of our [Discord](http://scarsz.me/discord) server.
 
-_All versions of DiscordSRV support Craftbukkit/Spigot up from Minecraft 1.7.9_
+_All versions of DiscordSRV support Craftbukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.14.4+_
 
 ## Features
-- Bridge Minecraft and Discord chats
-- Console-channel - manage your server from everywhere
-- Highly customize-able
-- Support for popular chat-plugins (EssentialsChat, HeroChat, LegendChat, LunaChat, MChat, TownyChat, UltimateChat, VentureChat, ...)
+- Bridge between Minecraft and Discord chats
+- Forward your Minecraft Console to a text channel
+- Highly customizable
+- Support for popular chat plugins (EssentialsChat, HeroChat, LegendChat, LunaChat, MChat, TownyChat, UltimateChat, VentureChat, etc.)
 
 ## Intended usage
-Using this plugin, you are able to give players the ability to chat in-game with players on your Discord server as well as having people on the Discord server be able to chat with people in the server - this is useful for the situation of someone not being at their computer and being able to talk in-game.
+By using this plugin, you are able to give players the ability to chat in-game with players on your Discord server as well as having people on the Discord server be able to chat with people in the server - This can be useful for players that still want to communicate with players in-game, but can't access the Minecraft server for whatever reason.
 
-As well as that, this plugin also has a remote console feature. You can designate a text channel for the plugin to listen on where messages sent to that channel are run as commands by the server console. You should restrict sending this channel to a developer or high ranking role only. Due to how Discord's permissions work, though, you can have some server roles being able to see the console, yet not being able to send messages in that channel, thus creating a read-only console for trusted staff members.
+This plugin also has a remote console feature. You can designate a text channel for the plugin to forward console messages to, which also run all messages sent as commands by the server console. (You should restrict sending this channel to a developer or high ranking role only.) Due to how Discord's permissions work, you can have some server roles have access to see the console, while also not allowing them to send messages in that channel, thus creating a read-only console for trusted staff members.
 
-Both the chat and console link are togglable through the configuration file. Some, but not all, options can be refreshed with `/discord reload`, by an OP.
+Both chat and console are toggleable through the configuration file. Some, but not all, options can be refreshed with `/discord reload`, by an OP.
 
 ## Installation
 
-_If you wish for more detailed instructions visit the [Installation](Installation)-page!_
+_If you wish for more detailed instructions visit the [Installation](Installation) page!_
 
-- Create a new application at https://discordapp.com/developers/applications/ and click "Create an Application"
-- On the application's `Bot` page, click "Add Bot" and confirm
+- Create a new application at https://discordapp.com/developers/applications/ and click "New Application"
+- On the application's `Bot` page, click "Add Bot" and then confirm
 - Install the plugin, run & stop the server, then open the configuration file
 - Paste in the token from the application page to the config
-- Go to https://discordapp.com/oauth2/authorize?scope=bot&client_id=1234567890, replacing the client_id value with your application's client ID (in the `General Information` tab) and authorize the bot to your server
-- In the channels.json file, input your global chat channel's ID under "global"  
-If you use a chat-plugin with channel-support like HeroChat, LegendChat, LunaChat, TownyChat or VentureChat you can set up more channels here with their linked Discord-channels.  
+- Go to https\://discordapp.com/oauth2/authorize?scope=bot&client_id=1234567890, replacing the client_id value with your application's client ID (in the `General Information` tab) and authorize the bot to your server
+- In the config.json file, input your global chat channel's ID under "global"  
+If you use a chat plugin with channel support (like the list of supported plugins in [Features](Features)) you can set up more channels here with their linked Discord channels.  
 _For reference, to obtain a channel ID, go to the cog on the bottom left of Discord, go to the appearances tab, enable developer mode. From there you can right click a guild, channel, user or role and there will be a "Copy ID" option_
 - Optionally add a console channel's ID in the main config.yml
 - Give your bot rights to read/write and manage channels
@@ -76,7 +77,7 @@ dependencies {
 
 ## Data usage
 ### Data collection
-Anything and everything shown at https://bstats.org/plugin/bukkit/DiscordSRV will be visible to the public with your server included in the statistics. This is only for statistics, no private information of your server is sent. If you don't want your server included in this, specify the config option `MetricsDisabled` and set it to `true` in the config.yml file.
+Anything and everything shown at https://bstats.org/plugin/bukkit/DiscordSRV will be visible to the public with your server included in the statistics. This is only for statistics; no private information of your server is sent. If you don't want your server included in this, specify the config option `MetricsDisabled` and set it to `true` in the config.yml file.
 
 ### Update checking
 I have absolutely no clue why you would want to disable this, but if you do, specify the config option `UpdateCheckDisabled` and set it to `true` in the config.yml file.
