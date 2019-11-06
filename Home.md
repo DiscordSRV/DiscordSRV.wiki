@@ -46,7 +46,7 @@ If you want to interface DiscordSRV with your plugin, you can do so by adding th
 <dependency>
     <groupId>com.discordsrv</groupId>
     <artifactId>discordsrv</artifactId>
-    <version>1.16.6</version>
+    <version>1.18</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -58,7 +58,7 @@ repositories {
 }
 
 dependencies {
-    compile 'com.discordsrv:discordsrv:1.16.6'
+    compile 'com.discordsrv:discordsrv:1.18.0'
 }
 ```
 
