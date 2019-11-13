@@ -1,24 +1,14 @@
-# Commands for players
+Aliases: `discord`/`discordsrv`
+
+## Commands for players
 
 #### `/discord`
-Shows whatever is defined for "[DiscordCommandFormat](https://github.com/DiscordSRV/DiscordSRV/blob/35bc27bf421604a08ea637646123433ee9794e69/src/main/resources/messages/en.yml#L188)" in the [`messages.yml`](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/messages/en.yml) file
+Shows whatever is defined for "[DiscordCommandFormat](../blob/35bc27bf421604a08ea637646123433ee9794e69/src/main/resources/messages/en.yml#L188)" in the [`messages.yml`](../blob/master/src/main/resources/messages/en.yml) file
 * no permission available
 
 #### `/discord help` or `/discord ?`
 Shows a list of all commands you have permission for.
 * discordsrv.help (true)
-
-#### ~~`/discord subscribe`~~ (removed since v15.3)
-~~Enables receiving messages from Discord for yourself.~~
-* ~~discordsrv.subscribe (true)~~
-
-#### ~~`/discord unsubscribe`~~ (removed since v15.3)
-~~Disables receiving messages from Discord for yourself.~~
-* ~~discordsrv.unsubscribe (true)~~
-
-#### ~~`/discord toggle`~~ (removed since v15.3)
-~~Toggles receiving messages from Discord for yourself.~~
-* ~~discordsrv.toggle (true)~~
 
 #### `/discord linked`
 Shows if your Minecraft account is linked with a discord account.
@@ -33,9 +23,9 @@ Unlink your Discord account from your Minecraft account.
 * discordsrv.unlink (op)
 
 
-# Commands for staff
+## Commands for staff
 
-#### `/discord broadcast <message>` or `/discord bcast <message>`
+#### `/discord broadcast <ChannelID/ChannelName> <message>` or `/discord bcast <ChannelID/ChannelName> <message>`
 Broadcasts a message to the **default** Discord channel.
 * discordsrv.bcast (op)
 
@@ -58,3 +48,17 @@ Sends information for debugging to [Scarsz's bin](https://bin.scarsz.me) and ret
 #### `/discord reload`
 Reloads the plugin. (Some changes require a server restart.)
 * discordsrv.reload (op)
+
+## Deprecated
+
+#### ~~`/discord subscribe`~~ (removed since v15.3)
+~~Enables receiving messages from Discord for yourself.~~
+* ~~discordsrv.subscribe (true)~~
+
+#### ~~`/discord unsubscribe`~~ (removed since v15.3)
+~~Disables receiving messages from Discord for yourself.~~
+* ~~discordsrv.unsubscribe (true)~~
+
+#### ~~`/discord toggle`~~ (removed since v15.3)
+~~Toggles receiving messages from Discord for yourself.~~
+* ~~discordsrv.toggle (true)~~

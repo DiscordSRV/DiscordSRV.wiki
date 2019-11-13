@@ -79,17 +79,17 @@ _Make sure the the new Bot role is on top of the list above all the roles or the
 ![create bot role](images/create_bot_role.png)
 
 _**For experienced users:** it is also possible to set up rights restricted to single channels. The bot needs these permissions:_  
-`Manage Roles` - for [role synchronization](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml#L215) and [adding roles to linked players](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml#L191)  
-`Manage Channels` - for [channel topic updater](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml#L173)  
-`Ban Members` - for [ban synchronization](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml#L241)  
-`Manage Nicknames` - for [name synchronization](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml#L206)  
-`Manage Webhooks` - for [experimental webhook usage](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml#L29)  
-`Read Text Channels & See Voice Channels` - for chat from [Discord to Minecraft](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml#L44)  
-`Send Messages` - for chat from [Minecraft to Discord](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml#L44), [console channel](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml#L98) and some [command-output](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml#L124)  
+`Manage Roles` - for [role synchronization](../blob/master/src/main/resources/config/en.yml#L215) and [adding roles to linked players](../blob/master/src/main/resources/config/en.yml#L191)  
+`Manage Channels` - for [channel topic updater](../blob/master/src/main/resources/config/en.yml#L173)  
+`Ban Members` - for [ban synchronization](../blob/master/src/main/resources/config/en.yml#L241)  
+`Manage Nicknames` - for [name synchronization](../blob/master/src/main/resources/config/en.yml#L206)  
+`Manage Webhooks` - for [experimental webhook usage](../blob/master/src/main/resources/config/en.yml#L29)  
+`Read Text Channels & See Voice Channels` - for chat from [Discord to Minecraft](../blob/master/src/main/resources/config/en.yml#L44)  
+`Send Messages` - for chat from [Minecraft to Discord](../blob/master/src/main/resources/config/en.yml#L44), [console channel](../blob/master/src/main/resources/config/en.yml#L98) and some [command-output](../blob/master/src/main/resources/config/en.yml#L124)  
 `Manage Messages` - for Message deletion features  
 `Embed Links` - optionally for embedding ingame-posted links  
-`Mention Everyone` - for mentioning @everyone if removed from [cut phrases in config.yml](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml#L169)  
-`Add Reactions` - for when the bot reacts with "💬" and "❗" to notify a [truncated message](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml#L50) is being sent from Discord to Minecraft
+`Mention Everyone` - for mentioning @everyone if removed from [cut phrases in config.yml](../blob/master/src/main/resources/config/en.yml#L169)  
+`Add Reactions` - for when the bot reacts with "💬" and "❗" to notify a [truncated message](../blob/master/src/main/resources/config/en.yml#L50) is being sent from Discord to Minecraft
 
 ***
 
@@ -101,4 +101,4 @@ Switch to the `Members` tab and add the new `Bot` role to your bot by clicking o
 
 **You're done with installing DiscordSRV!**
 
-Now run through all the config's options in [`config.yml`](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml). You'll be surprised with how many features this plugin has.
+Now run through all the config's options in [`config.yml`](../blob/master/src/main/resources/config/en.yml). You'll be surprised with how many features this plugin has.

@@ -4,8 +4,8 @@
 
 When you first start up DiscordSRV, a new `config.yml` and `messages.yml` is automatically generated within `plugins/DiscordSRV/`. These config files contain lots of comments to explain all the different config options.
 
-Latest config from stable branch: [config.yml](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml) | [messages.yml](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/messages/en.yml)  
-Latest config from development branch: [config.yml](https://github.com/DiscordSRV/DiscordSRV/blob/develop/src/main/resources/en/config.yml) | [messages.yml](https://github.com/DiscordSRV/DiscordSRV/blob/develop/src/main/resources/messages/en.yml)  
+Latest config from stable branch: [config.yml](../blob/master/src/main/resources/config/en.yml) | [messages.yml](../blob/master/src/main/resources/messages/en.yml)  
+Latest config from development branch: [config.yml](../blob/develop/src/main/resources/en/config.yml) | [messages.yml](../blob/develop/src/main/resources/messages/en.yml)  
 
 The following part contains some use cases to showcase the possibilities given by using DiscordSRV.
 

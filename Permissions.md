@@ -9,9 +9,6 @@ These are super permissions that grant a bunch of standard permissions for your 
 **Children:**
 * [discordsrv.chat](#discordsrvchat)
 * [discordsrv.help](#discordsrvhelp)
-* ~~[discordsrv.subscribe](#discordsrvsubscribe)~~ (removed since v15.3)
-* ~~[discordsrv.unsubscribe](#discordsrvunsubscribe)~~ (removed since v15.3)
-* ~~[discordsrv.toggle](#discordsrvtoggle)~~ (removed since v15.3)
 * [discordsrv.link](#discordsrvlink)
 * [discordsrv.linked](#discordsrvlinked)
 
@@ -80,24 +77,6 @@ These are individual permissions that can be given or taken away to fine tune wh
 
 **Default:** op
 
-## ~~discordsrv.subscribe~~
-**Description:** whether or not the player is able to subscribe to Discord messages being sent to them  
-**Notice:** The subscription system was removed in version 15.3 due to low usage and unrecoverable problems with use of chat channel supporting plugins.
-
-**Default:** true
-
-## ~~discordsrv.unsubscribe~~
-**Description:** whether or not the player is able to unsubscribe from Discord messages being sent to them  
-**Notice:** The subscription system was removed in version 15.3 due to low usage and unrecoverable problems with use of chat channel supporting plugins.
-
-**Default:** true
-
-## ~~discordsrv.toggle~~
-**Description:** whether or not the player is able to toggle their subscription status to Discord messages  
-**Notice:** The subscription system was removed in version 15.3 due to low usage and unrecoverable problems with use of chat channel supporting plugins.
-
-**Default:** true
-
 ## discordsrv.link
 **Description:** whether or not the player is able to link their Minecraft account to their Discord account
 
@@ -124,6 +103,26 @@ These are individual permissions that can be given or taken away to fine tune wh
 **Default:** op
 
 ## discordsrv.sync.<roleid\>
-**Description:** roles which should be added to the player after account was linked, each role-id must be added to the [config.yml](https://github.com/DiscordSRV/DiscordSRV/blob/master/src/main/resources/config/en.yml) first
+**Description:** roles which should be added to the player after account was linked, each RoleID must be added to the [config.yml](../blob/master/src/main/resources/config/en.yml) first
 
 **Default:** false
+
+# Deprecated
+
+## ~~discordsrv.subscribe~~
+**Description:** whether or not the player is able to subscribe to Discord messages being sent to them  
+**Notice:** The subscription system was removed in version 15.3 due to low usage and unrecoverable problems with use of chat channel supporting plugins.
+
+**Default:** true
+
+## ~~discordsrv.unsubscribe~~
+**Description:** whether or not the player is able to unsubscribe from Discord messages being sent to them  
+**Notice:** The subscription system was removed in version 15.3 due to low usage and unrecoverable problems with use of chat channel supporting plugins.
+
+**Default:** true
+
+## ~~discordsrv.toggle~~
+**Description:** whether or not the player is able to toggle their subscription status to Discord messages  
+**Notice:** The subscription system was removed in version 15.3 due to low usage and unrecoverable problems with use of chat channel supporting plugins.
+
+**Default:** true

@@ -3,36 +3,36 @@
 # DiscordSRV
 **The most powerful, configurable, open-source Discord bridge plugin out there.**
 
-![Discord-icon](https://cdn.discordapp.com/emojis/230375733996814336.png?size=16) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support and to tell us feature requests  
+![Discord-icon](https://scarsz.me/di.png) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support 
 ![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org  
 ![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
 ~~![Jenkins](https://jenkins.io/favicon-16x16.png)![TeamCity-icon](https://www.jetbrains.com/favicon-16x16.png) [DiscordSRV's build server](http://ci.scarsz.me/project.html?projectId=DiscordSRV) - get the absolute latest builds (or old ones) here~~  
-Currently, builds are handled in the [#builds](https://discordapp.com/channels/135634590575493120/393152728043487243/) channel of our [Discord](http://scarsz.me/discord) server.
+Builds are currently handled in the [#builds](https://discordapp.com/channels/135634590575493120/393152728043487243/) channel of our [Discord](http://scarsz.me/discord) server.
 
-_All versions of DiscordSRV support Craftbukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.14.4+_
+_All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.14.4_
 
 ## Features
-- Bridge between Minecraft and Discord chats
-- Forward your Minecraft Console to a text channel
 - Highly customizable
-- Support for popular chat plugins (EssentialsChat, HeroChat, LegendChat, LunaChat, MChat, TownyChat, UltimateChat, VentureChat, etc.)
+- Bridge between Minecraft and Discord chats
+- Forward your Minecraft Console to a Discord text channel
+- Support for popular chat plugins (EssentialsChat, HeroChat, LegendChat, LunaChat, MChat, TownyChat, UltimateChat, VentureChat)
 
 ## Intended usage
-By using this plugin, you are able to give players the ability to chat in-game with players on your Discord server as well as having people on the Discord server be able to chat with people in the server - This can be useful for players that still want to communicate with players in-game, but can't access the Minecraft server for whatever reason.
+By using this plugin, you are able to give players the ability to chat in-game with players on your Discord server, as well as having people on the Discord server be able to chat with people in the minecraft server - This can be useful for players that still want to communicate with players in-game, but can't access the Minecraft server for whatever reason.
 
-This plugin also has a remote console feature. You can designate a text channel for the plugin to forward console messages to, which also run all messages sent as commands by the server console (You should restrict sending this channel to a developer or high ranking role only). Due to how Discord's permissions work, you can have some server roles have access to see the console, while also not allowing them to send messages in that channel, thus creating a read-only console for trusted staff members.
+This plugin has a remote console feature. You can designate a text channel for the plugin to forward console messages, which also runs all messages sent into that channel as commands by the server console (You should restrict sending this channel to a developer or high ranking role only). Due to how Discord's permissions work, you can have some server roles have access to see the console, while also not allowing them to send messages in that channel, thus creating a read-only console for trusted staff members.
 
-Both chat and console are toggleable through the configuration file. Some options can be refreshed with `/discord reload` by an OP or player with the `discordsrv.reload` permission.
+Both chat and console are toggleable through the configuration file. Some options can be refreshed with `/discordsrv:discord reload` by an OP or player with the `discordsrv.reload` permission.
 
 ## Installation
 
 Visit the [Installation](Installation) page for clear and in-depth instructions on installing and setting up DiscordSRV.
 
 ## Donations
-First off, thank you from the bottom of my heart for the pizza. If you would like to donate, please send it as friends/family through PayPal to truescarsz@gmail.com - in the note, put your Discord username. If you're in DiscordSRV's Discord server you'll be set as a donator and you'll receive some neat perks in the future. If you donated without the note, send me a PM on Discord and I'll manually check it.
+First off, thank you from the bottom of my heart for the pizza. If you would like to donate, please send it as friends/family through PayPal to truescarsz@gmail.com - in the note, put your Discord username. If you're in DiscordSRV's Discord server you'll be set as a donator and you'll receive some neat perks in the future. If you donated without the note, send me a DM on Discord and I'll manually check it.
 
 ## Developers
-If you want to interface DiscordSRV with your plugin, you can do so by adding the Maven dependency or adding the plugin jar (DiscordSRV version 11.0+) to your project, extending `DiscordSRVListener`, then overriding the methods in it. For an example of this, see https://github.com/DiscordSRV/DiscordSRV-ApiTest. Be sure to add "DiscordSRV" to your plugin's plugin.yml depends/softdepends list.
+If you want to interface DiscordSRV with your plugin, you can do so by adding the Maven dependency or adding the plugin jar (DiscordSRV version 11.0+) to your project, extending `DiscordSRVListener`, then overriding the methods in it. For an example of this, see [DiscordSRV-ApiTest](/DiscordSRV/DiscordSRV-ApiTest). Be sure to add "DiscordSRV" to your plugin's `plugin.yml` depends/softdepends list.
 
 ### Maven
 ```
