@@ -1,7 +1,7 @@
 ![DiscordSRV](https://camo.githubusercontent.com/9cc1efdcac8dbb65b27fce0fd960e9bb306484d3/687474703a2f2f692e696d6775722e636f6d2f56544a746c6c692e706e67)  
 # DiscordSRV
 **The most powerful, configurable, open-source Discord bridge plugin out there.**  
-![Discord-icon](https://scarsz.me/di.png) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support 
+![Discord-icon](https://scarsz.me/di.png) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support  
 ![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org  
 ![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
 ~~![Jenkins](https://jenkins.io/favicon-16x16.png)![TeamCity-icon](https://www.jetbrains.com/favicon-16x16.png) [DiscordSRV's build server](http://ci.scarsz.me/project.html?projectId=DiscordSRV) - get the absolute latest builds (or old ones) here~~  
