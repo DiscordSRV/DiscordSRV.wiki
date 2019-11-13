@@ -36,27 +36,27 @@ would translate to
 
 [Experiment_MCDiscordReserializer](Configuration#Experiment_MCDiscordReserializer) | [PrintGuildsAndChannels](Configuration#PrintGuildsAndChannels) | [ForceTLSv12](Configuration#ForceTLSv12) | [PartnerPebbleHost](Configuration#PartnerPebbleHost) | [DisabledPluginHooks](Configuration#DisabledPluginHooks) | [DiscordGameStatus](Configuration#DiscordGameStatus)
 
-> [DiscordChatChannel..](Configuration#) (`DiscordToMinecraft`, `MinecraftToDiscord`, `TruncateLength`, `TranslateMentions`, `Prefix`, `RolesAllowedToUseColorCodesInChat`, `BroadcastDiscordMessagesToConsole`, `RequireLinkedAccount`, `BlockBots`, `BlockedIds`, `ColorTranslations`, `RolesSelectionAsWhitelist`, `RolesSelection`)  
+> [DiscordChatChannel..](Configuration#DiscordChatChannel) (`DiscordToMinecraft`, `MinecraftToDiscord`, `TruncateLength`, `TranslateMentions`, `Prefix`, `RolesAllowedToUseColorCodesInChat`, `BroadcastDiscordMessagesToConsole`, `RequireLinkedAccount`, `BlockBots`, `BlockedIds`, `ColorTranslations`, `RolesSelectionAsWhitelist`, `RolesSelection`)  
 
-> [DiscordConsoleChannel..](Configuration#) (`LogRefreshRateInSeconds`,  `UsageLog`,  `BlacklistActsAsWhitelist`,  `BlacklistedCommands`,  `DoNotSendPhrasesActsAsWhitelist`,  `DoNotSendPhrases`,  `RegexFilter`,  `RegexReplacement`,  `Levels`)  
+> [DiscordConsoleChannel..](Configuration#DiscordConsoleChannel) (`LogRefreshRateInSeconds`,  `UsageLog`,  `BlacklistActsAsWhitelist`,  `BlacklistedCommands`,  `DoNotSendPhrasesActsAsWhitelist`,  `DoNotSendPhrases`,  `RegexFilter`,  `RegexReplacement`,  `Levels`)  
 
-> [DiscordChatChannelConsoleCommand..](Configuration#) (`Enabled`, `NotifyErrors`, `Prefix`, `RolesAllowed`, `Whitelist`, `WhitelistBypassRoles`, `WhitelistActsAsBlacklist`, `Expiration`, `ExpirationDeleteRequest`)  
+> [DiscordChatChannelConsoleCommand..](Configuration#DiscordChatChannelConsoleCommand) (`Enabled`, `NotifyErrors`, `Prefix`, `RolesAllowed`, `Whitelist`, `WhitelistBypassRoles`, `WhitelistActsAsBlacklist`, `Expiration`, `ExpirationDeleteRequest`)  
 
-> [DiscordChatChannelListCommand..](Configuration#) (`Enabled`, `Message`, `Expiration`, `ExpirationDeleteRequest`)  
+> [DiscordChatChannelListCommand..](Configuration#DiscordChatChannelListCommand) (`Enabled`, `Message`, `Expiration`, `ExpirationDeleteRequest`)  
 
-> [DiscordChatChannel..](Configuration#) (`BlockedPhrases`, `CutPhrases`, `Regex`, `RegexReplacement`)  
+> [DiscordChatChannel..](Configuration#DiscordChatChannel) (`BlockedPhrases`, `CutPhrases`, `Regex`, `RegexReplacement`)  
 
-> [ChannelTopicUpdater..](Configuration#) (`ChannelTopicsAtShutdownEnabled`, `RateInMinutes`)  
+> [ChannelTopicUpdater..](Configuration#ChannelTopicUpdater) (`ChannelTopicsAtShutdownEnabled`, `RateInMinutes`)  
 
 [DiscordCannedResponses](Configuration#DiscordCannedResponses)  
 
-> [MinecraftDiscordAccount..](Configuration#) (`LinkedConsoleCommands`, `UnlinkedConsoleCommands`, `LinkedRoleNameToAddUserTo`, `LinkedSetDiscordNicknameAsInGameName`, `LinkedAllowRelinkBySendingANewCode`)  
+> [MinecraftDiscordAccount..](Configuration#MinecraftDiscordAccount) (`LinkedConsoleCommands`, `UnlinkedConsoleCommands`, `LinkedRoleNameToAddUserTo`, `LinkedSetDiscordNicknameAsInGameName`, `LinkedAllowRelinkBySendingANewCode`)  
 
-> [GroupRoleSynchronization..](Configuration#) (`RoleIdsToSync`, `CycleTime`, `RemoveRolesOnUnlink`)  
+> [GroupRoleSynchronization..](Configuration#GroupRoleSynchronization) (`RoleIdsToSync`, `CycleTime`, `RemoveRolesOnUnlink`)  
 
-> [ServerWatchdog..](Configuration#) (`Enabled`, `Timeout`, `MessageCount`)  
+> [ServerWatchdog..](Configuration#ServerWatchdog) (`Enabled`, `Timeout`, `MessageCount`)  
 
-> [BanSynchronization..](Configuration#) (`DiscordToMinecraft`, `DiscordToMinecraftReason`, `MinecraftToDiscord`)
+> [BanSynchronization..](Configuration#BanSynchronization) (`DiscordToMinecraft`, `DiscordToMinecraftReason`, `MinecraftToDiscord`)
 
 ### ConfigVersion
 This is for the plugin to handle config updates. This is not something you should modify manually.
@@ -440,7 +440,7 @@ What gets displayed as the kick reason if the player unlinks in-game.
 
 > [MinecraftPlayer..](Configuration#MinecraftPlayer) (`JoinMessageFormat`, `FirstJoinMessageFormat`, `LeaveMessageFormat`, `DeathMessageFormat`, `AchievementMessagesFormat`)
 
-> [ChannelTopicUpdater..](Configuration#ChannelTopicUpdater) (`ChatChannelTopicFormat`, `ConsoleChannelTopicFormat`, `ChatChannelTopicAtServerShutdownFormat`, `ConsoleChannelTopicAtServerShutdownFormat`)
+> [ChannelTopicUpdater..](Configuration#ChannelTopicUpdater-Format) (`ChatChannelTopicFormat`, `ConsoleChannelTopicFormat`, `ChatChannelTopicAtServerShutdownFormat`, `ConsoleChannelTopicAtServerShutdownFormat`)
 
 [DiscordCommandFormat](Configuration#DiscordCommandFormat)
 
