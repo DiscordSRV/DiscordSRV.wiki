@@ -58,15 +58,15 @@ would translate to
 
 > [BanSynchronization..](Configuration#) (`DiscordToMinecraft`, `DiscordToMinecraftReason`, `MinecraftToDiscord`)
 
-#### ConfigVersion
+### ConfigVersion
 This is for the plugin to handle config updates. This is not something you should modify manually.
 
 
-#### BotToken[⁽¹⁾]
+### BotToken[⁽¹⁾]
 This is the token that your bot will use to connect to DiscordSRV. You can find it at the developer page for your bot. https://discordapp.com/developers/applications/me
 
 
-#### Channels
+### Channels
 This is a list of Minecraft text channels and their discord equivalent. The first channel in the list is used as the main channel. All additional messages like start/stop/join/quit/death/etc go to it.
 
 The format is "Minecraft-Channel-Name": "Discord-Channel-ID". If you have no special chat channel plugin installed, the default is always global. In Discord you can get a channel's ID by right clicking a channel and choosing "Copy ID" after enabling Developer Mode in `Settings → Appearance → Developer Mode`.
@@ -80,11 +80,11 @@ Channels: {"global": "219559668236681216", "admin": "221419146028646401"}
 Supported chat channel plugins:
 Herochat, Legendchat, LunaChat, TownyChat, UltimateChat, VentureChat, and others.
 
-#### DiscordConsoleChannelId[⁽¹⁾]
+### DiscordConsoleChannelId[⁽¹⁾]
 This is the ID of the channel in which the Minecraft server console will be forwarded. It is highly recommended that you do not use the same Discord channel for chat and console!
 
 
-#### Debug:
+### Debug:
 These options allow you to debug several parts of DiscordSRV. It is recommended that you do not touch these unless specifically needed.
 
 
@@ -96,21 +96,21 @@ These options allow you to debug several parts of DiscordSRV. It is recommended 
 Enables/Disables debug messages for JDA.
 ##### DebugJDARestActionStacks
 Enables/Disables the creation of exceptions for **every** JDA execution.
-#### CancelConsoleCommandIfLoggingFailed
+### CancelConsoleCommandIfLoggingFailed
 This option disables running a console command through discord if logging is unsuccessful.
 
 
-#### RespectChatPlugins
+### RespectChatPlugins
 This option makes it so if another chat plugin cancels a chat event, it doesn't get processed by DiscordSRV. Do not change this.
 
 
-#### ForcedLanguage[⁽¹⁾]
+### ForcedLanguage[⁽¹⁾]
 This option forcefully changes the language to the specified type.
 
 Currently Supported Languages: `[EN,FR,DE,JA,KO,NL,ES,RU,ET,ZH]`
 
 
-#### Experiment_Jdbc:
+### Experiment_Jdbc:
 This allows the ability to connect to SQL databases.
 ##### Experiment_JdbcAccountLinkBackend
 `jdbc:mysql://HOST:PORT/DATABASE?useSSL=false`
@@ -121,7 +121,7 @@ The table prefix for the database.
 The username for the database.
 ##### Experiment_JdbcPassword
 You get the gist.
-#### Experiment_Webhook:
+### Experiment_Webhook:
 Replaces minecraft messages with a webhook of the minecraft player's username and skin.
 
 
@@ -130,20 +130,20 @@ Enable/disable the experimental webhook feature
 ##### Experiment_WebhookChatMessageAvatarUrl
 The link to pull the player's skin from. 
 Placeholders: `{uuid}, {username}`
-#### Experiment_MCDiscordReserializer
+### Experiment_MCDiscordReserializer
 Transforms minecraft messages formatted with format codes into Discord format, and vice versa
 (&lHello &oWorld 🢂 "**Hello** _World_" 🢀 `**Hello** *World*`)
-#### PrintGuildsAndChannels
+### PrintGuildsAndChannels
 Prints Guilds and Channels in the console on startup.
 
 
-#### ForceTLSv12
+### ForceTLSv12
 Force set SSL to TLSv1.2
-#### PartnerPebbleHost
+### PartnerPebbleHost
 Send a sponsored message on startup on how good PebbleHost is with our promo code `DiscordSRV` at checkout for 15% off the first three bills.
 
 
-#### DisabledPluginHooks
+### DisabledPluginHooks
 This is a list of disabled Plugin hooks. It is highly recommended to not mess with this option.
 
 Available hooks:
@@ -156,11 +156,11 @@ Available hooks:
     * `Multiverse`
 * `Vault`
 
-#### DiscordGameStatus
+### DiscordGameStatus
 This is the game information "Playing ..." shown for the bot in Discord.
 
 
-#### DiscordChatChannel:
+### DiscordChatChannel:
 
 ##### DiscordChatChannelDiscordToMinecraft
 Whether or not to send messages from Discord to Minecraft. Either true or false.
@@ -203,7 +203,7 @@ States which codes are replaced with which colors. Author needs to have at least
 If the following list should be treated as a whitelist (true) or a blacklist (false)
 ##### DiscordChatChannelRolesSelection
 List of roles that are should be filtered from all of a user's roles
-#### DiscordConsoleChannel:
+### DiscordConsoleChannel:
 The console channel is the text channel that receives messages which are then run as server commands by the console. This includes having the server's console being forwarded line by line.
 
 
@@ -242,7 +242,7 @@ The different debug levels that are sent to the console.
 Options: `["debug", "info", "warn", "error"]`
 
 
-#### DiscordChatChannelConsoleCommand:
+### DiscordChatChannelConsoleCommand:
 These options control the ability to say "!c kick Notch", or whatever the prefix is to run a command, as the console, from a registered chat channel.
 
 
@@ -282,7 +282,7 @@ Time in seconds until the response to a command is automatically removed. Set to
 Whether or not to also remove the original, user-sent command as well.
 
 
-#### DiscordChatChannelListCommand:
+### DiscordChatChannelListCommand:
 
 ##### DiscordChatChannelListCommandEnabled
 Whether or not this command is enabled.
@@ -294,7 +294,7 @@ The required message for the playerlist to be sent.
 Time in seconds until the playerlist-message is going to be deleted again. Set to 0 to disable.
 ##### DiscordChatChannelListCommandExpirationDeleteRequest
 hether or not the requesting message should be deleted as well.
-#### DiscordChatChannel:
+### DiscordChatChannel:
 
 ##### DiscordChatChannelBlockedPhrases
 DiscordSRV will not process messages that include these phrases
@@ -312,7 +312,7 @@ Filter what gets sent from Minecraft->Discord using Regex
 Regex replacement for above
 
 
-#### ChannelTopicUpdater:
+### ChannelTopicUpdater:
 
 ##### ChannelTopicUpdaterChannelTopicsAtShutdownEnabled
 whether or not the channel topics should be changed at server shutdown. set to false to disable
@@ -322,13 +322,13 @@ whether or not the channel topics should be changed at server shutdown. set to f
 amount of minutes between automatically updating the channel topics with fresh information. [Minimum is 5 minutes, which was suggested by a Discord Developer](../issues/238).
 
 
-#### DiscordCannedResponses
+### DiscordCannedResponses
 These are commands that will be sent as a reply in the channel it was ran in. 
 Syntax is `{"TRIGGER": "RESPONSE", "TRIGGER": "RESPONSE", ...}` If you do not want any canned responses, set this to just `{}`.
 PlaceholderAPI placeholders are supported for the values
 
 
-#### MinecraftDiscordAccount:
+### MinecraftDiscordAccount:
 
 ##### MinecraftDiscordAccountLinkedConsoleCommands
 commands to run when an account is linked
@@ -348,7 +348,7 @@ whether or not to set the discord user's nickname to their in-game account name
 allows sending a new code to the bot to unlink and relink with the new code
 
 
-#### GroupRoleSynchronization:
+### GroupRoleSynchronization:
 
 ##### GroupRoleSynchronizationRoleIdsToSync
 these are Discord role IDs that you want to be synchronized from Minecraft to Discord. If a role ID is not here, the permission for it (discordsrv.sync.[role id]) will not work. To get your Discord guild's role IDs, run "/discord debug" and look at the first section or right click on a role in someone's profile
@@ -362,7 +362,7 @@ amount of minutes between repeatedly triggering synchronization for all online p
 whether or not to remove synced roles from a Discord user when unlinking accounts
 
 
-#### ServerWatchdog:
+### ServerWatchdog:
 
 ##### ServerWatchdogEnabled
 whether or not the watchdog is enabled at all
@@ -374,7 +374,7 @@ time in seconds that need to elapse before the watchdog takes action (Spigot's c
 the amount of times ServerWatchdogMessage is sent. useful if you really want to make sure you know something's up
 
 
-#### BanSynchronization:
+### BanSynchronization:
 
 ##### BanSynchronizationDiscordToMinecraft
 whether or not to ban people on the Minecraft server if they get banned from the Discord server
@@ -395,20 +395,20 @@ whether or not to ban people on the Discord server if they get banned from the M
 
 > [Messages](Configuration#Messages) (`DiscordSRV still starting`, `Failed to find subscriber role`, `Failed for unknown reason`, `Kicked for unlinking`) 
 
-#### Enabled
+### Enabled
 Enable/Disable the `Require linked account to play` module.
-#### Listener priority
+### Listener priority
 Control the priority `Require linked account to play`'s join listener is on.
-#### Bypass names
+### Bypass names
 Minecraft IGNs to always allow (overrides )
-#### Whitelisted players bypass check
+### Whitelisted players bypass check
 Whether to bypass players listed in the vanilla whitelist or not.
-#### Not linked message
+### Not linked message
 The kick message that gets displayed if the user's account isn't linked
 Placeholders:
 * `{BOT}` The Bot's name. [DiscordSRVBot#1234]
 * `{CODE}` The verification code required for DMing the bot. [4321]
-#### Subscriber role:
+### Subscriber role:
 Optionally require people to not only be linked but to have one/all specified role[s].
 ##### Require subscriber role to join
 Enable/Disable requiring a discord role to join Minecraft server.
@@ -418,7 +418,7 @@ The roles required to join the server.
 Enable/Disable requiring all listed roles. When false, only one of the roles listed in `Subscriber roles` is required.
 ##### Kick message
 The message that gets displayed when a user gets kicked for not having a/all role/s.
-#### Messages:
+### Messages:
 ##### DiscordSRV still starting
 What gets displayed as the kick reason if someone attempts to join before DiscordSRV loads up.
 ##### Failed to find subscriber role
@@ -448,7 +448,7 @@ What gets displayed as the kick reason if the player unlinks in-game.
 
 [ServerWatchdogMessage](Configuration#ServerWatchdogMessage) | [CodeGenerated](Configuration#CodeGenerated) | [DiscordAccountLinked](Configuration#DiscordAccountLinked) | [MinecraftAccountLinked](Configuration#MinecraftAccountLinked)
 
-#### DiscordToMinecraft:
+### DiscordToMinecraft:
 Placeholders:
 * `%allroles%` All the user's roles separated by **`DiscordToMinecraftAllRolesSeparator`**
 [Owner | Developer | Boss man]
@@ -464,7 +464,7 @@ The format used when sending messages from Discord to Minecraft.
 The format used when sending messages from Discord to Minecraft for the user with no roles.
 ##### DiscordToMinecraftAllRolesSeparator
 The separator used in between roles in `%allroles%`
-#### MinecraftChatToDiscordMessage:
+### MinecraftChatToDiscordMessage:
 Placeholders (PlaceholderAPI supported):
 * `%username%` raw player username
 * `%displayname%` display name from things like nicknames
@@ -478,7 +478,7 @@ Placeholders (PlaceholderAPI supported):
 the format used when sending messages from Minecraft to Discord.
 ##### MinecraftChatToDiscordMessageFormatNoPrimaryGroup
 used in place of `MinecraftChatToDiscordMessageFormat` when no primary group for the player was found.
-#### ChatChannelHookMessageFormat
+### ChatChannelHookMessageFormat
 This is a special message that's only used when a supported chat channel plugin is hooked.
 It modifies what the message would be like in-game to include information related to the channel the message is from.
 
@@ -487,7 +487,7 @@ Placeholders:
 * `%channelname%` the literal name of the channel, usually the name only the server sees internally
 * `%channelnickname%` the formal nickname of the channel, usually the name of the channel that players see
 * `%message%` the message after processing through `DiscordToMinecraftChatMessageFormat`/`DiscordToMinecraftChatMessageFormatNoRole`
-#### DiscordConsoleChannelFormat
+### DiscordConsoleChannelFormat
 This is the format used when sending a line from the console to the console channel, if enabled
 
 Placeholders:
@@ -495,14 +495,14 @@ Placeholders:
 * `%level%` message severity level
 * `%line%` line from the console
 
-#### DiscordChatChannelConsoleCommandNotifyErrorsFormat
+### DiscordChatChannelConsoleCommandNotifyErrorsFormat
 Used when an error occurs with permissions for the player to run the command, not an error running the command itself. This is sent as a PM to the user.
 
 Placeholders:
 * `%user%` the name of the user that tried running the command.
 * `%error%` the reason for the error.
 
-#### DiscordChatChannelListCommand [Format]:
+### DiscordChatChannelListCommand [Format]:
 ##### DiscordChatChannelListCommandFormatOnlinePlayers
 the message at the beginning of the list, before all of the player names.
 ##### DiscordChatChannelListCommandFormatNoOnlinePlayers
@@ -520,7 +520,7 @@ Placeholders (PlaceholderAPI supported):
 ##### DiscordChatChannelListCommandAllPlayersSeparator
 the separator used in between players
 
-#### MinecraftPlayer:
+### MinecraftPlayer:
 Placeholders (PlaceholderAPI supported):
 * `%displayname%` display name from things like nicknames
 * `%username%` raw player username
@@ -544,7 +544,7 @@ The message that gets broadcasted when a player gets an achievement.
 Placeholder specific to this option:
 * `%achievement%` Title of the achievement/advancement.
 
-#### ChannelTopicUpdater Format:
+### ChannelTopicUpdater Format:
 Placeholders:
 * `%playercount%` current player count
 * `%playermax%` maximum player count
@@ -572,16 +572,16 @@ message to set the chat channel's topic when the server shuts down
 ##### ChannelTopicUpdaterConsoleChannelTopicAtServerShutdownFormat
 message to set the console channel's topic when the server shuts down
 
-#### DiscordCommandFormat
+### DiscordCommandFormat
 This is the message sent to players when they run "/discord". It's recommended to leave command syntax as a part of this.
 
-#### DiscordChatChannelServer:
+### DiscordChatChannelServer:
 ##### DiscordChatChannelServerStartupMessage
 message to be sent when server starts; leave blank to disable
 ##### DiscordChatChannelServerShutdownMessage
 message to be sent when server shuts down; leave blank to disable
 
-#### ServerWatchdogMessage
+### ServerWatchdogMessage
 The watchdog constantly monitors the last time your server performed a game tick.
 If the time since the last tick goes above the set interval in seconds, Discord messages can be triggered.
 
@@ -589,20 +589,20 @@ Placeholders:
 * `%guildowner%` The guild owner's mention tag.
 * `%date%` The date & time when the message gets sent.
 
-#### CodeGenerated
+### CodeGenerated
 
 
 Placeholders:
 * `%code%` the code generated for the player to link their account with
 * `%botname%` the name of the bot on Discord
 
-#### DiscordAccountLinked
+### DiscordAccountLinked
 
 Placeholders:
 * `%name%` the name of the Minecraft player that the user's Discord account was linked to
 * `%uuid%` the uuid of the Minecraft player that the user's Discord account was linked to
 
-#### MinecraftAccountLinked
+### MinecraftAccountLinked
 
 Placeholders:
 * `%id%` the discord id of the Discord user that the user's Minecraft account was linked to
@@ -614,16 +614,16 @@ Placeholders:
 
 > [Network](Configuration#Network) (`Strength`, `Falloff`, `Allow voice activation detection`)
 
-#### Voice enabled
+### Voice enabled
 Enables/Disables the voice module.
-#### Tick speed
+### Tick speed
 The tick delay between network updates.
-#### Voice category
+### Voice category
 The category that will handle voice channels in
-#### Lobby channel
+### Lobby channel
 The voice channel (inside the voice category) that people will be moved to
 
-#### Network
+### Network
 ##### Strength
 Maximum distance between players in order to be connected.
 ##### Falloff
