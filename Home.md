@@ -1,70 +1,52 @@
-![DiscordSRV](https://camo.githubusercontent.com/9cc1efdcac8dbb65b27fce0fd960e9bb306484d3/687474703a2f2f692e696d6775722e636f6d2f56544a746c6c692e706e67)
-
+![DiscordSRV](https://camo.githubusercontent.com/9cc1efdcac8dbb65b27fce0fd960e9bb306484d3/687474703a2f2f692e696d6775722e636f6d2f56544a746c6c692e706e67)  
 # DiscordSRV
-**The most powerful, configurable, open-source Discord bridge plugin out there.**
-
+**The most powerful, configurable, open-source Discord bridge plugin out there.**  
 ![Discord-icon](https://scarsz.me/di.png) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support 
 ![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org  
 ![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
 ~~![Jenkins](https://jenkins.io/favicon-16x16.png)![TeamCity-icon](https://www.jetbrains.com/favicon-16x16.png) [DiscordSRV's build server](http://ci.scarsz.me/project.html?projectId=DiscordSRV) - get the absolute latest builds (or old ones) here~~  
-Builds are currently handled in the [#builds](https://discordapp.com/channels/135634590575493120/393152728043487243/) channel of our [Discord](http://scarsz.me/discord) server.
-
-_All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.14.4_
-
+Builds are currently handled in the [#builds](https://discordapp.com/channels/135634590575493120/393152728043487243/) channel of our [Discord](http://scarsz.me/discord) server.  
+_All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.14.4_  
 ## Features
 - Highly customizable
 - Bridge between Minecraft and Discord chats
 - Forward your Minecraft Console to a Discord text channel
-- Support for popular chat plugins (EssentialsChat, HeroChat, LegendChat, LunaChat, MChat, TownyChat, UltimateChat, VentureChat)
-
+- Support for popular chat plugins (EssentialsChat, HeroChat, LegendChat, LunaChat, MChat, TownyChat, UltimateChat, VentureChat)  
 ## Intended usage
-By using this plugin, you are able to give players the ability to chat in-game with players on your Discord server, as well as having people on the Discord server be able to chat with people in the minecraft server - This can be useful for players that still want to communicate with players in-game, but can't access the Minecraft server for whatever reason.
-
-This plugin has a remote console feature. You can designate a text channel for the plugin to forward console messages, which also runs all messages sent into that channel as commands by the server console (You should restrict sending this channel to a developer or high ranking role only). Due to how Discord's permissions work, you can have some server roles have access to see the console, while also not allowing them to send messages in that channel, thus creating a read-only console for trusted staff members.
-
-Both chat and console are toggleable through the configuration file. Some options can be refreshed with `/discordsrv:discord reload` by an OP or player with the `discordsrv.reload` permission.
-
-## Installation
-
-Visit the [Installation](Installation) page for clear and in-depth instructions on installing and setting up DiscordSRV.
-
+By using this plugin, you are able to give players the ability to chat in-game with players on your Discord server, as well as having people on the Discord server be able to chat with people in the minecraft server - This can be useful for players that still want to communicate with players in-game, but can't access the Minecraft server for whatever reason.  
+This plugin has a remote console feature. You can designate a text channel for the plugin to forward console messages, which also runs all messages sent into that channel as commands by the server console (You should restrict sending this channel to a developer or high ranking role only). Due to how Discord's permissions work, you can have some server roles have access to see the console, while also not allowing them to send messages in that channel, thus creating a read-only console for trusted staff members.  
+Both chat and console are toggleable through the configuration file. Some options can be refreshed with `/discordsrv:discord reload` by an OP or player with the `discordsrv.reload` permission.  
+## Installation  
+Visit the [Installation](Installation) page for clear and in-depth instructions on installing and setting up DiscordSRV.  
 ## Donations
-First off, thank you from the bottom of my heart for the pizza. If you would like to donate, please send it as friends/family through PayPal to truescarsz@gmail.com - in the note, put your Discord username. If you're in DiscordSRV's Discord server you'll be set as a donator and you'll receive some neat perks in the future. If you donated without the note, send me a DM on Discord and I'll manually check it.
-
+First off, thank you from the bottom of my heart for the pizza. If you would like to donate, please send it as friends/family through PayPal to truescarsz@gmail.com - in the note, put your Discord username. If you're in DiscordSRV's Discord server you'll be set as a donator and you'll receive some neat perks in the future. If you donated without the note, send me a DM on Discord and I'll manually check it.  
 ## Developers
-If you want to interface DiscordSRV with your plugin, you can do so by adding the Maven dependency or adding the plugin jar (DiscordSRV version 11.0+) to your project, extending `DiscordSRVListener`, then overriding the methods in it. For an example of this, see [DiscordSRV-ApiTest](/DiscordSRV/DiscordSRV-ApiTest). Be sure to add "DiscordSRV" to your plugin's `plugin.yml` depends/softdepends list.
-
+If you want to interface DiscordSRV with your plugin, you can do so by adding the Maven dependency or adding the plugin jar (DiscordSRV version 11.0+) to your project, extending `DiscordSRVListener`, then overriding the methods in it. For an example of this, see [DiscordSRV-ApiTest](/DiscordSRV/DiscordSRV-ApiTest). Be sure to add "DiscordSRV" to your plugin's `plugin.yml` depends/softdepends list.  
 ### Maven
 ```
 <repository>
     <id>Scarsz-Nexus</id>
     <url>https://nexus.scarsz.me/content/groups/public/</url>
-</repository>
-
-...
-
+</repository>  
+...  
 <dependency>
     <groupId>com.discordsrv</groupId>
     <artifactId>discordsrv</artifactId>
     <version>1.18.0</version>
     <scope>provided</scope>
 </dependency>
-```
-
+```  
 ### Gradle
 ```
 repositories {
     maven { url 'https://nexus.scarsz.me/content/groups/public/' }
-}
-
+}  
 dependencies {
     compile 'com.discordsrv:discordsrv:1.18.0'
 }
-```
-
+```  
 ## Data usage
 ### Data collection
-Anything and everything shown at https://bstats.org/plugin/bukkit/DiscordSRV will be visible to the public with your server included in the statistics. This is only for statistics; no private information of your server is sent. If you don't want your server included in this, specify the config option `MetricsDisabled` and set it to `true` in the config.yml file.
-
+Anything and everything shown at https://bstats.org/plugin/bukkit/DiscordSRV will be visible to the public with your server included in the statistics. This is only for statistics; no private information of your server is sent. If you don't want your server included in this, specify the config option `MetricsDisabled` and set it to `true` in the config.yml file.  
 ### Update checking
-I have absolutely no clue why you would want to disable this, but if you do, specify the config option `UpdateCheckDisabled` and set it to `true` in the config.yml file.
+I have absolutely no clue why you would want to disable this, but if you do, specify the config option `UpdateCheckDisabled` and set it to `true` in the config.yml file.  
