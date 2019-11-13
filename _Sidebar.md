@@ -18,7 +18,7 @@
 ### Development:
 * [Contributing guidelines](../blob/master/CONTRIBUTING.md)
 * [Using the DiscordSRV-API](Home#Developers)
-* ~~[Development builds](https://ci.scarsz.me/job/DiscordSRV/)~~
+* ~~[Development builds](https://ci.scarsz.me/job/DiscordSRV/)~~  
 ([#builds](https://discordapp.com/channels/135634590575493120/393152728043487243/) channel of our [Discord](http://scarsz.me/discord) server)
 
 ### Connections:
