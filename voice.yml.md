@@ -1,0 +1,29 @@
+This is the configuration file for the Voice module. You gain the ability to connect your Discord Voice channels directly to Minecraft, and updates communicative access in real time.
+
+Here's a video of it in action:
+https://www.youtube.com/watch?v=R3GRFPUIqGE
+
+### Table of Contents
+
+[Voice enabled](Voice-enabled) | [Tick speed](Tick-speed) | [Voice category](Voice-category) | [Lobby channel](Lobby-channel)  
+> [Network](Network) (`Strength`, `Falloff`, `Allow voice activation detection`)  
+### Voice enabled
+Enables/Disables the voice module.
+### Tick speed
+The tick delay between network updates.
+### Voice category
+The category that will handle voice channels in
+### Lobby channel
+The voice channel (inside the voice category) that people will be moved to  
+### Network
+##### Strength
+Maximum distance between players in order to be connected.
+##### Falloff
+Once a player has joined a network, they can be `Strength` + `Falloff` blocks away from the other player before being disconnected.
+##### Allow voice activation detection
+Whether or not to allow VAD in voice channels.  
+
+# References
+1. Requires a server restart for changes to take effect.  
+
+[⁽¹⁾]: voice.yml#References
