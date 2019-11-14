@@ -3,7 +3,7 @@ In most cases by clearing a value in the config like `option: ""`
 ### Why won't messages send from Minecraft to Discord? I have TownyChat installed btw.
 Towny's main channel is `general`, not `global`.  
 ### I reloaded the plugin/server and now it won't work.
-Only reload the plugin using the built in reload command. ***Plugins that "reload plugins without needing to restart the server" in reality make those plugins stop working the way they're supposed to.***  
+Only reload the plugin using the plugin's reload command. ***Plugins that "reload plugins without needing to restart the server" in reality make those plugins stop working the way they're supposed to.***  
 If that doesn't work, restart your server. Some changes need this for them to take effect.  
 ### When I join/quit my server, a message isn't sent in the chat channel for me. What gives?
 You have one of DiscordSRV's permissions to join/quit silently. To disallow this, give yourself or the group one of the following permissions depending on what you want to deactivate.
