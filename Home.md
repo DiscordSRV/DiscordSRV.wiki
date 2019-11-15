@@ -2,7 +2,7 @@
 
 ***  
 **Note: 🏗 This wiki is under construction.**  
-**If any mistakes are found, or if something isn't clear, please ping `@granny` in the [#support](https://discordapp.com/channels/135634590575493120/509491993035014154/) channel of our [Discord](http://scarsz.me/discord) server.**  
+**If any mistakes are found, if something isn't clear, or if you have suggestions for improvements, please ping `@granny` in the [#general](https://discordapp.com/channels/135634590575493120/509491993035014154/) channel of our [Discord](http://scarsz.me/discord) server.**  
 ***
 
 # DiscordSRV
