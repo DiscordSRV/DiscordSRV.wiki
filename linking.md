@@ -52,8 +52,6 @@ What gets displayed as the kick reason if an error occurs.
 ##### Kicked for unlinking
 What gets displayed as the kick reason if the player unlinks in-game.  
 
-### Unreleased
-
 
 # References
 1. Requires a server restart for changes to take effect.  
