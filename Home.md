@@ -1,4 +1,10 @@
 ![DiscordSRV](https://camo.githubusercontent.com/9cc1efdcac8dbb65b27fce0fd960e9bb306484d3/687474703a2f2f692e696d6775722e636f6d2f56544a746c6c692e706e67)  
+
+***  
+**Note: 🏗 This wiki is under construction.**  
+**If any mistakes are found, or if something isn't clear, please ping `@granny` in the [#support](https://discordapp.com/channels/135634590575493120/509491993035014154/) channel of our [Discord](http://scarsz.me/discord) server.**  
+***
+
 # DiscordSRV
 **The most powerful, configurable, open-source Discord bridge plugin out there.**  
 ![Discord-icon](https://scarsz.me/di.png) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support  
