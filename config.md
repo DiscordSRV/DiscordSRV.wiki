@@ -5,36 +5,36 @@ would translate to
 
 ### Table of Contents
 
-[ConfigVersion](ConfigVersion) | [BotToken](BotToken) | [Channels](Channels) | [DiscordConsoleChannelId](DiscordConsoleChannelId)[⁽¹⁾]  
->[Debug..]() (`Level`, `JDA`, `JDARestActionStacks`)  
+[ConfigVersion](config#ConfigVersion) | [BotToken](config#BotToken) | [Channels](config#Channels) | [DiscordConsoleChannelId](config#DiscordConsoleChannelId)[⁽¹⁾]  
+>[Debug..](config#Debug) (`Level`, `JDA`, `JDARestActionStacks`)  
 
-[CancelConsoleCommandIfLoggingFailed](CancelConsoleCommandIfLoggingFailed) | [RespectChatPlugins](RespectChatPlugins) | [ForcedLanguage](ForcedLanguage)  
->[Experiment_Jdbc..]() (`AccountLinkBackend`, `TablePrefix`, `Username`, `Password`)  
+[CancelConsoleCommandIfLoggingFailed](config#CancelConsoleCommandIfLoggingFailed) | [RespectChatPlugins](config#RespectChatPlugins) | [ForcedLanguage](config#ForcedLanguage)  
+>[Experiment_Jdbc..](config#Experiment_Jdbc) (`AccountLinkBackend`, `TablePrefix`, `Username`, `Password`)  
 
-> [Experiment_WebhookChatMessage..]() (`Delivery`, `AvatarUrl`)  
+> [Experiment_WebhookChatMessage..](config#Experiment_WebhookChatMessage) (`Delivery`, `AvatarUrl`)  
 
-[Experiment_MCDiscordReserializer](Experiment_MCDiscordReserializer) | [PrintGuildsAndChannels](PrintGuildsAndChannels) | [ForceTLSv12](ForceTLSv12) | [PartnerPebbleHost](PartnerPebbleHost) | [DisabledPluginHooks](DisabledPluginHooks) | [DiscordGameStatus](DiscordGameStatus)  
-> [DiscordChatChannel..](DiscordChatChannel) (`DiscordToMinecraft`, `MinecraftToDiscord`, `TruncateLength`, `TranslateMentions`, `Prefix`, `RolesAllowedToUseColorCodesInChat`, `BroadcastDiscordMessagesToConsole`, `RequireLinkedAccount`, `BlockBots`, `BlockedIds`, `ColorTranslations`, `RolesSelectionAsWhitelist`, `RolesSelection`)  
+[Experiment_MCDiscordReserializer](config#Experiment_MCDiscordReserializer) | [PrintGuildsAndChannels](config#PrintGuildsAndChannels) | [ForceTLSv12](config#ForceTLSv12) | [PartnerPebbleHost](config#PartnerPebbleHost) | [DisabledPluginHooks](config#DisabledPluginHooks) | [DiscordGameStatus](config#DiscordGameStatus)  
+> [DiscordChatChannel..](config#DiscordChatChannel) (`DiscordToMinecraft`, `MinecraftToDiscord`, `TruncateLength`, `TranslateMentions`, `Prefix`, `RolesAllowedToUseColorCodesInChat`, `BroadcastDiscordMessagesToConsole`, `RequireLinkedAccount`, `BlockBots`, `BlockedIds`, `ColorTranslations`, `RolesSelectionAsWhitelist`, `RolesSelection`)  
 
-> [DiscordConsoleChannel..](DiscordConsoleChannel) (`LogRefreshRateInSeconds`,  `UsageLog`,  `BlacklistActsAsWhitelist`,  `BlacklistedCommands`,  `DoNotSendPhrasesActsAsWhitelist`,  `DoNotSendPhrases`,  `RegexFilter`,  `RegexReplacement`,  `Levels`)  
+> [DiscordConsoleChannel..](config#DiscordConsoleChannel) (`LogRefreshRateInSeconds`,  `UsageLog`,  `BlacklistActsAsWhitelist`,  `BlacklistedCommands`,  `DoNotSendPhrasesActsAsWhitelist`,  `DoNotSendPhrases`,  `RegexFilter`,  `RegexReplacement`,  `Levels`)  
 
-> [DiscordChatChannelConsoleCommand..](DiscordChatChannelConsoleCommand) (`Enabled`, `NotifyErrors`, `Prefix`, `RolesAllowed`, `Whitelist`, `WhitelistBypassRoles`, `WhitelistActsAsBlacklist`, `Expiration`, `ExpirationDeleteRequest`)  
+> [DiscordChatChannelConsoleCommand..](config#DiscordChatChannelConsoleCommand) (`Enabled`, `NotifyErrors`, `Prefix`, `RolesAllowed`, `Whitelist`, `WhitelistBypassRoles`, `WhitelistActsAsBlacklist`, `Expiration`, `ExpirationDeleteRequest`)  
 
-> [DiscordChatChannelListCommand..](DiscordChatChannelListCommand) (`Enabled`, `Message`, `Expiration`, `ExpirationDeleteRequest`)  
+> [DiscordChatChannelListCommand..](config#DiscordChatChannelListCommand) (`Enabled`, `Message`, `Expiration`, `ExpirationDeleteRequest`)  
 
-> [DiscordChatChannel..](DiscordChatChannel) (`BlockedPhrases`, `CutPhrases`, `Regex`, `RegexReplacement`)  
+> [DiscordChatChannel..](config#DiscordChatChannel) (`BlockedPhrases`, `CutPhrases`, `Regex`, `RegexReplacement`)  
 
-> [ChannelTopicUpdater..](ChannelTopicUpdater) (`ChannelTopicsAtShutdownEnabled`, `RateInMinutes`)  
+> [ChannelTopicUpdater..](config#ChannelTopicUpdater) (`ChannelTopicsAtShutdownEnabled`, `RateInMinutes`)  
 
-[DiscordCannedResponses](DiscordCannedResponses)  
+[DiscordCannedResponses](config#DiscordCannedResponses)  
 
-> [MinecraftDiscordAccount..](MinecraftDiscordAccount) (`LinkedConsoleCommands`, `UnlinkedConsoleCommands`, `LinkedRoleNameToAddUserTo`, `LinkedSetDiscordNicknameAsInGameName`, `LinkedAllowRelinkBySendingANewCode`)  
+> [MinecraftDiscordAccount..](config#MinecraftDiscordAccount) (`LinkedConsoleCommands`, `UnlinkedConsoleCommands`, `LinkedRoleNameToAddUserTo`, `LinkedSetDiscordNicknameAsInGameName`, `LinkedAllowRelinkBySendingANewCode`)  
 
-> [GroupRoleSynchronization..](GroupRoleSynchronization) (`RoleIdsToSync`, `CycleTime`, `RemoveRolesOnUnlink`)  
+> [GroupRoleSynchronization..](config#GroupRoleSynchronization) (`RoleIdsToSync`, `CycleTime`, `RemoveRolesOnUnlink`)  
 
-> [ServerWatchdog..](ServerWatchdog) (`Enabled`, `Timeout`, `MessageCount`)  
+> [ServerWatchdog..](config#ServerWatchdog) (`Enabled`, `Timeout`, `MessageCount`)  
 
-> [BanSynchronization..](BanSynchronization) (`DiscordToMinecraft`, `DiscordToMinecraftReason`, `MinecraftToDiscord`)  
+> [BanSynchronization..](config#BanSynchronization) (`DiscordToMinecraft`, `DiscordToMinecraftReason`, `MinecraftToDiscord`)  
 ### ConfigVersion
 This is for the plugin to handle config updates. This is not something you should modify manually.  
 
@@ -294,4 +294,4 @@ whether or not to ban people on the Discord server if they get banned from the M
 # References
 1. Requires a server restart for changes to take effect.  
 
-[⁽¹⁾]: config.yml#References
+[⁽¹⁾]: config#References

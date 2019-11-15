@@ -5,8 +5,8 @@ https://www.youtube.com/watch?v=R3GRFPUIqGE
 
 ### Table of Contents
 
-[Voice enabled](Voice-enabled) | [Tick speed](Tick-speed) | [Voice category](Voice-category) | [Lobby channel](Lobby-channel)  
-> [Network](Network) (`Strength`, `Falloff`, `Allow voice activation detection`)  
+[Voice enabled](voice#Voice-enabled) | [Tick speed](voice#Tick-speed) | [Voice category](voice#Voice-category) | [Lobby channel](voice#Lobby-channel)  
+> [Network](voice#Network) (`Strength`, `Falloff`, `Allow voice activation detection`)  
 ### Voice enabled
 Enables/Disables the voice module.
 ### Tick speed
@@ -26,4 +26,4 @@ Whether or not to allow VAD in voice channels.
 # References
 1. Requires a server restart for changes to take effect.  
 
-[⁽¹⁾]: voice.yml#References
+[⁽¹⁾]: voice#References

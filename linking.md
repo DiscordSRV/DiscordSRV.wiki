@@ -6,17 +6,25 @@ Require players to link their account to Discord before letting them play and op
 
 
 ### Table of Contents
-[Enabled](Enabled) | [Listener priority](Listener-priority) | [Bypass names](Bypass-names) | [Whitelisted players bypass check](Whitelisted-players-bypass-check) | [Not linked message](Not-linked-message)  
->[Subscriber role](Subscriber-role) (`Require subscriber role to join`, `Subscriber roles`, `Require all of the listed roles`, `Kick message`)  
+[Enabled](linking#Enabled) | [Listener priority](linking#Listener-priority) | [Listener event](linking#Listener-event) | [Bypass names](linking#Bypass-names) | [Whitelisted players bypass check](linking#Whitelisted-players-bypass-check) | [Not linked message](linking#Not-linked-message)  
+>[Subscriber role](linking#Subscriber-role) (`Require subscriber role to join`, `Subscriber roles`, `Require all of the listed roles`, `Kick message`)  
 
-> [Messages](Messages) (`DiscordSRV still starting`, `Failed to find subscriber role`, `Failed for unknown reason`, `Kicked for unlinking`) 
+> [Messages](linking#Messages) (`DiscordSRV still starting`, `Failed to find subscriber role`, `Failed for unknown reason`, `Kicked for unlinking`)  
+
+
 
 ### Enabled
-Enable/Disable the `Require linked account to play` module.
+Enable/Disable the `RequireLink4Gameplay` module.
 ### Listener priority
-Control the priority `Require linked account to play`'s join listener is on.
+Control the priority `RequireLink4Gameplay`'s join listener is on.
+If 
+Available values are [`LOWEST`, `LOW`, `NORMAL`, `HIGH`, `HIGHEST`]
+### Listener event[⁽²⁾]
+The event that the link module should listen and disallow logins on.
+If your whitelist plugin doesn't seem to work with the default, change it to the other available value.
+Available values are [`AsyncPlayerPreLoginEvent`,`PlayerLoginEvent`]
 ### Bypass names
-Minecraft IGNs to always allow (overrides )
+Minecraft IGNs to always allow (overrides)
 ### Whitelisted players bypass check
 Whether to bypass players listed in the vanilla whitelist or not.
 ### Not linked message
@@ -44,7 +52,12 @@ What gets displayed as the kick reason if an error occurs.
 ##### Kicked for unlinking
 What gets displayed as the kick reason if the player unlinks in-game.  
 
+### Unreleased
+
+
 # References
 1. Requires a server restart for changes to take effect.  
+2. Only available in the Development build.
 
-[⁽¹⁾]: linking.yml#References
+[⁽¹⁾]: linking#References
+[⁽²⁾]: linking#References

@@ -5,15 +5,15 @@ would translate to
 
 ### Table of Contents
 
-> [DiscordToMinecraft..](messages.yml#DiscordToMinecraft) (`ChatMessageFormat`, `ChatMessageFormatNoRole`, `AllRolesSeparator`)  
-> [MinecraftChatToDiscordMessage..](messages.yml#MinecraftChatToDiscordMessage) (`Format`, `FormatNoPrimaryGroup`)  
-[ChatChannelHookMessageFormat](messages.yml#ChatChannelHookMessageFormat) | [DiscordConsoleChannelFormat](messages.yml#DiscordConsoleChannelFormat) | [DiscordChatChannelConsoleCommandNotifyErrorsFormat](messages.yml#DiscordChatChannelConsoleCommandNotifyErrorsFormat)  
-> [DiscordChatChannelListCommand..](messages.yml#DiscordChatChannelListCommand) (`FormatOnlinePlayers`, `FormatNoOnlinePlayers`, `PlayerFormat`, `AllPlayersSeparator`)  
-> [MinecraftPlayer..](messages.yml#MinecraftPlayer) (`JoinMessageFormat`, `FirstJoinMessageFormat`, `LeaveMessageFormat`, `DeathMessageFormat`, `AchievementMessagesFormat`)  
-> [ChannelTopicUpdater..](messages.yml#ChannelTopicUpdater-Format) (`ChatChannelTopicFormat`, `ConsoleChannelTopicFormat`, `ChatChannelTopicAtServerShutdownFormat`, `ConsoleChannelTopicAtServerShutdownFormat`)  
-[DiscordCommandFormat](messages.yml#DiscordCommandFormat)  
-> [DiscordChatChannelServer..](messages.yml#DiscordChatChannelServer) (`StartupMessage`, `ShutdownMessage`)  
-[ServerWatchdogMessage](messages.yml#ServerWatchdogMessage) | [CodeGenerated](messages.yml#CodeGenerated) | [DiscordAccountLinked](messages.yml#DiscordAccountLinked) | [MinecraftAccountLinked](messages.yml#MinecraftAccountLinked)  
+> [DiscordToMinecraft..](messages#DiscordToMinecraft) (`ChatMessageFormat`, `ChatMessageFormatNoRole`, `AllRolesSeparator`)  
+> [MinecraftChatToDiscordMessage..](messages#MinecraftChatToDiscordMessage) (`Format`, `FormatNoPrimaryGroup`)  
+[ChatChannelHookMessageFormat](messages#ChatChannelHookMessageFormat) | [DiscordConsoleChannelFormat](messages#DiscordConsoleChannelFormat) | [DiscordChatChannelConsoleCommandNotifyErrorsFormat](messages#DiscordChatChannelConsoleCommandNotifyErrorsFormat)  
+> [DiscordChatChannelListCommand..](messages#DiscordChatChannelListCommand) (`FormatOnlinePlayers`, `FormatNoOnlinePlayers`, `PlayerFormat`, `AllPlayersSeparator`)  
+> [MinecraftPlayer..](messages#MinecraftPlayer) (`JoinMessageFormat`, `FirstJoinMessageFormat`, `LeaveMessageFormat`, `DeathMessageFormat`, `AchievementMessagesFormat`)  
+> [ChannelTopicUpdater..](messages#ChannelTopicUpdater-Format) (`ChatChannelTopicFormat`, `ConsoleChannelTopicFormat`, `ChatChannelTopicAtServerShutdownFormat`, `ConsoleChannelTopicAtServerShutdownFormat`)  
+[DiscordCommandFormat](messages#DiscordCommandFormat)  
+> [DiscordChatChannelServer..](messages#DiscordChatChannelServer) (`StartupMessage`, `ShutdownMessage`)  
+[ServerWatchdogMessage](messages#ServerWatchdogMessage) | [CodeGenerated](messages#CodeGenerated) | [DiscordAccountLinked](messages#DiscordAccountLinked) | [MinecraftAccountLinked](messages#MinecraftAccountLinked)  
 ### DiscordToMinecraft:
 Placeholders:
 * `%allroles%` All the user's roles separated by **`DiscordToMinecraftAllRolesSeparator`**
@@ -156,4 +156,4 @@ Placeholders:
 # References
 1. Requires a server restart for changes to take effect.  
 
-[⁽¹⁾]: messages.yml#References
+[⁽¹⁾]: messages#References
