@@ -106,15 +106,8 @@ Force set SSL to TLSv1.2
 Send a sponsored message on startup on how good PebbleHost is with our promo code `DiscordSRV` at checkout for 15% off the first three bills.  
 
 ### DisabledPluginHooks
-This is a list of disabled Plugin hooks. It is highly recommended to not mess with this option.  
-Available hooks:  
-* Chat
-    * `FancyChat, Herochat, LegendChat, LunaChat, TownyChat, UltimateChat, VentureChat`
-* Vanish
-    * `Essentials, PhantomAdmin, SuperVanish, VanishNoPacket`
-* World
-    * `Multiverse`
-* `Vault`  
+It is highly recommended you don't mess with this option, as it can break the hooks for plugins.  
+[Available Hooks](Home#Plugins-we-hook-into)
 ### DiscordGameStatus
 This is the game information "Playing ..." shown for the bot in Discord.  
 
