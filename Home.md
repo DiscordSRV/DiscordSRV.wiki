@@ -17,7 +17,7 @@ _All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to M
 - Highly customizable
 - Bridge between Minecraft and Discord chats
 - Forward your Minecraft Console to a Discord text channel
-- Support for popular chat plugins (EssentialsChat, HeroChat, LegendChat, LunaChat, MChat, TownyChat, UltimateChat, VentureChat)  
+- Support for popular chat plugins (listed below)  
 
 ### Plugins we hook into:  
 * Chat
