@@ -103,7 +103,7 @@ Prints Guilds and Channels in the console on startup.
 ### ForceTLSv12
 Force set SSL to TLSv1.2
 ### PartnerPebbleHost
-Send a sponsored message on startup on how good PebbleHost is with our promo code `DiscordSRV` at checkout for 15% off the first three bills.  
+Sends a message on startup about our partner PebbleHost and how using our promo code `DiscordSRV` at checkout will give you 15% off the first three bills.  
 
 ### DisabledPluginHooks
 It is highly recommended you don't mess with this option, as it can break the hooks for plugins.  
