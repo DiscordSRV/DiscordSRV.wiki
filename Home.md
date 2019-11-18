@@ -18,6 +18,15 @@ _All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to M
 - Bridge between Minecraft and Discord chats
 - Forward your Minecraft Console to a Discord text channel
 - Support for popular chat plugins (EssentialsChat, HeroChat, LegendChat, LunaChat, MChat, TownyChat, UltimateChat, VentureChat)  
+
+### Plugins we hook into:  
+* Chat
+    * [`FancyChat`](https://www.spigotmc.org/resources/fancychat.32328/), [`Herochat`](https://www.spigotmc.org/resources/herochat-pro-multi-server-chat-channels-and-more-50-off.34305/updates), [`LegendChat`](https://www.spigotmc.org/resources/legendchat.6268/), [`LunaChat`](https://github.com/ucchyocean/LunaChat), [`TownyChat`](https://www.spigotmc.org/resources/towny-advanced.72694/), [`UltimateChat`](https://www.spigotmc.org/resources/ultimatechat-1-7-1-14.23767/), [`VentureChat`](https://www.spigotmc.org/resources/venturechat.771/)
+* Vanish
+    * [`Essentials`](https://www.spigotmc.org/resources/essentialsx.9089/), [`PhantomAdmin`](https://www.spigotmc.org/resources/phantomadmin.37845/), [`SuperVanish`](https://www.spigotmc.org/resources/supervanish-be-invisible.1331/), [`VanishNoPacket`](https://dev.bukkit.org/projects/vanish)
+* World
+    * [`Multiverse`](https://dev.bukkit.org/projects/multiverse-core)
+* [`Vault`]()  
 ## Intended usage
 By using this plugin, you are able to give players the ability to chat in-game with players on your Discord server, as well as having people on the Discord server be able to chat with people in the minecraft server - This can be useful for players that still want to communicate with players in-game, but can't access the Minecraft server for whatever reason.  
 This plugin has a remote console feature. You can designate a text channel for the plugin to forward console messages, which also runs all messages sent into that channel as commands by the server console (You should restrict sending this channel to a developer or high ranking role only). Due to how Discord's permissions work, you can have some server roles have access to see the console, while also not allowing them to send messages in that channel, thus creating a read-only console for trusted staff members.  
