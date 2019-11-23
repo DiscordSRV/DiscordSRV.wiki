@@ -16,7 +16,7 @@ _All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to M
 ## Features
 - Highly customizable
 - Bridge between Minecraft and Discord chats
-- Forward your Minecraft Console to a Discord text channel
+- Forward your Minecraft Console to a Discord text channel  
 - Voice Proximity through the Discord Voice Chat ([`voice.yml`](../blob/master/src/main/resources/voice/en.yml))  
 - Require linking accounts (or certain role/s) to play ([`linking.yml`](../blob/master/src/main/resources/linking/en.yml))  
 - Support for popular chat plugins (listed below)  
