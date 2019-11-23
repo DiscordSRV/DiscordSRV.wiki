@@ -28,7 +28,7 @@ _All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to M
     * [`Essentials`](https://www.spigotmc.org/resources/essentialsx.9089/), [`PhantomAdmin`](https://www.spigotmc.org/resources/phantomadmin.37845/), [`SuperVanish`](https://www.spigotmc.org/resources/supervanish-be-invisible.1331/), [`VanishNoPacket`](https://dev.bukkit.org/projects/vanish)
 * World
     * [`Multiverse`](https://dev.bukkit.org/projects/multiverse-core)
-* [`Vault`]()  
+* [`Vault`](https://www.spigotmc.org/resources/vault.34315/)  
 ### Plugins that use our API:
 * [DiscordSRV StaffChat](https://www.spigotmc.org/resources/discordsrv-staff-chat.44245/)
 * [ChatControlPro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro%E2%84%A2-format-and-filter-your-chat-1-7-10-1-14-4.10258/)
