@@ -10,7 +10,7 @@
 ![Discord-icon](https://scarsz.me/di.png) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support  
 ![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org  
 ![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
-~~![Jenkins](https://jenkins.io/favicon-16x16.png)![TeamCity-icon](https://www.jetbrains.com/favicon-16x16.png) [DiscordSRV's build server](http://ci.scarsz.me/project.html?projectId=DiscordSRV) - get the absolute latest builds (or old ones) here~~  
+~~![Jenkins](https://jenkins.io/favicon-16x16.png)![TeamCity-icon](https://www.jetbrains.com/favicon-16x16.png) DiscordSRV's build server - get the absolute latest builds (or old ones) here~~  
 Builds are currently handled in the [#builds](https://discordapp.com/channels/135634590575493120/393152728043487243/) channel of our [Discord](http://scarsz.me/discord) server.  
 _All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.14.4_  
 ## Features
