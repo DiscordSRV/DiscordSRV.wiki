@@ -224,7 +224,7 @@ DiscordSRV will not process messages that include these phrases
 These phrases will be removed before being sent to Discord  
 
 ##### DiscordChatChannelRegex
-Filter what gets sent from Minecraft->Discord using Regex  
+Filter what gets sent from Discord->Minecraft using Regex  
 
 ##### DiscordChatChannelRegexReplacement
 Regex replacement for above  
