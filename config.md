@@ -88,6 +88,7 @@ The username for the database.
 You get the gist.
 ### Experiment_Webhook:
 Replaces minecraft messages with a webhook of the minecraft player's username and skin.  
+*Note: You cannot modify the webhook message format*
 
 ##### Experiment_WebhookChatMessageDelivery
 Enable/disable the experimental webhook feature
