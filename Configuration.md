@@ -1,5 +1,5 @@
 ***
-**Note: 🏗 These pages is under construction and not optimized.**
+**Note: 🏗 This page is under construction and not optimized.**
 *It's just a dump of information. Later updates will clean it up.*
 ***  
 When you first start up DiscordSRV, the files `config.yml`, `linking.yml`, `messages.yml`, and `voice.yml` are automatically generated within `plugins/DiscordSRV/`.  
