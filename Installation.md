@@ -1,4 +1,6 @@
-**Step by step instructions with lots of pictures**  
+<details>  
+<summary><b>Basic Installation</b></summary>  
+
 Create a new application at https://discordapp.com/developers/applications/ by clicking "New Application". Choose a cool name for your bot and click `Create`.  
 ![create application](images/create_application.png)  
 Under the `Settings` tab, click `Bot`, then click `Add Bot` and confirm with `Yes, do it!` 
@@ -67,3 +69,4 @@ Switch to the `Members` tab and add the new `Bot` role to your bot by clicking o
 ![Add Bot-rule to bot](images/add_role.png)  
 **You're done with installing DiscordSRV!**  
 Now run through all the config's options in [`config.yml`](../blob/master/src/main/resources/config/en.yml). You'll be surprised with how many features this plugin has.
+</details>  
