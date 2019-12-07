@@ -70,3 +70,51 @@ Switch to the `Members` tab and add the new `Bot` role to your bot by clicking o
 **You're done with installing DiscordSRV!**  
 Now run through all the config's options in [`config.yml`](../blob/master/src/main/resources/config/en.yml). You'll be surprised with how many features this plugin has.
 </details>  
+
+<details>  
+<summary><b>Voice Setup</b></summary>  
+
+***
+**Please make sure to go through the Basic Installation before going through with this setup.**
+***
+
+Make sure `Voice enabled` is set to `true` in the `voice.yml` config
+```yml
+# Whether or not to enable the voice module
+Voice enabled: true
+```
+Create a category where the voice module will create/delete/move voice channels  
+![create a voice category](images/create_voice_category.png)  
+**Note:** You can name this whatever you want.  
+
+
+Right click on the Category and select `Copy ID`
+![copy category id](images/copy_category_id.png)
+
+Open the voice.yml file.  
+Search for the option `Voice category` and replace `000000000000000000` with the copied Category ID.
+```yml
+# The main category that the voice module will create/delete/move voice channels in
+# No channels other than the lobby channel (below) should be in this category
+Voice category: 000000000000000000
+```
+
+Create a channel underneath that category; This will be your "Lobby" voice channel.
+**Note:** You can name this whatever you want.
+
+Right click on the Channel after moving it and select `Copy ID`
+![copy voice channel id](images/copy_voice_channel_id.png)
+
+Open the voice.yml file again.  
+Search for the option `Lobby channel` and replace `000000000000000000` with the copied Channel ID.
+```yml
+# The lobby channel (inside the voice category) that people will be moved to
+# when they are not in range of any networks. This is also the channel people will
+# join to be connected to the proximity voice network.
+Lobby channel: 000000000000000000
+```
+
+**Restart your server and**
+**You're done with configuring the voice module in DiscordSRV!**
+
+</details>  
