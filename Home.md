@@ -13,6 +13,7 @@
 ~~![Jenkins](https://jenkins.io/favicon-16x16.png)![TeamCity-icon](https://www.jetbrains.com/favicon-16x16.png) DiscordSRV's build server - get the absolute latest builds (or old ones) here~~  
 Builds are currently handled in the [#builds](https://discordapp.com/channels/135634590575493120/393152728043487243/) channel of our [Discord](http://scarsz.me/discord) server.  
 _All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.14.4_  
+_We only give support for the latest release & on our dev builds; please update before asking for help_
 ## Features
 - Highly customizable
 - Bridge between Minecraft and Discord chats
