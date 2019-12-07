@@ -1,47 +1,227 @@
-Aliases: `discord`/`discordsrv`  
-## Commands for players  
-#### `/discord`
-Shows whatever is defined for "[DiscordCommandFormat](../blob/35bc27bf421604a08ea637646123433ee9794e69/src/main/resources/messages/en.yml#L188)" in the [`messages.yml`](../blob/master/src/main/resources/messages/en.yml) file
-* no permission available  
-#### `/discord help` or `/discord ?`
-Shows a list of all commands you have permission for.
-* discordsrv.help (true)  
-#### `/discord linked`
-Shows if your Minecraft account is linked with a discord account.
-* discordsrv.linked (true)  
-#### `/discord link`
-Sends you instructions to link your Minecraft account with your Discord account.
-* discordsrv.link (true)  
-#### `/discord unlink` or `/discord clearlinked`
-Unlink your Discord account from your Minecraft account.
-* discordsrv.unlink (op)  
+<table>
+    <thead>
+        <tr>
+            <th>Command</th>
+            <th>Alias</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tr>
+        <td>
+            <div><code>/discord</code></div>
+        </td>
+        <td>
+            <div><code>/discordsrv</code></div>
+        </td>
+        <td>
+            Shows whatever is defined for "<a href="../blob/master/src/main/resources/messages/en.yml#L188">DiscordCommandFormat</a>" in the <a href="../blob/master/src/main/resources/messages/en.yml"><code>messages.yml</code></a> file
+        </td>
+    </tr>
+</table>
 
-## Commands for staff  
-#### `/discord broadcast <ChannelID/ChannelName> <message>` or `/discord bcast <ChannelID/ChannelName> <message>`
-Broadcasts a message to the **default** Discord channel.
-* discordsrv.bcast (op)  
-#### `/discord setpicture <url>`
-Sets the avatar for the bot within Discord.
-* discordsrv.setpicture (op)  
-#### `/discord linked <name/uuid/discord id>`
-Shows if the players Minecraft account is linked with a Discord account.
-* discordsrv.linked.others (op)  
-#### `/discord unlink <name/uuid/discord id>` or `/discord clearlinked <name/uuid/discord id>`
-Unlink a player's Minecraft account from their Discord account.
-* discordsrv.unlink.others (op)  
-#### `/discord debug`
-Sends information for debugging to [Scarsz's bin](https://bin.scarsz.me) and returns a debug link. If you need help with DiscordSRV, visit our [Discord](https://scarsz.me/discord) server and send us the link in the *[#support](https://discordapp.com/channels/135634590575493120/509491993035014154/)* channel with a description of your problem.
-* discordsrv.debug (op)  
-#### `/discord reload`
-Reloads the plugin. (Some changes require a server restart.)
-* discordsrv.reload (op)  
-## Deprecated  
-#### ~~`/discord subscribe`~~ (removed since v15.3)
-~~Enables receiving messages from Discord for yourself.~~
-* ~~discordsrv.subscribe (true)~~  
-#### ~~`/discord unsubscribe`~~ (removed since v15.3)
-~~Disables receiving messages from Discord for yourself.~~
-* ~~discordsrv.unsubscribe (true)~~  
-#### ~~`/discord toggle`~~ (removed since v15.3)
-~~Toggles receiving messages from Discord for yourself.~~
-* ~~discordsrv.toggle (true)~~  
+**The following tables are arguments to the above command.**
+
+## Player Arguments  
+
+<table>
+    <thead>
+        <tr>
+            <th>Arguments</th>
+            <th>Alias</th>
+            <th>Permission</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tr>
+        <td>
+            <div><code>help</code></div>
+        </td>
+        <td>
+            <div><code>?</code></div>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvhelp"><code>discordsrv.help</code></a> (true)
+        </td>
+        <td>
+            Shows a list of all the commands you have permissions for.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><code>linked</code></div>
+        </td>
+        <td>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvlinked"><code>discordsrv.linked</code></a> (true)
+        </td>
+        <td>
+            Shows if your Minecraft account is linked with a discord account.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><code>link</code></div>
+        </td>
+        <td>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvlink"><code>discordsrv.link</code></a> (true)
+        </td>
+        <td>
+            Sends you instructions to link your Minecraft account with your Discord account.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><code>unlink</code></div>
+        </td>
+        <td>
+            <div><code>clearlinked</code></div>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvunlink"><code>discordsrv.unlink</code></a> (op)
+        </td>
+        <td>
+            Unlink your Discord account from your Minecraft account.
+        </td>
+    </tr>
+</table>
+
+## Staff Arguments  
+
+<table>
+    <thead>
+        <tr>
+            <th>Arguments</th>
+            <th>Alias</th>
+            <th>Permission</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tr>
+        <td>
+            <div><code>broadcast &lt;ChannelID/ChannelName> &lt;Message></code></div>
+        </td>
+        <td>
+            <div><code>bcast</code></div>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvbcast"><code>discordsrv.bcast</code></a> (op)
+        </td>
+        <td>
+            Broadcasts a message to the &lt;ChannelID/ChannelName> Discord channel. (Main channel by default)
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><code>setpicture &lt;URL></code></div>
+        </td>
+        <td>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvsetpicture"><code>discordsrv.setpicture</code></a> (op)
+        </td>
+        <td>
+            Sets the avatar for the bot within Discord.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><code>linked &lt;Name/UUID/DiscordID></code></div>
+        </td>
+        <td>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvlinkedothers"><code>discordsrv.linked.others</code></a> (op)
+        </td>
+        <td>
+            Shows if the players Minecraft account is linked with a Discord account.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><code>unlink &lt;Name/UUID/DiscordID></code></div>
+        </td>
+        <td>
+            <div><code>clearlinked</code></div>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvunlinkothers"><code>discordsrv.unlink.others</code></a> (op)
+        </td>
+        <td>
+            Unlink a player's Minecraft account from their Discord account.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><code>debug</code></div>
+        </td>
+        <td>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvdebug"><code>discordsrv.debug</code></a> (op)
+        </td>
+        <td>
+            Sends information for debugging to <a href="https://bin.scarsz.me">Scarsz's bin</a> and returns a debug link. If you need help with DiscordSRV, visit our <a href="https://scarsz.me/discord">Discord server</a> and send us the link in the <i><a href="https://discordapp.com/channels/135634590575493120/509491993035014154/">#support</a></i> channel with a description of your problem.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><code>reload</code></div>
+        </td>
+        <td>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvreload"><code>discordsrv.reload</code></a> (op)
+        </td>
+        <td>
+            Reloads the plugin. (Some changes require a server restart.)
+        </td>
+    </tr>
+</table>
+
+## Deprecated Arguments  
+
+<table>
+    <thead>
+        <tr>
+            <th>Arguments</th>
+            <th>Permission</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tr>
+        <td>
+            <div><code>subscribe</code></div>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvsubscribe"><code>discordsrv.subscribe</code></a> (true)
+        </td>
+        <td>
+            Enables receiving messages from Discord for yourself. <b>(removed since v15.3)</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><code>unsubscribe</code></div>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvunsubscribe"><code>discordsrv.unsubscribe</code></a> (true)
+        </td>
+        <td>
+            Disables receiving messages from Discord for yourself. <b>(removed since v15.3)</b>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><code>toggle</code></div>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvtoggle"><code>discordsrv.toggle</code></a> (true)
+        </td>
+        <td>
+            Toggles receiving messages from Discord for yourself. <b>(removed since v15.3)</b>
+        </td>
+    </tr>
+</table>
