@@ -118,3 +118,21 @@ Lobby channel: 000000000000000000
 **You're done with configuring the voice module in DiscordSRV!**
 
 </details>  
+
+<details>  
+<summary><b>RequireLinked4Gameplay Setup</b></summary>  
+
+***
+**Please make sure to go through the Basic Installation before going through with this setup.**
+***
+
+Make sure `Enabled` is set to `true` in the `linking.yml` config
+```yml
+Enabled: true
+```
+
+
+Read through the `linking.yml` config carefully. <b>TBC</b>  
+
+
+</details>  
