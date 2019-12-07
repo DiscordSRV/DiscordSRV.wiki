@@ -1,3 +1,6 @@
+***  
+**Note:** Tap/Click on the black arrows for more information.
+***  
 <details>  
 <summary><b>Basic Installation</b></summary>  
 
