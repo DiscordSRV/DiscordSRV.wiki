@@ -1,8 +1,9 @@
-***  
-**Note:** Tap/Click on the black arrows for more information.
-***  
-<details>  
-<summary><b>Basic Installation</b></summary>  
+### Table of Contents
+
+> * [Basic Installation](Installation#Basic-Installation)
+> * [Voice Setup](Installation#Voice-Setup)
+> * [RequireLinked4Gameplay Setup](Installation#RequireLinked4Gameplay-Setup)
+
 
 Create a new application at https://discordapp.com/developers/applications/ by clicking "New Application". Choose a cool name for your bot and click `Create`.  
 ![create application](images/create_application.png)  
