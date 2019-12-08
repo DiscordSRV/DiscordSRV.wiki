@@ -10,7 +10,7 @@ would translate to
 [ChatChannelHookMessageFormat](messages#ChatChannelHookMessageFormat) | [DiscordConsoleChannelFormat](messages#DiscordConsoleChannelFormat) | [DiscordChatChannelConsoleCommandNotifyErrorsFormat](messages#DiscordChatChannelConsoleCommandNotifyErrorsFormat)  
 > [DiscordChatChannelListCommand..](messages#DiscordChatChannelListCommand) (`FormatOnlinePlayers`, `FormatNoOnlinePlayers`, `PlayerFormat`, `AllPlayersSeparator`)  
 > [MinecraftPlayer..](messages#MinecraftPlayer) (`JoinMessageFormat`, `FirstJoinMessageFormat`, `LeaveMessageFormat`, `DeathMessageFormat`, `AchievementMessagesFormat`)  
-> [ChannelTopicUpdater..](messages#ChannelTopicUpdater-Format) (`ChatChannelTopicFormat`, `ConsoleChannelTopicFormat`, `ChatChannelTopicAtServerShutdownFormat`, `ConsoleChannelTopicAtServerShutdownFormat`)  
+> [ChannelTopicUpdater..](messages#ChannelTopicUpdater) (`ChatChannelTopicFormat`, `ConsoleChannelTopicFormat`, `ChatChannelTopicAtServerShutdownFormat`, `ConsoleChannelTopicAtServerShutdownFormat`)  
 [DiscordCommandFormat](messages#DiscordCommandFormat)  
 > [DiscordChatChannelServer..](messages#DiscordChatChannelServer) (`StartupMessage`, `ShutdownMessage`)  
 [ServerWatchdogMessage](messages#ServerWatchdogMessage) | [CodeGenerated](messages#CodeGenerated) | [DiscordAccountLinked](messages#DiscordAccountLinked) | [MinecraftAccountLinked](messages#MinecraftAccountLinked)  
@@ -99,7 +99,7 @@ Placeholder specific to this option:
 The message that gets broadcasted when a player gets an achievement.
 Placeholder specific to this option:
 * `%achievement%` Title of the achievement/advancement.  
-### ChannelTopicUpdater Format:
+### ChannelTopicUpdater:
 Placeholders:
 * `%playercount%` current player count
 * `%playermax%` maximum player count
