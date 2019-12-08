@@ -5,6 +5,8 @@
 > * [RequireLinked4Gameplay Setup](Installation#RequireLinked4Gameplay-Setup)
 
 
+## Basic Installation
+
 Create a new application at https://discordapp.com/developers/applications/ by clicking "New Application". Choose a cool name for your bot and click `Create`.  
 ![create application](images/create_application.png)  
 Under the `Settings` tab, click `Bot`, then click `Add Bot` and confirm with `Yes, do it!` 
@@ -73,10 +75,10 @@ Switch to the `Members` tab and add the new `Bot` role to your bot by clicking o
 ![Add Bot-rule to bot](images/add_role.png)  
 **You're done with installing DiscordSRV!**  
 Now run through all the config's options in [`config.yml`](../blob/master/src/main/resources/config/en.yml). You'll be surprised with how many features this plugin has.
-</details>  
 
-<details>  
-<summary><b>Voice Setup</b></summary>  
+
+
+## Voice Setup
 
 ***
 **Please make sure to go through the Basic Installation before going through with this setup.**
@@ -121,10 +123,8 @@ Lobby channel: 000000000000000000
 **Restart your server and**
 **You're done with configuring the voice module in DiscordSRV!**
 
-</details>  
 
-<details>  
-<summary><b>RequireLinked4Gameplay Setup</b></summary>  
+## RequireLinked4Gameplay Setup 
 
 ***
 **Please make sure to go through the Basic Installation before going through with this setup.**
@@ -136,7 +136,5 @@ Enabled: true
 ```
 
 
-Read through the `linking.yml` config carefully. <b>TBC</b>  
+Read through the `linking.yml` config carefully. **TBC**  
 
-
-</details>  
