@@ -19,14 +19,14 @@
     </tr>
 </table>
 
-**The following tables are arguments to the above command.**
+**The following tables are options to the above command.**
 
 ## Player Options  
 
 <table>
     <thead>
         <tr>
-            <th>Arguments</th>
+            <th>Options</th>
             <th>Alias</th>
             <th>Permission</th>
             <th>Description</th>
@@ -43,7 +43,7 @@
             <a href="../wiki/Permissions#discordsrvhelp"><code>discordsrv.help</code></a> (true)
         </td>
         <td>
-            Shows a list of all the commands you have permissions for.
+            Shows a list of all the options you have permissions for.
         </td>
     </tr>
     <tr>
@@ -93,7 +93,7 @@
 <table>
     <thead>
         <tr>
-            <th>Arguments</th>
+            <th>Options</th>
             <th>Alias</th>
             <th>Permission</th>
             <th>Description</th>
@@ -186,7 +186,7 @@
 <table>
     <thead>
         <tr>
-            <th>Arguments</th>
+            <th>Options</th>
             <th>Permission</th>
             <th>Description</th>
         </tr>
