@@ -12,7 +12,7 @@
 ![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
 ~~![Jenkins](https://jenkins.io/favicon-16x16.png)![TeamCity-icon](https://www.jetbrains.com/favicon-16x16.png) DiscordSRV's build server - get the absolute latest builds (or old ones) here~~  
 Builds are currently handled in the [#builds](https://discordapp.com/channels/135634590575493120/393152728043487243/) channel of our [Discord](http://scarsz.me/discord) server.  
-_All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.14.4_  
+_All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.15_  
 _We only give support for the latest release & on our dev builds; please update before asking for help_
 ## Features
 - Highly customizable
@@ -58,7 +58,7 @@ If you want to interface DiscordSRV with your plugin, you can do so by adding th
 <dependency>
     <groupId>com.discordsrv</groupId>
     <artifactId>discordsrv</artifactId>
-    <version>1.18.2</version>
+    <version>1.18.3</version>
     <scope>provided</scope>
 </dependency>
 ```  
@@ -68,7 +68,7 @@ repositories {
     maven { url 'https://nexus.scarsz.me/content/groups/public/' }
 }  
 dependencies {
-    compile 'com.discordsrv:discordsrv:1.18.2'
+    compile 'com.discordsrv:discordsrv:1.18.3'
 }
 ```  
 ## Data usage
