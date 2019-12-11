@@ -253,6 +253,7 @@ the name of a discord role to add a discord user to when they link their account
 
 ##### MinecraftDiscordAccountLinkedSetDiscordNicknameAsInGameName
 whether or not to set the discord user's nickname to their in-game account name  
+the in-game account name will be overridden by their in-game nickname
 
 ##### MinecraftDiscordAccountLinkedAllowRelinkBySendingANewCode
 allows sending a new code to the bot to unlink and relink with the new code  
