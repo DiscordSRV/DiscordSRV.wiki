@@ -13,7 +13,7 @@ would translate to
 
 > [Experiment_WebhookChatMessage..](config#Experiment_WebhookChatMessage) (`Delivery`, `AvatarUrl`)  
 
-[Experiment_MCDiscordReserializer](config#Experiment_MCDiscordReserializer) | [PrintGuildsAndChannels](config#PrintGuildsAndChannels) | [ForceTLSv12](config#ForceTLSv12) | [PartnerPebbleHost](config#PartnerPebbleHost) | [DisabledPluginHooks](config#DisabledPluginHooks) | [DiscordGameStatus](config#DiscordGameStatus)  
+[Experiment_MCDiscordReserializer](config#Experiment_MCDiscordReserializer) | [PrintGuildsAndChannels](config#PrintGuildsAndChannels) | [ForceTLSv12](config#ForceTLSv12) | [PartnerPebbleHost](config#PartnerPebbleHost) | [DisabledPluginHooks](config#DisabledPluginHooks) | [DiscordGameStatus](config#DiscordGameStatus) | [StatusUpdateRateInMinutes](config#StatusUpdateRateInMinutes)  
 > [DiscordChatChannel..](config#DiscordChatChannel) (`DiscordToMinecraft`, `MinecraftToDiscord`, `TruncateLength`, `TranslateMentions`, `Prefix`, `RolesAllowedToUseColorCodesInChat`, `BroadcastDiscordMessagesToConsole`, `RequireLinkedAccount`, `BlockBots`, `BlockedIds`, `ColorTranslations`, `RolesSelectionAsWhitelist`, `RolesSelection`)  
 
 > [DiscordConsoleChannel..](config#DiscordConsoleChannel) (`LogRefreshRateInSeconds`,  `UsageLog`,  `BlacklistActsAsWhitelist`,  `BlacklistedCommands`,  `DoNotSendPhrasesActsAsWhitelist`,  `DoNotSendPhrases`,  `RegexFilter`,  `RegexReplacement`,  `Levels`)  
