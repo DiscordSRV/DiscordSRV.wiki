@@ -21,7 +21,7 @@
 
 **The following tables are arguments to the above command.**
 
-## Player Commands  
+## Player Options  
 
 <table>
     <thead>
@@ -88,7 +88,7 @@
     </tr>
 </table>
 
-## Staff Commands  
+## Staff Options  
 
 <table>
     <thead>
@@ -181,7 +181,7 @@
     </tr>
 </table>
 
-## Deprecated Commands  
+## Deprecated Options  
 
 <table>
     <thead>
