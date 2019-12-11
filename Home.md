@@ -10,10 +10,10 @@
 ![Discord-icon](https://scarsz.me/di.png) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support  
 ![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org  
 ![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
-![Nexus-icon](https://nexus.scarsz.me/favicon.png) [DiscordSRV's Releases](https://nexus.scarsz.me/content/repositories/releases/com/discordsrv/discordsrv/) - Nexus repository for releases  
-![Nexus-icon](https://nexus.scarsz.me/favicon.png) [DiscordSRV's Snapshots](https://nexus.scarsz.me/content/repositories/snapshots/com/discordsrv/discordsrv/) - Nexus repository for snapshots  
-All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.15  
-_We only give support for the latest release/dev builds; please update before asking for help_
+~~![Jenkins](https://jenkins.io/favicon-16x16.png)![TeamCity-icon](https://www.jetbrains.com/favicon-16x16.png) DiscordSRV's build server - get the absolute latest builds (or old ones) here~~  
+Builds are currently handled in the [#builds](https://discordapp.com/channels/135634590575493120/393152728043487243/) channel of our [Discord](http://scarsz.me/discord) server.  
+_All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.15_  
+_We only give support for the latest release & on our dev builds; please update before asking for help_
 ## Features
 - Highly customizable
 - Bridge between Minecraft and Discord chats
