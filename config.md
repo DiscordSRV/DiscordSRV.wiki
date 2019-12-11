@@ -125,6 +125,9 @@ DiscordGameStatus: "playing Minecraft"
 DiscordGameStatus: ["playing Minecraft","watching yourip.changeme.com", "listening to a song"]
 ```
 
+### StatusUpdateRateInMinutes  
+This sets the frequency of the status update. It can't be set below 2 minutes.
+
 ### DiscordChatChannel:  
 ##### DiscordChatChannelDiscordToMinecraft
 Whether or not to send messages from Discord to Minecraft. Either true or false.  
