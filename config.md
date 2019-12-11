@@ -110,7 +110,20 @@ Sends a message on startup about our partner PebbleHost and how using our promo 
 It is highly recommended you don't mess with this option, as it can break the hooks for plugins.  
 [Available Hooks](Home#Plugins-we-hook-into)
 ### DiscordGameStatus
-This is the game information "Playing ..." shown for the bot in Discord.  
+This is the status "Playing ..." shown for the bot in Discord.
+Preface the status with "playing", "watching", or "listening to" to set the activity type
+Can be a single, static value, or cycle through multiple different options
+PlaceholderAPI placeholders are supported
+
+```yaml
+DiscordGameStatus: "Minecraft" # The activity type is "playing" by default if not defined
+```
+```yaml
+DiscordGameStatus: "playing Minecraft"
+```
+```yaml
+DiscordGameStatus: ["playing Minecraft","watching yourip.changeme.com", "listening to a song"]
+```
 
 ### DiscordChatChannel:  
 ##### DiscordChatChannelDiscordToMinecraft
