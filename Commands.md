@@ -51,6 +51,7 @@
             <div><h4><code>linked</code></h4></div>
         </td>
         <td>
+            <!-- comment -->
         </td>
         <td>
             <a href="../wiki/Permissions#discordsrvlinked"><code>discordsrv.linked</code></a> (true)
@@ -64,6 +65,7 @@
             <div><h4><code>link</code></h4></div>
         </td>
         <td>
+            <!-- comment -->
         </td>
         <td>
             <a href="../wiki/Permissions#discordsrvlink"><code>discordsrv.link</code></a> (true)
@@ -95,16 +97,20 @@
         <tr>
             <th>Options</th>
             <th>Alias</th>
+            <th>Target</th>
             <th>Permission</th>
             <th>Description</th>
         </tr>
     </thead>
     <tr>
         <td>
-            <div><h4><code>broadcast</code></h4> <code>&lt;ChannelID/ChannelName> &lt;Message></code></div>
+            <div><h4><code>broadcast</code></h4></div>
         </td>
         <td>
             <div><h4><code>bcast</code></h4></div>
+        </td>
+        <td>
+            <code>&lt;ChannelID/ChannelName> &lt;Message></code>
         </td>
         <td>
             <a href="../wiki/Permissions#discordsrvbcast"><code>discordsrv.bcast</code></a> (op)
@@ -115,9 +121,13 @@
     </tr>
     <tr>
         <td>
-            <div><h4><code>setpicture</code></h4> <code>&lt;URL></code></div>
+            <div><h4><code>setpicture</code></h4> </div>
+        </td>
+            <!-- comment -->
+        <td>
         </td>
         <td>
+            <code>&lt;URL></code>
         </td>
         <td>
             <a href="../wiki/Permissions#discordsrvsetpicture"><code>discordsrv.setpicture</code></a> (op)
@@ -128,9 +138,13 @@
     </tr>
     <tr>
         <td>
-            <div><h4><code>linked</code></h4> <code>&lt;Name/UUID/DiscordID></code></div>
+            <div><h4><code>linked</code></h4></div>
         </td>
         <td>
+        </td>
+            <!-- comment -->
+        <td>
+            <code>&lt;Name/UUID/DiscordID></code>
         </td>
         <td>
             <a href="../wiki/Permissions#discordsrvlinkedothers"><code>discordsrv.linked.others</code></a> (op)
@@ -141,10 +155,13 @@
     </tr>
     <tr>
         <td>
-            <div><h4><code>unlink</code></h4> <code>&lt;Name/UUID/DiscordID></code></div>
+            <div><h4><code>unlink</code></h4></div>
         </td>
         <td>
             <div><h4><code>clearlinked</code></h4></div>
+        </td>
+        <td>
+            <code>&lt;Name/UUID/DiscordID></code>
         </td>
         <td>
             <a href="../wiki/Permissions#discordsrvunlinkothers"><code>discordsrv.unlink.others</code></a> (op)
@@ -158,6 +175,10 @@
             <div><h4><code>debug</code></h4></div>
         </td>
         <td>
+            <!-- comment -->
+        </td>
+        <td>
+            <!-- comment -->
         </td>
         <td>
             <a href="../wiki/Permissions#discordsrvdebug"><code>discordsrv.debug</code></a> (op)
@@ -171,6 +192,10 @@
             <div><h4><code>reload</code></h4></div>
         </td>
         <td>
+            <!-- comment -->
+        </td>
+        <td>
+            <!-- comment -->
         </td>
         <td>
             <a href="../wiki/Permissions#discordsrvreload"><code>discordsrv.reload</code></a> (op)
