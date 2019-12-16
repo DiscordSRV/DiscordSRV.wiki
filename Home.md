@@ -7,11 +7,11 @@
 
 # DiscordSRV
 **The most powerful, configurable, open-source Discord bridge plugin out there.**  
-![Discord-icon](https://scarsz.me/di.png) [DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support  
-![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org  
-![BukkitDev-icon](https://bukkit.org/favicon.ico) [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
-![Nexus-icon](https://nexus.scarsz.me/favicon.png) [DiscordSRV's Latest Release](https://discordsrv.com/discordsrv-snapshot) - Direct Download for the latest release  
-![Nexus-icon](https://nexus.scarsz.me/favicon.png) [DiscordSRV's Latest Snapshot](https://discordsrv.com/discordsrv-snapshot) - Direct Download for the latest snapshot  
+[![Discord-icon](https://scarsz.me/di.png) DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support  
+[![SpigotMC-icon](https://www.spigotmc.org/favicon.ico)DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org  
+[![BukkitDev-icon](https://bukkit.org/favicon.ico) DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
+[![Nexus-icon](https://nexus.scarsz.me/favicon.png) DiscordSRV's Latest Release](https://discordsrv.com/discordsrv-snapshot) - Direct Download for the latest release  
+[![Nexus-icon](https://nexus.scarsz.me/favicon.png) DiscordSRV's Latest Snapshot](https://discordsrv.com/discordsrv-snapshot) - Direct Download for the latest snapshot  
 All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.15  
 _We only give support for the latest release/dev builds; please update before asking for help_
 ## Features
