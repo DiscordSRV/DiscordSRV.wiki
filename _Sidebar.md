@@ -16,8 +16,8 @@
 ### Development:  
 * [Contributing guidelines](../blob/master/CONTRIBUTING.md)  
 * [Using the DiscordSRV-API](Home#Developers)  
-* ~~Development builds~~  
-([#builds](https://discordapp.com/channels/135634590575493120/393152728043487243/) channel of our [Discord](http://scarsz.me/discord) server)  
+* [DiscordSRV's Latest Release](https://get.discordsrv.com/)  
+* [DiscordSRV's Latest Snapshot](https://discordsrv.com/discordsrv-snapshot)  
 ### Connections:  
 * [DiscordSRV on Discord](http://scarsz.me/discord)  
 * [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/)  
