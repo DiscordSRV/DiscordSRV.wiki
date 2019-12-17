@@ -1,3 +1,7 @@
+***
+**Note: 🏗 This page is under construction.**
+***  
+
 This is the configuration file for the Voice module. You gain the ability to connect your Discord Voice channels directly to Minecraft, and updates communicative access in real time.
 
 Here's a video of it in action:

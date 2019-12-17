@@ -1,3 +1,7 @@
+***
+**Note: 🏗 This page is under construction.**
+***  
+
 Require players to link their account to Discord before letting them play and optionally require a subscriber role.
 
 # Screenshots
