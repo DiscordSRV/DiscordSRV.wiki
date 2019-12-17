@@ -1,3 +1,7 @@
+***
+**Note: 🏗 This page is under construction.**
+***  
+
 ### How can I disable a feature/message?
 In most cases by clearing a value in the config like `option: ""`  
 ### Why won't messages send from Minecraft to Discord? I have TownyChat installed btw.
