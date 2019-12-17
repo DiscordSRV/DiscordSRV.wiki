@@ -8,7 +8,7 @@ Latest config files from development branch: [config.yml](../blob/develop/src/ma
 
 These config files contain informative comments to help explain what each option does. The explanations below give more insight on each option.  
 ### Quick Links  
-[config](config.yml) | [linking](linking.yml) | [messages](messages.yml) | [voice](voice.yml)
+[config](config) | [linking](linking) | [messages](messages) | [voice](voice)
 
 
 ### blueprint  
