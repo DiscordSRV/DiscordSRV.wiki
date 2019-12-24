@@ -20,10 +20,10 @@ groups:
     - -discordsrv.silentquit
     - '*' #<-- "positive" permissions like this one should be AFTER the negated permissions
 ```  
-### The plugin crashs at serverstart reporting "java.lang.NoClassDefFoundError: com/scarsz/discordsrv/jda/managers/AccountManager"
-One of the libraries that DiscordSRV uses [[Reflections](https://github.com/ronmamo/reflections)] requires ASM **Version 5** to work. You're supposedly running a server with an old ASM version (i.e. 4.x) such as kCauldron / Thermos. Sadly this is a server software dependent problem and we are unable to fix it within DiscordSRV without violating plugin guidelines.  
 ### How do I fix the error "Unsupported major.minor version 52.0?"
 Update the server's Java JRE version to `Java 8` or contact your server provider and request an upgrade.  
+### The plugin crashs at serverstart reporting "java.lang.NoClassDefFoundError: com/scarsz/discordsrv/jda/managers/AccountManager"
+One of the libraries that DiscordSRV uses [[Reflections](https://github.com/ronmamo/reflections)] requires ASM **Version 5** to work. You're supposedly running a server with an old ASM version (i.e. 4.x) such as kCauldron / Thermos. Sadly this is a server software dependent problem and we are unable to fix it within DiscordSRV without violating plugin guidelines.  
 #### Fix for Thermos, Cauldron and early KCauldron
 The SpecialSource library included with Thermos uses ASM4. Updating it to the latest version will fix the issue.  
 Instructions for updating to ASM5:  
