@@ -34,7 +34,7 @@ _We only give support for the latest release/dev builds; please update before as
 * [DiscordSRV StaffChat](https://www.spigotmc.org/resources/discordsrv-staff-chat.44245/)
 * [ChatControlPro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro%E2%84%A2-format-and-filter-your-chat-1-7-10-1-14-4.10258/)
 * [EmojiChat](https://www.spigotmc.org/resources/emojichat.50955/)
-* ~~[PurpleIRC](https://www.spigotmc.org/resources/purpleirc.2836/)~~ (Needs to update our dependencies)
+* [PurpleIRC](https://www.spigotmc.org/resources/purpleirc.2836/)
 * [ChatReplay](https://www.spigotmc.org/resources/chatreplay.28982/)
 * If you would like your plugin listed here, please bring it to `granny`'s attention in our [Discord](https://discordsrv.com/discord) server.
 ## Intended usage
