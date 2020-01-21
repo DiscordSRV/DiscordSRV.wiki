@@ -2,16 +2,16 @@
 
 ***  
 **Note: 🏗 This wiki is under construction.**  
-**If any mistakes are found, if something isn't clear, or if you have suggestions for improvements, please ping `@granny` in the [#development](https://discordapp.com/channels/135634590575493120/417383230304550921/) channel of our [Discord](http://scarsz.me/discord) server.**  
+**If any mistakes are found, if something isn't clear, or if you have suggestions for improvements, please ping `@granny` in the [#development](https://discordapp.com/channels/135634590575493120/417383230304550921/) channel of our [Discord](https://discordsrv.com/discord) server.**  
 ***
 
 # DiscordSRV
 **The most powerful, configurable, open-source Discord bridge plugin out there.**  
-[![Discord-icon](https://scarsz.me/di.png) DiscordSRV on Discord](http://scarsz.me/discord) - come here for quick support  
+[![Discord-icon](https://scarsz.me/di.png) DiscordSRV on Discord](https://discordsrv.com/discord) - come here for quick support  
 [![SpigotMC-icon](https://www.spigotmc.org/favicon.ico) DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/) - project page on spigotmc.org  
 [![BukkitDev-icon](https://bukkit.org/favicon.ico) DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
 [![Nexus-icon](https://nexus.scarsz.me/favicon.png) DiscordSRV's Latest Release](https://get.discordsrv.com/) - Direct Download for the latest release  
-[![Nexus-icon](https://nexus.scarsz.me/favicon.png) DiscordSRV's Latest Snapshot](https://discordsrv.com/discordsrv-snapshot) - Direct Download for the latest snapshot  
+[![Nexus-icon](https://nexus.scarsz.me/favicon.png) DiscordSRV's Latest Snapshot](https://snapshot.discordsrv.com/) - Direct Download for the latest snapshot  
 All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.15  
 _We only give support for the latest release/dev builds; please update before asking for help_
 ## Features
@@ -36,7 +36,7 @@ _We only give support for the latest release/dev builds; please update before as
 * [EmojiChat](https://www.spigotmc.org/resources/emojichat.50955/)
 * ~~[PurpleIRC](https://www.spigotmc.org/resources/purpleirc.2836/)~~ (Needs to update our dependencies)
 * [ChatReplay](https://www.spigotmc.org/resources/chatreplay.28982/)
-* If you would like your plugin listed here, please bring it to `granny`'s attention in our [Discord](http://scarsz.me/discord) server.
+* If you would like your plugin listed here, please bring it to `granny`'s attention in our [Discord](https://discordsrv.com/discord) server.
 ## Intended usage
 By using this plugin, you are able to give players the ability to chat in-game with players on your Discord server, as well as having people on the Discord server be able to chat with people in the minecraft server - This can be useful for players that still want to communicate with players in-game, but can't access the Minecraft server for whatever reason.  
 This plugin has a remote console feature. You can designate a text channel for the plugin to forward console messages, which also runs all messages sent into that channel as commands by the server console (You should restrict sending this channel to a developer or high ranking role only). Due to how Discord's permissions work, you can have some server roles have access to see the console, while also not allowing them to send messages in that channel, thus creating a read-only console for trusted staff members.  

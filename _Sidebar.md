@@ -12,14 +12,14 @@
 * [Frequently Asked Questions](FAQ)  
 * [Report a bug](../issues)  
 * [Request a feature](../issues)  
-* [Ask for support](https://scarsz.me/discord)  
+* [Ask for support](https://discordsrv.com/discord)  
 ### Development:  
 * [Contributing guidelines](../blob/master/CONTRIBUTING.md)  
 * [Using the DiscordSRV-API](Home#Developers)  
 * [DiscordSRV's Latest Release](https://get.discordsrv.com/)  
 * [DiscordSRV's Latest Snapshot](https://discordsrv.com/discordsrv-snapshot)  
 ### Connections:  
-* [DiscordSRV on Discord](http://scarsz.me/discord)  
+* [DiscordSRV on Discord](https://discordsrv.com/discord)  
 * [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/)  
 * [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv)  
 ![DiscordSRV Logo](http://i.imgur.com/VTJtlli.png)  

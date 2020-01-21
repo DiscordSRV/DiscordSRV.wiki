@@ -187,7 +187,7 @@
             <a href="../wiki/Permissions#discordsrvdebug"><code>discordsrv.debug</code></a> (op)
         </td>
         <td>
-            Sends information for debugging to <a href="https://bin.scarsz.me">Scarsz's bin</a> and returns a debug link. If you need help with DiscordSRV, visit our <a href="https://scarsz.me/discord">Discord server</a> and send us the link in the <i><a href="https://discordapp.com/channels/135634590575493120/509491993035014154/">#support</a></i> channel with a description of your problem.
+            Sends information for debugging to <a href="https://bin.scarsz.me">Scarsz's bin</a> and returns a debug link. If you need help with DiscordSRV, visit our <a href="https://discordsrv.com/discord">Discord server</a> and send us the link in the <i><a href="https://discordapp.com/channels/135634590575493120/509491993035014154/">#support</a></i> channel with a description of your problem.
         </td>
     </tr>
     <tr>
