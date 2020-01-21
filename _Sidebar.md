@@ -17,7 +17,7 @@
 * [Contributing guidelines](../blob/master/CONTRIBUTING.md)  
 * [Using the DiscordSRV-API](Home#Developers)  
 * [DiscordSRV's Latest Release](https://get.discordsrv.com/)  
-* [DiscordSRV's Latest Snapshot](https://discordsrv.com/discordsrv-snapshot)  
+* [DiscordSRV's Latest Snapshot](https://snapshot.discordsrv.com/)  
 ### Connections:  
 * [DiscordSRV on Discord](https://discordsrv.com/discord)  
 * [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/)  
