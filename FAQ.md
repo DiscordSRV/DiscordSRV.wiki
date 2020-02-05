@@ -29,7 +29,7 @@ The SpecialSource library included with Thermos uses ASM4. Updating it to the la
 Instructions for updating to ASM5:  
 1. Navigate to the `libraries\net\md-5\SpecialSource\1.7-SNAPSHOT` folder of the server
 2. Delete the SpecialSource-1.7-SNAPSHOT.jar file
-3. Download SpecialSource v1.7.4 from http://central.maven.org/maven2/net/md-5/SpecialSource/1.7.4/SpecialSource-1.7.4.jar
+3. Download SpecialSource v1.7.4 from https://repo1.maven.org/maven2/net/md-5/SpecialSource/1.7.4/SpecialSource-1.7.4.jar
 4. Copy the jar file to the `libraries\net\md-5\SpecialSource\1.7-SNAPSHOT` folder
 5. Rename the jar file you just copied to SpecialSource-1.7-SNAPSHOT.jar  
 #### Fix for KCauldron
@@ -37,6 +37,6 @@ The SpecialSource library included with KCauldron uses ASM4. Updating it to the 
 Instructions for updating to ASM5:  
 1. Navigate to the `bin\net\md-5\SpecialSource\1.7-SNAPSHOT` folder of the server  
 2. Delete the SpecialSource-1.7-SNAPSHOT.jar file  
-3. Download SpecialSource v1.7.4 from http://central.maven.org/maven2/net/md-5/SpecialSource/1.7.4/SpecialSource-1.7.4.jar  
+3. Download SpecialSource v1.7.4 from https://repo1.maven.org/maven2/net/md-5/SpecialSource/1.7.4/SpecialSource-1.7.4.jar
 4. Copy the jar file to the `bin\net\md-5\SpecialSource\1.7-SNAPSHOT` folder  
 5. Rename the jar file you just copied to SpecialSource-1.7-SNAPSHOT.jar  
