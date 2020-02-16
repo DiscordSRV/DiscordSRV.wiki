@@ -75,5 +75,6 @@ dependencies {
 ## Data usage
 ### Data collection
 Anything and everything shown at https://bstats.org/plugin/bukkit/DiscordSRV will be visible to the public with your server included in the statistics. This is only for statistics; no private information of your server is sent. If you don't want your server included in this, specify the config option `MetricsDisabled` and set it to `true` in the config.yml file.  
-### Update checking
-I have absolutely no clue why you would want to disable this, but if you do, specify the config option `UpdateCheckDisabled` and set it to `true` in the config.yml file.  
+
+## Update checking
+DiscordSRV checks for updates using GitHub's API, and makes sure the version is safe to use via a minimum version (security feature), you may disable update checking by setting `UpdateCheckDisabled` to `true` in the config.yml file; however this may leave your server at risk if there is a security issue/exploit and you're running a vulnerable version.   
