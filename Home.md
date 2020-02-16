@@ -59,7 +59,7 @@ If you want to interface DiscordSRV with your plugin, you can do so by adding th
 <dependency>
     <groupId>com.discordsrv</groupId>
     <artifactId>discordsrv</artifactId>
-    <version>1.18.3</version>
+    <version>1.18.4</version>
     <scope>provided</scope>
 </dependency>
 ```  
@@ -69,7 +69,7 @@ repositories {
     maven { url 'https://nexus.scarsz.me/content/groups/public/' }
 }  
 dependencies {
-    compile 'com.discordsrv:discordsrv:1.18.3'
+    compile 'com.discordsrv:discordsrv:1.18.4'
 }
 ```  
 ## Data usage
