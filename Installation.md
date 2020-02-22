@@ -5,7 +5,7 @@
 ### Table of Contents
 
 > * [Basic Installation](Installation#Basic-Installation)
-> * [Group <-> Role sync](Installation#Group-<->-Role-sync)
+> * [Group <-> Role sync](Installation#group---role-sync)
 > * [Voice Setup](Installation#Voice-Setup)
 > * [RequireLinked4Gameplay Setup](Installation#RequireLinked4Gameplay-Setup)
 
