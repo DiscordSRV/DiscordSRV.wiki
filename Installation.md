@@ -90,7 +90,7 @@ Now run through all the config's options in [`config.yml`](../blob/master/src/ma
  
 Get Role IDs for the role(s) you want to sync  
   - If you have `Developer Mode` enabled (see Basic Setup), you can get the IDs from `Server Settings > Roles` by right clicking the role(s)  
-  - Role IDs are also in the first section of debug reports, /discordsrv debug
+  - Role IDs are also in the first section of debug reports, /discordsrv debug  
 Add them in `GroupRoleSynchronizationGroupsAndRolesToSync` with group names in the `synchronization.yml` in the `plugins/DiscordSRV` folder. Example:  
 ```
 GroupRoleSynchronizationGroupsAndRolesToSync: {"helper": "296673787427160064", "mains": "151898523544190976"}
