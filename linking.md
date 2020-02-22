@@ -4,6 +4,9 @@
 
 Require players to link their account to Discord before letting them play and optionally require a subscriber role.
 
+## Not about the RequireLink4Gameplay external plugin
+The plugin has been removed & is no longer required, the functionality is built into DiscordSRV.
+
 # Screenshots
 ![](https://lol.scarsz.me/QYwTJC/javaw_12rAo3Y4RJ.png)
 ![](https://lol.scarsz.me/BvBWxm/javaw_uJSdOF2OAa.png)
