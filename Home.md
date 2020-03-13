@@ -33,6 +33,7 @@ _We only give support for the latest release/dev builds; please update before as
 ### Plugins that use our API:
 * [DiscordSRV StaffChat](https://www.spigotmc.org/resources/discordsrv-staff-chat.44245/)
 * [ChatControlPro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro%E2%84%A2-format-and-filter-your-chat-1-7-10-1-14-4.10258/)
+* [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)
 * [EmojiChat](https://www.spigotmc.org/resources/emojichat.50955/)
 * [PurpleIRC](https://www.spigotmc.org/resources/purpleirc.2836/)
 * [ChatReplay](https://www.spigotmc.org/resources/chatreplay.28982/)
