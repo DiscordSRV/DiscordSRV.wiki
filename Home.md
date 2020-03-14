@@ -12,7 +12,7 @@
 [![BukkitDev-icon](https://bukkit.org/favicon.ico) DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv) - project page on dev.bukkit.org  
 [![Nexus-icon](https://nexus.scarsz.me/favicon.png) DiscordSRV's Latest Release](https://get.discordsrv.com/) - Direct Download for the latest release  
 [![Nexus-icon](https://nexus.scarsz.me/favicon.png) DiscordSRV's Latest Snapshot](https://snapshot.discordsrv.com/) - Direct Download for the latest snapshot  
-All versions of DiscordSRV support CraftBukkit/Spigot from Minecraft 1.7.9 to Minecraft 1.15.x  
+The latest version of DiscordSRV supports every Minecraft version since 1.7.9  
 _We only give support for the latest release/dev builds; please update before asking for help_
 ## Features
 - Highly customizable
