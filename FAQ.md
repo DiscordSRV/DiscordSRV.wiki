@@ -4,6 +4,10 @@
 
 ### How can I disable a feature/message?
 In most cases by clearing a value in the config like `option: ""`  
+### Is DiscordSRV compatible with BungeeCord?
+No, but you can install the plugin on every Bukkit server. (Do **not** use the same token for more than 1 server!)  
+  
+If you would like to have linked accounts shared across servers, you can connect your DiscordSRV instances to a MySQL database (`Experiment_Jdbc` options)  
 ### Why won't messages send from Minecraft to Discord? I have TownyChat installed btw.
 Towny's main channel is `general`, not `global`.  
 ### I reloaded the plugin/server and now it won't work.
