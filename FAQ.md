@@ -9,7 +9,7 @@ No, but you can install the plugin on every Bukkit server. (Do **not** use the s
   
 If you would like to have linked accounts shared across servers, you can connect your DiscordSRV instances to a MySQL database (`Experiment_Jdbc` options)  
 ### Why won't messages send from Minecraft to Discord? I have TownyChat installed btw.
-Towny's main channel is `general`, not `global`.  
+Towny's main channel's name is usually `general`, instead of DiscordSRV's default, `global`.  
 ### I reloaded the plugin/server and now it won't work.
 Only reload the plugin using the plugin's specified reload command. (`/discordsrv:discord reload`)
 If that doesn't work, restart your server. Some changes need this for them to take effect.  
