@@ -82,7 +82,7 @@ Currently Supported Languages: `[EN,FR,DE,JA,KO,NL,ES,RU,ET,ZH]`
 ### Experiment_Jdbc:
 This allows the ability to connect to SQL databases.
 ##### Experiment_JdbcAccountLinkBackend
-`jdbc:mysql://HOST:PORT/DATABASE?useSSL=false`
+`jdbc:mysql://HOST:PORT/DATABASE?autoReconnect=true&useSSL=false`
 Replace the capitalized words with the designated information.
 ##### Experiment_JdbcTablePrefix
 The table prefix for the database.
