@@ -70,7 +70,7 @@ repositories {
     maven { url 'https://nexus.scarsz.me/content/groups/public/' }
 }  
 dependencies {
-    compile 'com.discordsrv:discordsrv:1.18.4'
+    compileOnly 'com.discordsrv:discordsrv:1.18.4'
 }
 ```  
 ## Data usage
