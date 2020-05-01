@@ -5,7 +5,6 @@
 ### Table of Contents
 
 > * [Basic Installation](Installation#Basic-Installation)
-> * [Group <-> Role sync](Installation#group---role-sync)
 > * [Voice Setup](Installation#Voice-Setup)
 > * [RequireLinked4Gameplay Setup](Installation#RequireLinked4Gameplay-Setup)
 
@@ -81,22 +80,6 @@ Switch to the `Members` tab and add the new `Bot` role to your bot by clicking o
 **You're done with installing DiscordSRV!**  
 Now run through all the config's options in [`config.yml`](../blob/master/src/main/resources/config/en.yml). You'll be surprised with how many features this plugin has.
 
-
-## Group <-> Role sync
- 
-***
-**Please make sure to go through the Basic Installation before going through with this setup.**
-***
- 
-Get Role IDs for the role(s) you want to sync  
-  - If you have `Developer Mode` enabled (see Basic Setup), you can get the IDs from `Server Settings > Roles` by right clicking the role(s)  
-  - Role IDs are also in the first section of debug reports, /discordsrv debug  
-  
-Add them in `GroupRoleSynchronizationGroupsAndRolesToSync` with group names in the `synchronization.yml` in the `plugins/DiscordSRV` folder. Example:  
-```
-GroupRoleSynchronizationGroupsAndRolesToSync: {"helper": "296673787427160064", "mains": "151898523544190976"}
-```
- 
  
 ## Voice Setup
 
