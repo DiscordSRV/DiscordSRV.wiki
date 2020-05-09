@@ -1,1 +1,1 @@
-If you have any questions about how to use or modify DiscordSRV, then please feel free to visit our [Discord](https://discordsrv.com/discord) server and ask us questions in the *[#support](https://discordapp.com/channels/135634590575493120/509491993035014154/)* channel.
+If you have any questions about how to use or modify DiscordSRV, then please feel free to visit our [Discord](https://discordsrv.com/discord) server and ask us questions in the `#support` channel.

@@ -1,11 +1,9 @@
 ### Usage/Configuration:  
 * [Installation](Installation)  
-* [Configuration](Configuration)  
-    * [config](config) [(`.yml`)](../blob/master/src/main/resources/config/en.yml)  
-    * [linking](linking) [(`.yml`)](../blob/master/src/main/resources/linking/en.yml)  
-    * [messages](messages) [(`.yml`)](../blob/master/src/main/resources/messages/en.yml)  
-    * [synchronization](synchronization) [(`.yml`)](../blob/master/src/main/resources/synchronization/en.yml)  
-    * [voice](voice) [(`.yml`)](../blob/master/src/main/resources/voice/en.yml)  
+	* [config](config) [(`.yml`)](../blob/master/src/main/resources/config/en.yml)  
+	* [linking](linking) [(`.yml`)](../blob/master/src/main/resources/linking/en.yml)  
+	* [messages](messages) [(`.yml`)](../blob/master/src/main/resources/messages/en.yml)  
+	* [voice](voice) [(`.yml`)](../blob/master/src/main/resources/voice/en.yml)  
 * [Config examples](Configuration-examples)  
 * [Commands](Commands)  
 * [Permissions](Permissions)  
@@ -17,8 +15,10 @@
 ### Development:  
 * [Contributing guidelines](../blob/master/CONTRIBUTING.md)  
 * [Using the DiscordSRV-API](Home#Developers)  
-* [Latest Release](https://get.discordsrv.com/) (Direct Download)  
-* [Latest Snapshot](https://snapshot.discordsrv.com/) (Direct Download)  
+* [Latest Release](https://get.discordsrv.com/)  
+(Direct Download)  
+* [Latest Snapshot](https://snapshot.discordsrv.com/)  
+(Direct Download)  
 ### Connections:  
 * [DiscordSRV on Discord](https://discordsrv.com/discord)  
 * [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/)  
