@@ -1,47 +1,54 @@
 ***
 **Note: 🏗 This page is under construction.**
 ***  
-When you first start up DiscordSRV, a new `config.yml` and `messages.yml` is automatically generated within `plugins/DiscordSRV/`. These config files contain lots of comments to explain all the different config options.  
-Latest config from stable branch: [config.yml](../blob/master/src/main/resources/config/en.yml) | [messages.yml](../blob/master/src/main/resources/messages/en.yml)  
-Latest config from development branch: [config.yml](../blob/develop/src/main/resources/en/config.yml) | [messages.yml](../blob/develop/src/main/resources/messages/en.yml)  
+When you first start up DiscordSRV, the files `config.yml`, `linking.yml`, `messages.yml`, and `voice.yml` are automatically generated within `plugins/DiscordSRV/`.  
+Latest config files from stable branch: [config.yml](../blob/master/src/main/resources/config/en.yml) | [linking.yml](../blob/master/src/main/resources/linking/en.yml) | [messages.yml](../blob/master/src/main/resources/messages/en.yml) | [voice.yml](../blob/master/src/main/resources/voice/en.yml)  
+Latest config files from development branch: [config.yml](../blob/develop/src/main/resources/config/en.yml) | [linking.yml](../blob/develop/src/main/resources/linking/en.yml) | [messages.yml](../blob/develop/src/main/resources/messages/en.yml) | [voice.yml](../blob/develop/src/main/resources/voice/en.yml)  
 
 The following part contains some use cases to showcase the possibilities given by using DiscordSRV.  
 ***  
 ### Only show errors in console-channel  
 If you want to use your console-channel to only inform you about problems, you can achieve that by using:
-```
+```yml
 DiscordConsoleChannelLevels: ["error"]
 ```  
 ***  
 ### Block special console-output from appearing in console-channel  
 DiscordSRV allows you to hide phrases from appearing in console-channel. This can be achieved by making use of [regular expressions](https://en.wikipedia.org/wiki/Regular_expression).  
 Some basic "placeholders" you have to know:  
-`.` Matches any single character.  
-`[ ]` Matches a single character that is contained within the brackets.  
-Ranges can be combined with `-` (e.g. [A-Za-z0-9])  
-`[^ ]` Matches a single character that is not contained within the brackets.  
-`^` Matches the starting position of a line.  
-`$` Matches the ending position of a line.  
-`*` Matches the preceding element zero or more times.  
-`+` Matches the preceding element one or more times.  
-`?` Matches the preceding element zero or one time.  
-`|` The "or" operator to combine two expression (e.g. "Max|Tom" matches "Max" and "Tom").  
-`\` Removes special meanings from the following character (e.g. "\\." matches a normal dot).  
-*Hint: Divergent to normal REGEXP escaping must be done with `\\` instead of `\`*  
+![](https://courses.cs.washington.edu/courses/cse154/19su/lectures/lec15-regex/hidden/regex-reference.png)
+*Due to how Java works, RegEx escaping must be done with `\\` instead of `\`*  
 Here are some examples to visualize how it works:  
-Example 1: Block output of `/save-all`  
-*The save-all command creates 2 lines of output. The first one contains `Saving...`, the second one `Saved the world`*
+<b> Example 1: Block output of `/save-all` </b>  
+```css
+ >> save-all
+ [Mon, 20. Apr 2020 04:20:69 CDT INFO] Saving the game (this may take a moment!)
+ [Mon, 20. Apr 2020 04:20:69 CDT INFO] Saved the game
 ```
-DiscordConsoleChannelRegexFilter: "^Saving\\.\\.\\.$|^Saved the world$"
+```yml
+DiscordConsoleChannelRegexFilter: "^Saving\\.\\.\\.$|^Saved the game$"
 DiscordConsoleChannelRegexReplacement: ""
 ```  
-Example 2: Hide lines which contain the string `The updater found an update:`
+
+```diff
+ >> save-all
+-[Mon, 20. Apr 2020 04:20:69 CDT INFO] Saving the game (this may take a moment!)
+-[Mon, 20. Apr 2020 04:20:69 CDT INFO] Saved the game
 ```
+
+<b> Example 2: Hide lines which contain the string `The updater found an update:` </b>  
+```yml
 DiscordConsoleChannelRegexFilter: "^.*The updater found an update:.*$"
 DiscordConsoleChannelRegexReplacement: ""
 ```  
-Example 3: Replace variable strings like `Secret: yi!4a,4F` with `Secret: *secret*`
+<b> Example 3: Replace the ip address of those that join the game:</b>  
+```css
+[Mon, 20. Apr 2020 04:20:69 CDT INFO] Scarsz[/192.168.1.2:58076] logged in with entity id 564875 at ([world]0.0, 0.0, 0.0)
 ```
-DiscordConsoleChannelRegexFilter: "Secret: [^ ]+"
-DiscordConsoleChannelRegexReplacement: "Secret: *secret*"
+```yml
+DiscordConsoleChannelRegexFilter: "\\[\\/[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+:[0-9]+\\]"
+DiscordConsoleChannelRegexReplacement: ""
+```  
+```css
+[Mon, 20. Apr 2020 04:20:69 CDT INFO] Scarsz logged in with entity id 564875 at ([world]0.0, 0.0, 0.0)
 ```  
