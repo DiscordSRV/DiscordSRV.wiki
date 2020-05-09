@@ -2,7 +2,7 @@
 
 ***  
 **Note: 🏗 This wiki is under construction.**  
-**If any mistakes are found, if something isn't clear, or if you have suggestions for improvements, please ping `@granny` in the [#development](https://discordapp.com/channels/135634590575493120/417383230304550921/) channel of our [Discord](https://discordsrv.com/discord) server.**  
+**If any mistakes are found, if something isn't clear, or if you have suggestions for improvements, please ping `@granny` in the `#development` channel of our [Discord](https://discordsrv.com/discord) server.**  
 ***
 
 # DiscordSRV
@@ -24,25 +24,30 @@ _We only give support for the latest release/dev builds; please update before as
 
 ### Plugins we hook into:  
 * Chat
-    * [`FancyChat`](https://www.spigotmc.org/resources/fancychat.32328/), [`Herochat`](https://www.spigotmc.org/resources/herochat-pro-multi-server-chat-channels-and-more-50-off.34305/updates), [`LegendChat`](https://www.spigotmc.org/resources/legendchat.6268/), [`LunaChat`](https://github.com/ucchyocean/LunaChat), [`TownyChat`](https://www.spigotmc.org/resources/towny-advanced.72694/), [`UltimateChat`](https://www.spigotmc.org/resources/ultimatechat-1-7-1-14.23767/), [`VentureChat`](https://www.spigotmc.org/resources/venturechat.771/)
+    * [`FancyChat`](https://www.spigotmc.org/resources/fancychat.32328/), [`Herochat`](https://www.spigotmc.org/resources/herochat.34305/updates), [`LegendChat`](https://www.spigotmc.org/resources/legendchat.6268/), [`LunaChat`](https://github.com/ucchyocean/LunaChat), [`TownyChat`](https://www.spigotmc.org/resources/towny-advanced.72694/), [`UltimateChat`](https://www.spigotmc.org/resources/ultimatechat.23767/), [`VentureChat`](https://www.spigotmc.org/resources/venturechat.771/)
 * Vanish
     * [`Essentials`](https://www.spigotmc.org/resources/essentialsx.9089/), [`PhantomAdmin`](https://www.spigotmc.org/resources/phantomadmin.37845/), [`SuperVanish`](https://www.spigotmc.org/resources/supervanish-be-invisible.1331/), [`VanishNoPacket`](https://dev.bukkit.org/projects/vanish)
 * World
-    * [`Multiverse`](https://dev.bukkit.org/projects/multiverse-core)
+    * [`Multiverse`](https://dev.bukkit.org/projects/multiverse-core/)
 * [`Vault`](https://www.spigotmc.org/resources/vault.34315/)  
+* [`PlaceholderAPI`](https://www.spigotmc.org/resources/placeholderapi.6245/)  - [DiscordSRV Expansion Placeholders](https://github.com/DiscordSRV/DiscordSRV-PlaceholderAPI-Expansion#placeholders)
 ### Plugins that use our API:
 * [DiscordSRV StaffChat](https://www.spigotmc.org/resources/discordsrv-staff-chat.44245/)
-* [ChatControlPro](https://www.spigotmc.org/resources/%E2%99%A3-chatcontrol-pro%E2%84%A2-format-and-filter-your-chat-1-7-10-1-14-4.10258/)
-* [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)
+* [ChatControlPro](https://www.spigotmc.org/resources/chatcontrol-pro.10258/)
+* [CMI](https://www.spigotmc.org/resources/cmi.3742/)
 * [EmojiChat](https://www.spigotmc.org/resources/emojichat.50955/)
 * [PurpleIRC](https://www.spigotmc.org/resources/purpleirc.2836/)
 * [ChatReplay](https://www.spigotmc.org/resources/chatreplay.28982/)
 * [AuctionHouse](https://www.spigotmc.org/resources/auctionhouse.61836/)
+* [Staff Facilities](https://www.spigotmc.org/resources/staff-facilities.13097/)
+* [LiteBansBridge](https://www.spigotmc.org/resources/litebansbridge.76326/)
 * If you would like your plugin listed here, please bring it to `granny`'s attention in our [Discord](https://discordsrv.com/discord) server.
 ## Intended usage
 By using this plugin, you are able to give players the ability to chat in-game with players on your Discord server, as well as having people on the Discord server be able to chat with people in the minecraft server - This can be useful for players that still want to communicate with players in-game, but can't access the Minecraft server for whatever reason.  
+
 This plugin has a remote console feature. You can designate a text channel for the plugin to forward console messages, which also runs all messages sent into that channel as commands by the server console (You should restrict sending this channel to a developer or high ranking role only). Due to how Discord's permissions work, you can have some server roles have access to see the console, while also not allowing them to send messages in that channel, thus creating a read-only console for trusted staff members.  
-Both chat and console are toggleable through the configuration file. Some options can be refreshed with `/discordsrv:discord reload` by an OP or player with the `discordsrv.reload` permission.  
+
+Both chat and console are toggleable through the configuration file. Some options can be refreshed with `/discordsrv:discord reload` by an OP or a player with the `discordsrv.reload` permission.  
 ## Installation  
 Visit the [Installation](Installation) page for clear and in-depth instructions on installing and setting up DiscordSRV.  
 
