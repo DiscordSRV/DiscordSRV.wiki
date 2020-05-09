@@ -5,42 +5,34 @@
     <thead>
         <tr>
             <th>Command</th>
-            <th>Alias</th>
             <th>Description</th>
         </tr>
     </thead>
     <tr>
         <td>
-            <div><code>/discord</code></div>
+            <div><code>/discord</code><br><code>/discordsrv</code></div>
         </td>
         <td>
-            <div><code>/discordsrv</code></div>
-        </td>
-        <td>
-            Shows whatever is defined for "<a href="../blob/master/src/main/resources/messages/en.yml#L188">DiscordCommandFormat</a>" in the <a href="../blob/master/src/main/resources/messages/en.yml"><code>messages.yml</code></a> file
+            Shows whatever is defined for <a href="../blob/master/src/main/resources/messages/en.yml#L188">DiscordCommandFormat</a> in the <a href="../blob/master/src/main/resources/messages/en.yml"><code>messages.yml</code></a> file
         </td>
     </tr>
 </table>
 
-**The following tables are options to the above command.**
+**The following tables are arguments to the above command.**
 
-## Player Options  
+## Player Commands  
 
 <table>
     <thead>
         <tr>
-            <th>Options</th>
-            <th>Alias</th>
+            <th>Command</th>
             <th>Permission</th>
             <th>Description</th>
         </tr>
     </thead>
     <tr>
         <td>
-            <div><h4><code>help</code></h4></div>
-        </td>
-        <td>
-            <div><code>?</code></div>
+            <div><h4><code>help</code><hr><code>?</code></h4></div>
         </td>
         <td>
             <a href="../wiki/Permissions#discordsrvhelp"><code>discordsrv.help</code></a> (true)
@@ -54,9 +46,6 @@
             <div><h4><code>linked</code></h4></div>
         </td>
         <td>
-            <!-- comment -->
-        </td>
-        <td>
             <a href="../wiki/Permissions#discordsrvlinked"><code>discordsrv.linked</code></a> (true)
         </td>
         <td>
@@ -68,9 +57,6 @@
             <div><h4><code>link</code></h4></div>
         </td>
         <td>
-            <!-- comment -->
-        </td>
-        <td>
             <a href="../wiki/Permissions#discordsrvlink"><code>discordsrv.link</code></a> (true)
         </td>
         <td>
@@ -79,10 +65,7 @@
     </tr>
     <tr>
         <td>
-            <div><h4><code>unlink</code></h4></div>
-        </td>
-        <td>
-            <div><h4><code>clearlinked</code></h4></div>
+            <div><h4><code>unlink</code><hr><code>clearlinked</code></h4></div>
         </td>
         <td>
             <a href="../wiki/Permissions#discordsrvunlink"><code>discordsrv.unlink</code></a> (op)
@@ -93,13 +76,12 @@
     </tr>
 </table>
 
-## Staff Options  
+## Staff Commands  
 
 <table>
     <thead>
         <tr>
-            <th>Options</th>
-            <th>Alias</th>
+            <th>Command</th>
             <th>Target</th>
             <th>Permission</th>
             <th>Description</th>
@@ -107,10 +89,7 @@
     </thead>
     <tr>
         <td>
-            <div><h4><code>broadcast</code></h4></div>
-        </td>
-        <td>
-            <div><h4><code>bcast</code></h4></div>
+            <div><h4><code>broadcast</code><hr><code>bcast</code></h4></div>
         </td>
         <td>
             <code>&lt;ChannelID/ChannelName> &lt;Message></code>
@@ -125,9 +104,6 @@
     <tr>
         <td>
             <div><h4><code>setpicture</code></h4> </div>
-        </td>
-            <!-- comment -->
-        <td>
         </td>
         <td>
             <code>&lt;URL></code>
@@ -144,9 +120,6 @@
             <div><h4><code>linked</code></h4></div>
         </td>
         <td>
-        </td>
-            <!-- comment -->
-        <td>
             <code>&lt;Name/UUID/DiscordID></code>
         </td>
         <td>
@@ -158,10 +131,7 @@
     </tr>
     <tr>
         <td>
-            <div><h4><code>unlink</code></h4></div>
-        </td>
-        <td>
-            <div><h4><code>clearlinked</code></h4></div>
+            <div><h4><code>unlink</code><hr><code>clearlinked</code></h4></div>
         </td>
         <td>
             <code>&lt;Name/UUID/DiscordID></code>
@@ -181,21 +151,15 @@
             <!-- comment -->
         </td>
         <td>
-            <!-- comment -->
-        </td>
-        <td>
             <a href="../wiki/Permissions#discordsrvdebug"><code>discordsrv.debug</code></a> (op)
         </td>
         <td>
-            Sends information for debugging to <a href="https://bin.scarsz.me">Scarsz's bin</a> and returns a debug link. If you need help with DiscordSRV, visit our <a href="https://discordsrv.com/discord">Discord server</a> and send us the link in the <i><a href="https://discordapp.com/channels/135634590575493120/509491993035014154/">#support</a></i> channel with a description of your problem.
+            Sends information used for debugging to <a href="https://bin.scarsz.me">Scarsz' encrypted bin</a> and returns a debug link. If you need help with DiscordSRV, visit our <a href="https://discordsrv.com/discord">Discord server</a> and send us the link in the <code>#support</code> channel with a description of your problem.
         </td>
     </tr>
     <tr>
         <td>
             <div><h4><code>reload</code></h4></div>
-        </td>
-        <td>
-            <!-- comment -->
         </td>
         <td>
             <!-- comment -->
@@ -209,14 +173,15 @@
     </tr>
 </table>
 
-## Deprecated Options  
+## Deprecated Commands  
 
 <table>
     <thead>
         <tr>
-            <th>Options</th>
+            <th>Command</th>
             <th>Permission</th>
             <th>Description</th>
+			<th>Notice</th>
         </tr>
     </thead>
     <tr>
@@ -229,6 +194,8 @@
         <td>
             Enables receiving messages from Discord for yourself. <b>(removed since v15.3)</b>
         </td>
+		<td rowspan=3>The subscription system was removed in version 15.3 due to low usage and unrecoverable problems with use of chat channel supporting plugins.
+		</td>
     </tr>
     <tr>
         <td>
