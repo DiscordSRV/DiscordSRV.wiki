@@ -67,21 +67,26 @@ DiscordConsoleChannelId: "219559838890459137"
 > Open the Discord-server's settings by clicking on the 3 parallel lines right to the servername in the top left corner within Discord and choose `Server Settings`  
 ![open server settings](images/open_server_settings.png)  
 
->Go to the `Roles` tab and create a new role `Bot`. Add the `Administrator` permission to the new role.  
-_Make sure the the new Bot role is on top of the list above all the roles or the role synchronization feature will not work!_  
-> ![create bot role](images/create_bot_role.png)  
-_**For experienced users:** it is also possible to set up rights restricted to single channels. The bot needs these permissions:_  
-`Manage Roles` - for [role synchronization](../blob/master/src/main/resources/config/en.yml#L215) and [adding roles to linked players](../blob/master/src/main/resources/config/en.yml#L191)  
-`Manage Channels` - for [channel topic updater](../blob/master/src/main/resources/config/en.yml#L173)  
-`Ban Members` - for [ban synchronization](../blob/master/src/main/resources/config/en.yml#L241)  
-`Manage Nicknames` - for [name synchronization](../blob/master/src/main/resources/config/en.yml#L206)  
-`Manage Webhooks` - for [experimental webhook usage](../blob/master/src/main/resources/config/en.yml#L29)  
-`Read Text Channels & See Voice Channels` - for chat from [Discord to Minecraft](../blob/master/src/main/resources/config/en.yml#L44)  
-`Send Messages` - for chat from [Minecraft to Discord](../blob/master/src/main/resources/config/en.yml#L44), [console channel](../blob/master/src/main/resources/config/en.yml#L98) and some [command-output](../blob/master/src/main/resources/config/en.yml#L124)  
-`Manage Messages` - for Message deletion features  
-`Embed Links` - optionally for embedding ingame-posted links  
-`Mention Everyone` - for mentioning @everyone if removed from [cut phrases in config.yml](../blob/master/src/main/resources/config/en.yml#L169)  
-`Add Reactions` - for when the bot reacts with "💬" and "❗" to notify a [truncated message](../blob/master/src/main/resources/config/en.yml#L50) is being sent from Discord to Minecraft  
+>Go to the `Roles` tab and create a new role `Bot`. Add the `Administrator` permission (or permissions listed below) to the new role.  
+![create bot role](images/create_bot_role.png)  
+_Make sure the new Bot role is above any roles you want to synchronize using role/nickname synchronization (eg. if you want Moderators names to synchronize, you need to have the Bot role above the Moderator role)_  
+  
+_**For additional security:** you may also define the following permissions for the bot (__HOWEVER__, this list can/will change and new permissions will need to be added for any new features that require them)_ 
+ 
+__Server Permissions__  
+* `Manage Roles` - for [role synchronization](https://config.pkrok.me/synchronization/GroupRoleSynchronizationRoleIdsToSync) and [adding roles to linked players](https://config.pkrok.me/config/MinecraftDiscordAccountLinkedRoleNameToAddUserTo)  
+* `Manage Channels` - for [channel topic updater](https://config.pkrok.me/messages/ChannelTopicUpdaterChatChannelTopicFormat)  
+* `Ban Members` - for [ban synchronization](https://config.pkrok.me/synchronization/BanSynchronizationDiscordToMinecraft)  
+* `Manage Nicknames` - for [name synchronization](https://config.pkrok.me/synchronization/NicknameSynchronizationEnabled)  
+* `Manage Webhooks` - for [experimental webhook usage](https://config.pkrok.me/config/Experiment_WebhookChatMessageDelivery) (Server-wide permission is _recommended_, but can be applied on a per-channel basis)  
+
+__Channel Permissions__  
+* `Read Text Channels & See Voice Channels` and `Send Messages` - Required in all of DiscordSRV's channels (including [console](https://pkrok.me/config/DiscordConsoleChannelId) and [voice lobby](https://config.pkrok.me/voice/Lobby%20channel)), the [voice module category](https://config.pkrok.me/voice/Voice%20category) and any other channels you want for [canned responses](https://config.pkrok.me/config/DiscordCannedResponses)  
+* `Manage Messages` - for message deletion features [playerlist](https://config.pkrok.me/config/DiscordChatChannelListCommandEnabled), [chat channel commands](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandEnabled)  
+* `Embed Links` - optionally for embedding ingame-posted links and required when embed messages are used [death](https://config.pkrok.me/messages/MinecraftPlayerDeathMessage), [join/Leave](https://config.pkrok.me/messages/MinecraftPlayerJoinMessage)  
+* `Mention @everyone, @here and All Roles` - for mentioning @everyone if removed from [cut phrases in config.yml](https://config.pkrok.me/config/DiscordChatChannelBlockedPhrases) and [mentions enabled](https://config.pkrok.me/config/DiscordChatChannelTranslateMentions)  
+* `Add Reactions` and `Read Message History` - for when the bot reacts with "💬" and "❗" to notify a [truncated message](https://config.pkrok.me/config/DiscordChatChannelTruncateLength) is being sent from Discord to Minecraft  
+* `Move Members` - required for the [voice lobby](https://config.pkrok.me/voice/Lobby%20channel) and [voice category](https://config.pkrok.me/voice/Voice%20category)
 ***  
 (Re)start your server.  
 > Switch to the `Members` tab and add the new `Bot` role to your bot by clicking on the `+` next to the bot's name and choosing the role.  
