@@ -9,23 +9,36 @@ https://www.youtube.com/watch?v=R3GRFPUIqGE
 
 ### Table of Contents
 
-[Voice enabled](voice#Voice-enabled) | [Tick speed](voice#Tick-speed) | [Voice category](voice#Voice-category) | [Lobby channel](voice#Lobby-channel)  
-> [Network](voice#Network) (`Strength`, `Falloff`, `Allow voice activation detection`)  
-### Voice enabled
+* [`Voice enabled`](voice#Voice-enabled) | [`Tick speed`](voice#Tick-speed) | [`Voice category`](voice#Voice-category) | [`Lobby channel`](voice#Lobby-channel)  
+* [Network](voice#Network)  
+	* `Strength`  
+	* `Falloff`  
+	* `Allow voice activation detection`  
+
+Clicking on `🔗` will lead you to the exact line it's located at in the config
+
+---
+
+### `Voice enabled`[🔗](https://config.pkrok.me/voice/Voice%20enabled)
 Enables/Disables the voice module.
-### Tick speed
+### `Tick speed`[🔗](https://config.pkrok.me/voice/Tick%20speed)
 The tick delay between network updates.
-### Voice category
+### `Voice category`[🔗](https://config.pkrok.me/voice/Voice%20category)
 The category that will handle voice channels in
-### Lobby channel
+### `Lobby channel`[🔗](https://config.pkrok.me/voice/Lobby%20channel)
 The voice channel (inside the voice category) that people will be moved to  
-### Network
-##### Strength
+
+---
+
+### `Network`[🔗](https://config.pkrok.me/voice/Network)
+#### `Strength`[🔗](https://config.pkrok.me/voice/Strength)
 Maximum distance between players in order to be connected.
-##### Falloff
+#### `Falloff`[🔗](https://config.pkrok.me/voice/Falloff)
 Once a player has joined a network, they can be `Strength` + `Falloff` blocks away from the other player before being disconnected.
-##### Allow voice activation detection
+#### `Allow voice activation detection`[🔗](https://config.pkrok.me/voice/Allow%20voice%20activation%20detection)
 Whether or not to allow VAD in voice channels.  
+
+---
 
 # References
 1. Requires a server restart for changes to take effect.  

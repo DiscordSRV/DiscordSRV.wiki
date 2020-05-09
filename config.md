@@ -2,52 +2,119 @@
 **Note: 🏗 This page is under construction.**
 ***  
 
-### blueprint  
-> Debug.. (`Level`, `JDA`, `JDARestActionStacks`)  
-would translate to  
-> DebugLevel, DebugJDA, DebugJDARestActionStacks  
-
 ### Table of Contents
 
-[ConfigVersion](config#ConfigVersion) | [BotToken](config#BotToken) | [Channels](config#Channels) | [DiscordConsoleChannelId](config#DiscordConsoleChannelId)[⁽¹⁾]  
->[Debug..](config#Debug) (`Level`, `JDA`, `JDARestActionStacks`)  
+[`ConfigVersion`](config#ConfigVersion) | [`BotToken`](config#BotToken)[¹] | [`Channels`](config#Channels) | [`DiscordConsoleChannelId`](config#DiscordConsoleChannelId)[¹]  
 
-[CancelConsoleCommandIfLoggingFailed](config#CancelConsoleCommandIfLoggingFailed) | [RespectChatPlugins](config#RespectChatPlugins) | [ForcedLanguage](config#ForcedLanguage)  
->[Experiment_Jdbc..](config#Experiment_Jdbc) (`AccountLinkBackend`, `TablePrefix`, `Username`, `Password`)  
+> * [Debug..](config#Debug)
+> 	* DebugLevel
+> 	* DebugJDA
+> 	* DebugJDARestActionStacks
 
-> [Experiment_WebhookChatMessage..](config#Experiment_WebhookChatMessage) (`Delivery`, `AvatarUrl`)  
+[`CancelConsoleCommandIfLoggingFailed`](config#CancelConsoleCommandIfLoggingFailed) | [`RespectChatPlugins`](config#RespectChatPlugins) | [`ForcedLanguage`](config#ForcedLanguage)  
 
-[Experiment_MCDiscordReserializer](config#Experiment_MCDiscordReserializer) | [PrintGuildsAndChannels](config#PrintGuildsAndChannels) | [ForceTLSv12](config#ForceTLSv12) | [PartnerPebbleHost](config#PartnerPebbleHost) | [DisabledPluginHooks](config#DisabledPluginHooks) | [DiscordGameStatus](config#DiscordGameStatus) | [StatusUpdateRateInMinutes](config#StatusUpdateRateInMinutes)  
-> [DiscordChatChannel..](config#DiscordChatChannel) (`DiscordToMinecraft`, `MinecraftToDiscord`, `TruncateLength`, `TranslateMentions`, `Prefix`, `RolesAllowedToUseColorCodesInChat`, `BroadcastDiscordMessagesToConsole`, `RequireLinkedAccount`, `BlockBots`, `BlockedIds`, `ColorTranslations`, `RolesSelectionAsWhitelist`, `RolesSelection`)  
+> * [Experiment_Jdbc..](config#Experiment_Jdbc)
+> 	* Experiment_JdbcAccountLinkBackend
+> 	* Experiment_JdbcTablePrefix
+> 	* Experiment_JdbcUsername
+> 	* Experiment_JdbcPassword
 
-> [DiscordConsoleChannel..](config#DiscordConsoleChannel) (`LogRefreshRateInSeconds`,  `UsageLog`,  `BlacklistActsAsWhitelist`,  `BlacklistedCommands`,  `DoNotSendPhrasesActsAsWhitelist`,  `DoNotSendPhrases`,  `RegexFilter`,  `RegexReplacement`,  `Levels`)  
+> * [Experiment_WebhookChatMessage..](config#Experiment_WebhookChatMessage)
+> 	* Experiment_WebhookChatMessageDelivery
+> 	* Experiment_WebhookChatMessageAvatarUrl
 
-> [DiscordChatChannelConsoleCommand..](config#DiscordChatChannelConsoleCommand) (`Enabled`, `NotifyErrors`, `Prefix`, `RolesAllowed`, `Whitelist`, `WhitelistBypassRoles`, `WhitelistActsAsBlacklist`, `Expiration`, `ExpirationDeleteRequest`)  
+[`Experiment_MCDiscordReserializer`](config#Experiment_MCDiscordReserializer) | [`PrintGuildsAndChannels`](config#PrintGuildsAndChannels) | [`ForceTLSv12`](config#ForceTLSv12) | [`PartnerPebbleHost`](config#PartnerPebbleHost) | [`DisabledPluginHooks`](config#DisabledPluginHooks) | [`DiscordGameStatus`](config#DiscordGameStatus) | [`StatusUpdateRateInMinutes`](config#StatusUpdateRateInMinutes)  
 
-> [DiscordChatChannelListCommand..](config#DiscordChatChannelListCommand) (`Enabled`, `Message`, `Expiration`, `ExpirationDeleteRequest`)  
+> * [DiscordChatChannel..](config#DiscordChatChannel)
+> 	* DiscordChatChannelDiscordToMinecraft
+> 	* DiscordChatChannelMinecraftToDiscord
+> 	* DiscordChatChannelTruncateLength
+> 	* DiscordChatChannelTranslateMentions
+> 	* DiscordChatChannelPrefix
+> 	* DiscordChatChannelRolesAllowedToUseColorCodesInChat
+> 	* DiscordChatChannelBroadcastDiscordMessagesToConsole
+> 	* DiscordChatChannelRequireLinkedAccount
+> 	* DiscordChatChannelBlockBots
+> 	* DiscordChatChannelBlockedIds
+> 	* DiscordChatChannelColorTranslations
+> 	* DiscordChatChannelRolesSelectionAsWhitelist
+> 	* DiscordChatChannelRolesSelection
 
-> [DiscordChatChannel..](config#DiscordChatChannel) (`BlockedPhrases`, `CutPhrases`, `Regex`, `RegexReplacement`)  
+> * [DiscordConsoleChannel..](config#DiscordConsoleChannel)
+> 	* DiscordConsoleChannelLogRefreshRateInSeconds
+> 	* DiscordConsoleChannelUsageLog
+> 	* DiscordConsoleChannelBlacklistActsAsWhitelist
+> 	* DiscordConsoleChannelBlacklistedCommands
+> 	* DiscordConsoleChannelDoNotSendPhrasesActsAsWhitelist
+> 	* DiscordConsoleChannelDoNotSendPhrases
+> 	* DiscordConsoleChannelRegexFilter
+> 	* DiscordConsoleChannelRegexReplacement
+> 	* DiscordConsoleChannelLevels
 
-> [ChannelTopicUpdater..](config#ChannelTopicUpdater) (`ChannelTopicsAtShutdownEnabled`, `RateInMinutes`)  
+> * [DiscordChatChannelConsoleCommand..](config#DiscordChatChannelConsoleCommand)	
+> 	* DiscordChatChannelConsoleCommandEnabled
+> 	* DiscordChatChannelConsoleCommandNotifyErrors
+> 	* DiscordChatChannelConsoleCommandPrefix
+> 	* DiscordChatChannelConsoleCommandRolesAllowed
+> 	* DiscordChatChannelConsoleCommandWhitelist
+> 	* DiscordChatChannelConsoleCommandWhitelistBypassRoles
+> 	* DiscordChatChannelConsoleCommandWhitelistActsAsBlacklist
+> 	* DiscordChatChannelConsoleCommandExpiration
+> 	* DiscordChatChannelConsoleCommandExpirationDeleteRequest
 
-[DiscordCannedResponses](config#DiscordCannedResponses)  
+> * [DiscordChatChannelListCommand..](config#DiscordChatChannelListCommand)
+> 	* DiscordChatChannelListCommandEnabled
+> 	* DiscordChatChannelListCommandMessage
+> 	* DiscordChatChannelListCommandExpiration
+> 	* DiscordChatChannelListCommandExpirationDeleteRequest
 
-> [MinecraftDiscordAccount..](config#MinecraftDiscordAccount) (`LinkedConsoleCommands`, `UnlinkedConsoleCommands`, `LinkedRoleNameToAddUserTo`, `LinkedSetDiscordNicknameAsInGameName`, `LinkedAllowRelinkBySendingANewCode`)  
+> * [DiscordChatChannel..](config#DiscordChatChannel)
+> 	* DiscordChatChannelBlockedPhrases
+> 	* DiscordChatChannelCutPhrases
+> 	* DiscordChatChannelRegex
+> 	* DiscordChatChannelRegexReplacement
 
-> [GroupRoleSynchronization..](config#GroupRoleSynchronization) (`RoleIdsToSync`, `CycleTime`, `RemoveRolesOnUnlink`)  
+> * [ChannelTopicUpdater..](config#ChannelTopicUpdater)
+> 	* ChannelTopicUpdaterChannelTopicsAtShutdownEnabled
+> 	* ChannelTopicUpdaterRateInMinutes
 
-> [ServerWatchdog..](config#ServerWatchdog) (`Enabled`, `Timeout`, `MessageCount`)  
+[`DiscordCannedResponses`](config#DiscordCannedResponses)  
 
-> [BanSynchronization..](config#BanSynchronization) (`DiscordToMinecraft`, `DiscordToMinecraftReason`, `MinecraftToDiscord`)  
-### ConfigVersion
+> * [MinecraftDiscordAccount..](config#MinecraftDiscordAccount)
+> 	* MinecraftDiscordAccountLinkedConsoleCommands
+> 	* MinecraftDiscordAccountUnlinkedConsoleCommands
+> 	* MinecraftDiscordAccountLinkedRoleNameToAddUserTo
+> 	* MinecraftDiscordAccountLinkedSetDiscordNicknameAsInGameName
+> 	* MinecraftDiscordAccountLinkedAllowRelinkBySendingANewCode
+
+> * [GroupRoleSynchronization..](config#GroupRoleSynchronization)
+> 	* GroupRoleSynchronizationRoleIdsToSync
+> 	* GroupRoleSynchronizationCycleTime
+> 	* GroupRoleSynchronizationRemoveRolesOnUnlink
+
+> * [ServerWatchdog..](config#ServerWatchdog)
+> 	* ServerWatchdogEnabled
+> 	* ServerWatchdogTimeout
+> 	* ServerWatchdogMessageCount
+
+> * [BanSynchronization..](config#BanSynchronization)
+> 	* DiscordToMinecraft
+> 	* DiscordToMinecraftReason
+> 	* MinecraftToDiscord
+
+Clicking on `🔗` will lead you to the exact line it's located at in the config
+
+---
+
+#### `ConfigVersion`[🔗](https://config.pkrok.me/config/ConfigVersion)
 This is for the plugin to handle config updates. This is not something you should modify manually.  
 
-### BotToken[⁽¹⁾]
+#### `BotToken`[🔗](https://config.pkrok.me/config/BotToken)[¹]
 This is the token that your bot will use to connect to DiscordSRV. You can find it at the developer page for your bot. https://discordapp.com/developers/applications/me  
 
-### Channels
+#### `Channels`[🔗](https://config.pkrok.me/config/Channels)
 This is a list of Minecraft text channels and their discord equivalent. The first channel in the list is used as the main channel. All additional messages like start/stop/join/quit/death/etc go to it.  
-The format is "Minecraft-Channel-Name": "Discord-Channel-ID". If you have no special chat channel plugin installed, the default is always global. In Discord you can get a channel's ID by right clicking a channel and choosing "Copy ID" after enabling Developer Mode in `Settings → Appearance → Developer Mode`.  
+The format is `{"Minecraft-Channel-Name": "Discord-Channel-ID"}`. If you have no special chat channel plugin installed, the default is always global. In Discord you can get a channel's ID by right clicking a channel and choosing "Copy ID" after enabling Developer Mode in `Settings → Appearance → Developer Mode`.  
 If you have a plugin installed that supports additional chats, you can define more than one pair of linked channels. What you can't do is have multiple "Channels" with the same ID or Channel name.  
 Example:
 ```yml
@@ -55,65 +122,82 @@ Channels: {"global": "219559668236681216", "admin": "221419146028646401"}
 ```
 Supported chat channel plugins:
 Herochat, Legendchat, LunaChat, TownyChat, UltimateChat, VentureChat, and others.  
-### DiscordConsoleChannelId[⁽¹⁾]
+#### `DiscordConsoleChannelId`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelId)[¹]  
 This is the ID of the channel in which the Minecraft server console will be forwarded. It is highly recommended that you do not use the same Discord channel for chat and console!  
+
+--- 
 
 ### Debug:
 These options allow you to debug several parts of DiscordSRV. It is recommended that you do not touch these unless specifically needed.  
 
-##### DebugLevel
+#### `DebugLevel`[🔗](https://config.pkrok.me/config/DebugLevel)
 0. Disables debug messages.
 1. Enables debug messages.
 2. Enables debug messages w/ Stack Trace.
-##### DebugJDA
+#### `DebugJDA`[🔗](https://config.pkrok.me/config/DebugJDA)
 Enables/Disables debug messages for JDA.
-##### DebugJDARestActionStacks
+#### `DebugJDARestActionStacks`[🔗](https://config.pkrok.me/config/DebugJDARestActionStacks)
 Enables/Disables the creation of exceptions for **every** JDA execution.
-### CancelConsoleCommandIfLoggingFailed
+
+---
+
+### `CancelConsoleCommandIfLoggingFailed`[🔗](https://config.pkrok.me/config/CancelConsoleCommandIfLoggingFailed)
 This option disables running a console command through discord if logging is unsuccessful.  
 
-### RespectChatPlugins
+### `RespectChatPlugins`[🔗](https://config.pkrok.me/config/RespectChatPlugins)
 This option makes it so if another chat plugin cancels a chat event, it doesn't get processed by DiscordSRV. Do not change this.  
 
-### ForcedLanguage[⁽¹⁾]
+### `ForcedLanguage`[🔗](https://config.pkrok.me/config/ForcedLanguage)[¹]
 This option forcefully changes the language to the specified type.  
 Currently Supported Languages: `[EN,FR,DE,JA,KO,NL,ES,RU,ET,ZH]`  
 
+---
+
 ### Experiment_Jdbc:
 This allows the ability to connect to SQL databases.
-##### Experiment_JdbcAccountLinkBackend
-`jdbc:mysql://HOST:PORT/DATABASE?autoReconnect=true&useSSL=false`
+#### `Experiment_JdbcAccountLinkBackend`[🔗](https://config.pkrok.me/config/Experiment_JdbcAccountLinkBackend)
+```elm
+jdbc:mysql://HOST:PORT/DATABASE?autoReconnect=true&useSSL=false
+```
+
 Replace the capitalized words with the designated information.
-##### Experiment_JdbcTablePrefix
+#### `Experiment_JdbcTablePrefix`[🔗](https://config.pkrok.me/config/Experiment_JdbcTablePrefix)
 The table prefix for the database.
-##### Experiment_JdbcUsername
+#### `Experiment_JdbcUsername`[🔗](https://config.pkrok.me/config/Experiment_JdbcUsername)
 The username for the database.
-##### Experiment_JdbcPassword
+#### `Experiment_JdbcPassword`[🔗](https://config.pkrok.me/config/Experiment_JdbcPassword)
 You get the gist.
+
+---
+
 ### Experiment_Webhook:
 Replaces minecraft messages with a webhook of the minecraft player's username and skin.  
 *Note: You cannot modify the webhook message format*
 
-##### Experiment_WebhookChatMessageDelivery
+#### `Experiment_WebhookChatMessageDelivery`[🔗](https://config.pkrok.me/config/Experiment_WebhookChatMessageDelivery)
 Enable/disable the experimental webhook feature
-##### Experiment_WebhookChatMessageAvatarUrl
+#### `Experiment_WebhookChatMessageAvatarUrl`[🔗](https://config.pkrok.me/config/Experiment_WebhookChatMessageAvatarUrl)
 The link to pull the player's skin from. 
 Placeholders: `{uuid}, {username}`
-### Experiment_MCDiscordReserializer
+
+---
+
+### `Experiment_MCDiscordReserializer`[🔗](https://config.pkrok.me/config/Experiment_MCDiscordReserializer)
 Transforms minecraft messages formatted with format codes into Discord format, and vice versa
-(&lHello &oWorld 🢂 "**Hello** _World_" 🢀 `**Hello** *World*`)
-### PrintGuildsAndChannels
+>`Minecraft Formatting` → "Output" ← `Discord Formatting`  
+`&lHello&r &oWorld&r` → "**Hello** _World_" ← `**Hello** *World*`  
+### `PrintGuildsAndChannels`[🔗](https://config.pkrok.me/config/PrintGuildsAndChannels)
 Prints Guilds and Channels in the console on startup.  
 
-### ForceTLSv12
+### `ForceTLSv12`[🔗](https://config.pkrok.me/config/ForceTLSv12)
 Force set SSL to TLSv1.2
-### PartnerPebbleHost
+### `PartnerPebbleHost`[🔗](https://config.pkrok.me/config/PartnerPebbleHost)
 Sends a message on startup about our partner PebbleHost and how using our promo code `DiscordSRV` at checkout will give you 15% off the first three bills.  
 
-### DisabledPluginHooks
+### `DisabledPluginHooks`[🔗](https://config.pkrok.me/config/DisabledPluginHooks)
 It is highly recommended you don't mess with this option, as it can break the hooks for plugins.  
 [Available Hooks](Home#Plugins-we-hook-into)
-### DiscordGameStatus
+### `DiscordGameStatus`[🔗](https://config.pkrok.me/config/DiscordGameStatus)
 This is the status "Playing ..." shown for the bot in Discord.
 Preface the status with "playing", "watching", or "listening to" to set the activity type
 Can be a single, static value, or cycle through multiple different options
@@ -129,184 +213,210 @@ DiscordGameStatus: "playing Minecraft"
 DiscordGameStatus: ["playing Minecraft","watching yourip.changeme.com", "listening to a song"]
 ```
 
-### StatusUpdateRateInMinutes  
+### `StatusUpdateRateInMinutes`[🔗](https://config.pkrok.me/config/StatusUpdateRateInMinutes)  
 This sets the frequency of the status update. It can't be set below 2 minutes.
 
+---
+
 ### DiscordChatChannel:  
-##### DiscordChatChannelDiscordToMinecraft
+#### `DiscordChatChannelDiscordToMinecraft`[🔗](https://config.pkrok.me/config/DiscordChatChannelDiscordToMinecraft)
 Whether or not to send messages from Discord to Minecraft. Either true or false.  
 
-##### DiscordChatChannelMinecraftToDiscord
+#### `DiscordChatChannelMinecraftToDiscord`[🔗](https://config.pkrok.me/config/DiscordChatChannelMinecraftToDiscord)
 Whether or not to send messages from Minecraft to Discord. Either true or false.  
 
-##### DiscordChatChannelTruncateLength
+#### `DiscordChatChannelTruncateLength`[🔗](https://config.pkrok.me/config/DiscordChatChannelTruncateLength)
 Maximum length of messages from Discord to Minecraft, longer messages are going to be cut off and the discord message will be reacted with "💬 ❗".  
 
-##### DiscordChatChannelTranslateMentions
+#### `DiscordChatChannelTranslateMentions`[🔗](https://config.pkrok.me/config/DiscordChatChannelTranslateMentions)
 Whether or not to translate mentions like @Person for Minecraft to Discord messages
-##### DiscordChatChannelPrefix
+#### `DiscordChatChannelPrefix`[🔗](https://config.pkrok.me/config/DiscordChatChannelPrefix)
 The character(s) required at the start of a message for it to be sent from Minecraft to Discord. Set to "" to not require a prefix.  
 
-##### DiscordChatChannelRolesAllowedToUseColorCodesInChat
+#### `DiscordChatChannelRolesAllowedToUseColorCodesInChat`[🔗](https://config.pkrok.me/config/DiscordChatChannelRolesAllowedToUseColorCodesInChat)
 States which roles are enabled to use colors when sending messages from Discord to Minecraft. Set to [] to disable.  
 
-##### DiscordChatChannelBroadcastDiscordMessagesToConsole
+#### `DiscordChatChannelBroadcastDiscordMessagesToConsole`[🔗](https://config.pkrok.me/config/DiscordChatChannelBroadcastDiscordMessagesToConsole)
 Whether or not to print messages sent to Discord in Minecraft console. 
 *This will broadcast into the console channel if the console channel is enabled.*  
 
-##### DiscordChatChannelRequireLinkedAccount
+#### `DiscordChatChannelRequireLinkedAccount`[🔗](https://config.pkrok.me/config/DiscordChatChannelRequireLinkedAccount)
 Whether or not to require players have their Discord account linked to their Minecraft to have their Discord messages sent to Minecraft
-##### DiscordChatChannelBlockBots
+#### `DiscordChatChannelBlockBots`[🔗](https://config.pkrok.me/config/DiscordChatChannelBlockBots)
 Whether or not bots should be blocked from Discord -> MC chat
-##### DiscordChatChannelBlockedIds
+#### `DiscordChatChannelBlockedIds`[🔗](https://config.pkrok.me/config/DiscordChatChannelBlockedIds)
 IDs of discord users (or bots) that should not have their messages processed & sent to MC
-##### DiscordChatChannelColorTranslations
+#### `DiscordChatChannelColorTranslations`[🔗](https://config.pkrok.me/config/DiscordChatChannelColorTranslations)
 States which codes are replaced with which colors. Author needs to have at least one of the roles configured in `DiscordChatChannelRolesAllowedToUseColorCodesInChat` for this to work. Don't touch anything unless you know what you are doing.  
 
-##### DiscordChatChannelRolesSelectionAsWhitelist
+#### `DiscordChatChannelRolesSelectionAsWhitelist`[🔗](https://config.pkrok.me/config/DiscordChatChannelRolesSelectionAsWhitelist)
 If the following list should be treated as a whitelist (true) or a blacklist (false)
-##### DiscordChatChannelRolesSelection
-List of roles that are should be filtered from all of a user's roles
+#### `DiscordChatChannelRolesSelection`[🔗](https://config.pkrok.me/config/DiscordChatChannelRolesSelection)
+List of roles that get filtered from all of a user's roles  
+
+---
+
 ### DiscordConsoleChannel:
 The console channel is the text channel that receives messages which are then run as server commands by the console. This includes having the server's console being forwarded line by line.  
 
-##### DiscordConsoleChannelLogRefreshRateInSeconds
+#### `DiscordConsoleChannelLogRefreshRateInSeconds`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelLogRefreshRateInSeconds)
 Rate in seconds between new lines being sent. Unless you want really fast log, leave it at default. If you change it below 1.5 you can get ratelimited, so the bot is blocked from sending messages for a short time.  
 
-##### DiscordConsoleChannelUsageLog
+#### `DiscordConsoleChannelUsageLog`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelUsageLog)
 The file that logs all commands being executed by users in the console channel, and only those commands. Commands executed either in Minecraft or using the server console directly are not logged.  
 
-##### DiscordConsoleChannelBlacklistActsAsWhitelist
+#### `DiscordConsoleChannelBlacklistActsAsWhitelist`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelBlacklistActsAsWhitelist)
 If the command blacklist should be interpreted as whitelist, so that only the commands on the list can be executed using the console channel. Either true (whitelist mode) or false (blacklist mode).  
 
-##### DiscordConsoleChannelBlacklistedCommands
+#### `DiscordConsoleChannelBlacklistedCommands`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelBlacklistedCommands)
 The blacklisted (or whitelisted) commands for the console channel. Include commands with huge outputs (Discord messages can only be 2000 characters long), commands bypassing the security system, etc. Replace with [] to not blacklist any commands.  
 
-##### DiscordConsoleChannelDoNotSendPhrasesActsAsWhitelist
+#### `DiscordConsoleChannelDoNotSendPhrasesActsAsWhitelist`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelDoNotSendPhrasesActsAsWhitelist)
 If the `DiscordConsoleChannelDoNotSendPhrases` is used as a whitelist. If true, only matching messages are sent.  
 
-##### DiscordConsoleChannelDoNotSendPhrases
+#### `DiscordConsoleChannelDoNotSendPhrases`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelDoNotSendPhrases)
 Phrases that should not be sent to the console channel
-##### DiscordConsoleChannelRegexFilter
+#### `DiscordConsoleChannelRegexFilter`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelRegexFilter)
 The Regex-Filter to be applied to messages from the console sent to Discord. If you are unfamiliar with Regex, it is likely that you don't need this option.  
 
-##### DiscordConsoleChannelRegexReplacement
+#### `DiscordConsoleChannelRegexReplacement`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelRegexReplacement)
 What the Regex-Filter matches are replaced with.  
 
-##### DiscordConsoleChannelLevels
+#### `DiscordConsoleChannelLevels`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelLevels)
 The different debug levels that are sent to the console.
 Options: `["debug", "info", "warn", "error"]`  
+
+---
 
 ### DiscordChatChannelConsoleCommand:
 These options control the ability to say "!c kick Notch", or whatever the prefix is to run a command, as the console, from a registered chat channel.  
 
-##### DiscordChatChannelConsoleCommandEnabled
+#### `DiscordChatChannelConsoleCommandEnabled`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandEnabled)
 If this feature is enabled at all. Set to false to disable.  
 
-##### DiscordChatChannelConsoleCommandNotifyErrors
+#### `DiscordChatChannelConsoleCommandNotifyErrors`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandNotifyErrors)
 Whether or not to send a user who tries to run a command without permission a message that they don't have permission.  
 
-##### DiscordChatChannelConsoleCommandPrefix
+#### `DiscordChatChannelConsoleCommandPrefix`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandPrefix)
 Prefix to use for console commands in the chat channel.  
 
-##### DiscordChatChannelConsoleCommandRolesAllowed
+#### `DiscordChatChannelConsoleCommandRolesAllowed`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandRolesAllowed)
 List of roles for which this feature is enabled. If you don't want anyone to be able to use it, set DiscordChatChannelConsoleCommandEnabled to false.  
 
-##### DiscordChatChannelConsoleCommandWhitelist
+#### `DiscordChatChannelConsoleCommandWhitelist`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandWhitelist)
 List of commands that can be run using the prefix set in DiscordChatChannelConsoleCommandPrefix and the command, e.g. `!c tps`  
 
-##### DiscordChatChannelConsoleCommandWhitelistBypassRoles
+#### `DiscordChatChannelConsoleCommandWhitelistBypassRoles`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandWhitelistBypassRoles)
 List of roles which can bypass the whitelist, e.g. execute any command. Set to [] to disable.  
 
-##### DiscordChatChannelConsoleCommandWhitelistActsAsBlacklist
+#### `DiscordChatChannelConsoleCommandWhitelistActsAsBlacklist`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandWhitelistActsAsBlacklist)
 Whether or not to use the whitelist in blacklist mode, e.g. all commands except for listed ones can be run.  
 
-##### DiscordChatChannelConsoleCommandExpiration
+#### `DiscordChatChannelConsoleCommandExpiration`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandExpiration)
 Time in seconds until the response to a command is automatically removed. Set to 0 to disable.  
 
-##### DiscordChatChannelConsoleCommandExpirationDeleteRequest
+#### `DiscordChatChannelConsoleCommandExpirationDeleteRequest`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandExpirationDeleteRequest)
 Whether or not to also remove the original, user-sent command as well.  
 
+---
+
 ### DiscordChatChannelListCommand:  
-##### DiscordChatChannelListCommandEnabled
+#### `DiscordChatChannelListCommandEnabled`[🔗](https://config.pkrok.me/config/DiscordChatChannelListCommandEnabled)
 Whether or not this command is enabled.
-##### DiscordChatChannelListCommandMessage
+#### `DiscordChatChannelListCommandMessage`[🔗](https://config.pkrok.me/config/DiscordChatChannelListCommandMessage)
 The required message for the playerlist to be sent.  
 
-##### DiscordChatChannelListCommandExpiration
+#### `DiscordChatChannelListCommandExpiration`[🔗](https://config.pkrok.me/config/DiscordChatChannelListCommandExpiration)
 Time in seconds until the playerlist-message is going to be deleted again. Set to 0 to disable.
-##### DiscordChatChannelListCommandExpirationDeleteRequest
+#### `DiscordChatChannelListCommandExpirationDeleteRequest`[🔗](https://config.pkrok.me/config/DiscordChatChannelListCommandExpirationDeleteRequest)
 hether or not the requesting message should be deleted as well.
+
+---
+
 ### DiscordChatChannel:  
-##### DiscordChatChannelBlockedPhrases
+#### `DiscordChatChannelBlockedPhrases`[🔗](https://config.pkrok.me/config/DiscordChatChannelBlockedPhrases)
 DiscordSRV will not process messages that include these phrases  
 
-##### DiscordChatChannelCutPhrases
+#### `DiscordChatChannelCutPhrases`[🔗](https://config.pkrok.me/config/DiscordChatChannelCutPhrases)
 These phrases will be removed before being sent to Discord  
 
-##### DiscordChatChannelRegex
+#### `DiscordChatChannelRegex`[🔗](https://config.pkrok.me/config/DiscordChatChannelRegex)
 Filter what gets sent from Discord->Minecraft using Regex  
 
-##### DiscordChatChannelRegexReplacement
+#### `DiscordChatChannelRegexReplacement`[🔗](https://config.pkrok.me/config/DiscordChatChannelRegexReplacement)
 Regex replacement for above  
 
+---
+
 ### ChannelTopicUpdater:  
-##### ChannelTopicUpdaterChannelTopicsAtShutdownEnabled
+#### `ChannelTopicUpdaterChannelTopicsAtShutdownEnabled`[🔗](https://config.pkrok.me/config/ChannelTopicUpdaterChannelTopicsAtShutdownEnabled)
 whether or not the channel topics should be changed at server shutdown. set to false to disable  
 
-##### ChannelTopicUpdaterRateInMinutes
+#### `ChannelTopicUpdaterRateInMinutes`[🔗](https://config.pkrok.me/config/ChannelTopicUpdaterRateInMinutes)
 amount of minutes between automatically updating the channel topics with fresh information. [Minimum is 5 minutes, which was suggested by a Discord Developer](../issues/238).  
 
-### DiscordCannedResponses
+---
+
+### `DiscordCannedResponses`[🔗](https://config.pkrok.me/config/DiscordCannedResponses)
 These are commands that will be sent as a reply in the channel it was ran in. 
 Syntax is `{"TRIGGER": "RESPONSE", "TRIGGER": "RESPONSE", ...}` If you do not want any canned responses, set this to just `{}`.
 PlaceholderAPI placeholders are supported for the values  
 
+---
+
 ### MinecraftDiscordAccount:  
-##### MinecraftDiscordAccountLinkedConsoleCommands
+#### `MinecraftDiscordAccountLinkedConsoleCommands`[🔗](https://config.pkrok.me/config/MinecraftDiscordAccountLinkedConsoleCommands)
 commands to run when an account is linked
-##### MinecraftDiscordAccountUnlinkedConsoleCommands
+#### `MinecraftDiscordAccountUnlinkedConsoleCommands`[🔗](https://config.pkrok.me/config/MinecraftDiscordAccountUnlinkedConsoleCommands)
 commands to run when an account is unlinked  
 
-##### MinecraftDiscordAccountLinkedRoleNameToAddUserTo
+#### `MinecraftDiscordAccountLinkedRoleNameToAddUserTo`[🔗](https://config.pkrok.me/config/MinecraftDiscordAccountLinkedRoleNameToAddUserTo)
 the name of a discord role to add a discord user to when they link their account  
 
-##### MinecraftDiscordAccountLinkedSetDiscordNicknameAsInGameName
+#### `MinecraftDiscordAccountLinkedSetDiscordNicknameAsInGameName`[🔗](https://config.pkrok.me/config/MinecraftDiscordAccountLinkedSetDiscordNicknameAsInGameName)
 whether or not to set the discord user's nickname to their in-game account name  
 the in-game account name will be overridden by their in-game nickname
 
-##### MinecraftDiscordAccountLinkedAllowRelinkBySendingANewCode
+#### `MinecraftDiscordAccountLinkedAllowRelinkBySendingANewCode`[🔗](https://config.pkrok.me/config/MinecraftDiscordAccountLinkedAllowRelinkBySendingANewCode)
 allows sending a new code to the bot to unlink and relink with the new code  
 
+---
+
 ### GroupRoleSynchronization:  
-##### GroupRoleSynchronizationRoleIdsToSync
+#### `GroupRoleSynchronizationRoleIdsToSync`[🔗](https://config.pkrok.me/config/GroupRoleSynchronizationRoleIdsToSync)
 these are Discord role IDs that you want to be synchronized from Minecraft to Discord. If a role ID is not here, the permission for it (discordsrv.sync.[role id]) will not work. To get your Discord guild's role IDs, run "/discord debug" and look at the first section or right click on a role in someone's profile  
 
-##### GroupRoleSynchronizationCycleTime
+#### `GroupRoleSynchronizationCycleTime`[🔗](https://config.pkrok.me/config/GroupRoleSynchronizationCycleTime)
 amount of minutes between repeatedly triggering synchronization for all online players  
 
-##### GroupRoleSynchronizationRemoveRolesOnUnlink
+#### `GroupRoleSynchronizationRemoveRolesOnUnlink`[🔗](https://config.pkrok.me/config/GroupRoleSynchronizationRemoveRolesOnUnlink)
 whether or not to remove synced roles from a Discord user when unlinking accounts  
 
+---
+
 ### ServerWatchdog:  
-##### ServerWatchdogEnabled
+#### `ServerWatchdogEnabled`[🔗](https://config.pkrok.me/config/ServerWatchdogEnabled)
 whether or not the watchdog is enabled at all  
-##### ServerWatchdogTimeout
+#### `ServerWatchdogTimeout`[🔗](https://config.pkrok.me/config/ServerWatchdogTimeout)
 time in seconds that need to elapse before the watchdog takes action (Spigot's crash detection uses 60 for this) the minimum for this value is 10  
-##### ServerWatchdogMessageCount
+#### `ServerWatchdogMessageCount`[🔗](https://config.pkrok.me/config/ServerWatchdogMessageCount)
 the amount of times ServerWatchdogMessage is sent. useful if you really want to make sure you know something's up  
 
+---
+
 ### BanSynchronization:  
-##### BanSynchronizationDiscordToMinecraft
+#### `BanSynchronizationDiscordToMinecraft`[🔗](https://config.pkrok.me/config/BanSynchronizationDiscordToMinecraft)
 whether or not to ban people on the Minecraft server if they get banned from the Discord server  
 
-##### BanSynchronizationDiscordToMinecraftReason
+#### `BanSynchronizationDiscordToMinecraftReason`[🔗](https://config.pkrok.me/config/BanSynchronizationDiscordToMinecraftReason)
 the message to be used as the ban reason for banning players from the Minecraft server  
 
-##### BanSynchronizationMinecraftToDiscord
+#### `BanSynchronizationMinecraftToDiscord`[🔗](https://config.pkrok.me/config/BanSynchronizationMinecraftToDiscord)
 whether or not to ban people on the Discord server if they get banned from the Minecraft server  
+
+---
 
 # References
 1. Requires a server restart for changes to take effect.  
 
-[⁽¹⁾]: config#References
+[¹]: config#References
