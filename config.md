@@ -110,7 +110,7 @@ Clicking on `🔗` will lead you to the exact line it's located at in the config
 This is for the plugin to handle config updates. This is not something you should modify manually.  
 
 #### `BotToken`[🔗](https://config.pkrok.me/config/BotToken)[¹]
-This is the token that your bot will use to connect to DiscordSRV. You can find it at the developer page for your bot. https://discordapp.com/developers/applications/me  
+This is the token that your bot will use to connect to DiscordSRV. You can find it at the developer page for your bot. https://discord.com/developers/applications/me  
 
 #### `Channels`[🔗](https://config.pkrok.me/config/Channels)
 This is a list of Minecraft text channels and their discord equivalent. The first channel in the list is used as the main channel. All additional messages like start/stop/join/quit/death/etc go to it.  

@@ -11,7 +11,7 @@
 
 ## Basic Installation
 
-Create a new application at https://discordapp.com/developers/applications/ by clicking "New Application". Choose a cool name for your bot and click `Create`.  
+Create a new application at https://discord.com/developers/applications/ by clicking "New Application". Choose a cool name for your bot and click `Create`.  
 > ![create application](images/create_application.png)  
 Under the `Settings` tab, click `Bot`, then click `Add Bot` and confirm with `Yes, do it!` 
 
@@ -31,7 +31,7 @@ BotToken: "MjE5NTE5OTk0MDUxMDM1MTQ3.CqTCYw.SFAbKtfK3ydTy1jx2-fTHUJqsPo"
 > Copy the `Client ID` from the application's `General Information` page.  
 > ![copy client id](images/copy_client_id.png)  
 Go to the following URL and paste your `Client ID` to the page with `Ctrl + V`: https://scarsz.me/authorize  
-*Hint: The page loads a small client side running script which checks for a valid client ID length and redirects back to discordapp.com for OAuth 2 authorization of your bot. Alternatively, you can manually append the client ID to the end of the following link and open it: `https://discordapp.com/oauth2/authorize?scope=bot&client_id=`*  
+*Hint: The page loads a small client side running script which checks for a valid client ID length and redirects back to discord.com for OAuth 2 authorization of your bot. Alternatively, you can manually append the client ID to the end of the following link and open it: `https://discord.com/oauth2/authorize?scope=bot&client_id=`*  
 
 >Select your guild, then click `Authorize`  
 ![authorize the bot](images/authorize_bot.png)  
