@@ -142,7 +142,7 @@ These are individual permissions that can be given or taken away to fine tune wh
         <td><h4>discordsrv.subscribe</h4></td>
         <td>true</td>
         <td>whether or not the player is able to subscribe to Discord messages being sent to them</td>
-        <td>The subscription system was removed in version 15.3 due to low usage and unrecoverable problems with use of chat channel supporting plugins.</td>
+        <td rowspan=3>The subscription system was removed in version 15.3 due to low usage and unrecoverable problems with use of chat channel supporting plugins.</td>
     </tr>
     <tr>
         <td><h4>discordsrv.unsubscribe</h4></td>
