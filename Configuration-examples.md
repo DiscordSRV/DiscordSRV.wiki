@@ -17,7 +17,7 @@ DiscordConsoleChannelLevels: ["error"]
 DiscordSRV allows you to hide phrases from appearing in console-channel. This can be achieved by making use of [regular expressions](https://en.wikipedia.org/wiki/Regular_expression).  
 Some basic "placeholders" you have to know:  
 ![](https://courses.cs.washington.edu/courses/cse154/19su/lectures/lec15-regex/hidden/regex-reference.png)
-*Due to how Java works, RegEx escaping must be done with `\\` instead of `\`*  
+*RegEx escaping must be done with `\\` instead of `\` in config files*  
 Here are some examples to visualize how it works:  
 <b> Example 1: Block output of `/save-all` </b>  
 ```css
