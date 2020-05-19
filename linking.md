@@ -39,21 +39,21 @@ Clicking on `🔗` will lead you to the exact line it's located at in the config
 
 ---
 
-### `Enabled`[🔗](https://config.granny.dev/linking/Enabled)
+### `Enabled`[🔗](https://config.discordsrv.com/linking/Enabled)
 Enable/Disable the `RequireLink4Gameplay` module.
-### `Listener priority`[🔗](https://config.granny.dev/linking/Listener%20priority)
+### `Listener priority`[🔗](https://config.discordsrv.com/linking/Listener%20priority)
 Control the priority `RequireLink4Gameplay`'s join listener is on.
 If 
 Available values are [`LOWEST`, `LOW`, `NORMAL`, `HIGH`, `HIGHEST`]
-### `Listener event`[🔗](https://config.granny.dev/linking/Listener%20event)
+### `Listener event`[🔗](https://config.discordsrv.com/linking/Listener%20event)
 The event that the link module should listen and disallow logins on.
 If your whitelist plugin doesn't seem to work with the default, change it to the other available value.
 Available values are [`AsyncPlayerPreLoginEvent`,`PlayerLoginEvent`]
-### `Bypass names`[🔗](https://config.granny.dev/linking/Bypass%20names)
+### `Bypass names`[🔗](https://config.discordsrv.com/linking/Bypass%20names)
 Minecraft IGNs to always allow (overrides)
-### `Whitelisted players bypass check`[🔗](https://config.granny.dev/linking/Whitelisted%20players%20bypass%20check)
+### `Whitelisted players bypass check`[🔗](https://config.discordsrv.com/linking/Whitelisted%20players%20bypass%20check)
 Whether to bypass players listed in the vanilla whitelist or not.
-### `Not linked message`[🔗](https://config.granny.dev/linking/Not%20linked%20message)
+### `Not linked message`[🔗](https://config.discordsrv.com/linking/Not%20linked%20message)
 The kick message that gets displayed if the user's account isn't linked
 Placeholders:
 * `{BOT}` The Bot's name. [DiscordSRVBot#1234]
@@ -63,25 +63,25 @@ Placeholders:
 
 ### Subscriber role:
 Optionally require people to not only be linked but to have one/all specified role[s].
-#### `Require subscriber role to join`[🔗](https://config.granny.dev/linking/Require%20subscriber%20role%20to%20join)
+#### `Require subscriber role to join`[🔗](https://config.discordsrv.com/linking/Require%20subscriber%20role%20to%20join)
 Enable/Disable requiring a discord role to join Minecraft server.
-#### `Subscriber roles`[🔗](https://config.granny.dev/linking/Subscriber%20roles)
+#### `Subscriber roles`[🔗](https://config.discordsrv.com/linking/Subscriber%20roles)
 The roles required to join the server.
-#### `Require all of the listed roles`[🔗](https://config.granny.dev/linking/Require%20all%20of%20the%20listed%20roles)
+#### `Require all of the listed roles`[🔗](https://config.discordsrv.com/linking/Require%20all%20of%20the%20listed%20roles)
 Enable/Disable requiring all listed roles. When false, only one of the roles listed in `Subscriber roles` is required.
-#### `Kick message`[🔗](https://config.granny.dev/linking/Kick%20message)
+#### `Kick message`[🔗](https://config.discordsrv.com/linking/Kick%20message)
 The message that gets displayed when a user gets kicked for not having a/all role/s.
 
 ---
 
 ### Messages:
-#### `DiscordSRV still starting`[🔗](https://config.granny.dev/linking/DiscordSRV%20still%20starting)
+#### `DiscordSRV still starting`[🔗](https://config.discordsrv.com/linking/DiscordSRV%20still%20starting)
 What gets displayed as the kick reason if someone attempts to join before DiscordSRV loads up.
-#### `Failed to find subscriber role`[🔗](https://config.granny.dev/linking/Failed%20to%20find%20subscriber%20role)
+#### `Failed to find subscriber role`[🔗](https://config.discordsrv.com/linking/Failed%20to%20find%20subscriber%20role)
 What gets displayed as the kick reason if the required role[s] were not found on the server.
-#### `Failed for unknown reason`[🔗](https://config.granny.dev/linking/Failed%20for%20unknown%20reason)
+#### `Failed for unknown reason`[🔗](https://config.discordsrv.com/linking/Failed%20for%20unknown%20reason)
 What gets displayed as the kick reason if an error occurs.
-#### `Kicked for unlinking`[🔗](https://config.granny.dev/linking/Kicked%20for%20unlinking)
+#### `Kicked for unlinking`[🔗](https://config.discordsrv.com/linking/Kicked%20for%20unlinking)
 What gets displayed as the kick reason if the player unlinks in-game.  
 
 ---
