@@ -13,7 +13,7 @@
             <div><code>/discord</code><br><code>/discordsrv</code></div>
         </td>
         <td>
-            Shows whatever is defined for <a href="https://config.pkrok.me/messages/DiscordCommandFormat">DiscordCommandFormat</a> in the <a href="../blob/master/src/main/resources/messages/en.yml"><code>messages.yml</code></a> file
+            Shows whatever is defined for <a href="https://config.granny.dev/messages/DiscordCommandFormat">DiscordCommandFormat</a> in the <a href="../blob/master/src/main/resources/messages/en.yml"><code>messages.yml</code></a> file
         </td>
     </tr>
 </table>

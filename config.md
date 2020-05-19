@@ -106,13 +106,13 @@ Clicking on `🔗` will lead you to the exact line it's located at in the config
 
 ---
 
-#### `ConfigVersion`[🔗](https://config.pkrok.me/config/ConfigVersion)
+#### `ConfigVersion`[🔗](https://config.granny.dev/config/ConfigVersion)
 This is for the plugin to handle config updates. This is not something you should modify manually.  
 
-#### `BotToken`[🔗](https://config.pkrok.me/config/BotToken)[¹]
+#### `BotToken`[🔗](https://config.granny.dev/config/BotToken)[¹]
 This is the token that your bot will use to connect to DiscordSRV. You can find it at the developer page for your bot. https://discord.com/developers/applications/me  
 
-#### `Channels`[🔗](https://config.pkrok.me/config/Channels)
+#### `Channels`[🔗](https://config.granny.dev/config/Channels)
 This is a list of Minecraft text channels and their discord equivalent. The first channel in the list is used as the main channel. All additional messages like start/stop/join/quit/death/etc go to it.  
 The format is `{"Minecraft-Channel-Name": "Discord-Channel-ID"}`. If you have no special chat channel plugin installed, the default is always global. In Discord you can get a channel's ID by right clicking a channel and choosing "Copy ID" after enabling Developer Mode in `Settings → Appearance → Developer Mode`.  
 If you have a plugin installed that supports additional chats, you can define more than one pair of linked channels. What you can't do is have multiple "Channels" with the same ID or Channel name.  
@@ -122,7 +122,7 @@ Channels: {"global": "219559668236681216", "admin": "221419146028646401"}
 ```
 Supported chat channel plugins:
 Herochat, Legendchat, LunaChat, TownyChat, UltimateChat, VentureChat, and others.  
-#### `DiscordConsoleChannelId`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelId)[¹]  
+#### `DiscordConsoleChannelId`[🔗](https://config.granny.dev/config/DiscordConsoleChannelId)[¹]  
 This is the ID of the channel in which the Minecraft server console will be forwarded. It is highly recommended that you do not use the same Discord channel for chat and console!  
 
 --- 
@@ -130,24 +130,24 @@ This is the ID of the channel in which the Minecraft server console will be forw
 ### Debug:
 These options allow you to debug several parts of DiscordSRV. It is recommended that you do not touch these unless specifically needed.  
 
-#### `DebugLevel`[🔗](https://config.pkrok.me/config/DebugLevel)
+#### `DebugLevel`[🔗](https://config.granny.dev/config/DebugLevel)
 0. Disables debug messages.
 1. Enables debug messages.
 2. Enables debug messages w/ Stack Trace.
-#### `DebugJDA`[🔗](https://config.pkrok.me/config/DebugJDA)
+#### `DebugJDA`[🔗](https://config.granny.dev/config/DebugJDA)
 Enables/Disables debug messages for JDA.
-#### `DebugJDARestActionStacks`[🔗](https://config.pkrok.me/config/DebugJDARestActionStacks)
+#### `DebugJDARestActionStacks`[🔗](https://config.granny.dev/config/DebugJDARestActionStacks)
 Enables/Disables the creation of exceptions for **every** JDA execution.
 
 ---
 
-### `CancelConsoleCommandIfLoggingFailed`[🔗](https://config.pkrok.me/config/CancelConsoleCommandIfLoggingFailed)
+### `CancelConsoleCommandIfLoggingFailed`[🔗](https://config.granny.dev/config/CancelConsoleCommandIfLoggingFailed)
 This option disables running a console command through discord if logging is unsuccessful.  
 
-### `RespectChatPlugins`[🔗](https://config.pkrok.me/config/RespectChatPlugins)
+### `RespectChatPlugins`[🔗](https://config.granny.dev/config/RespectChatPlugins)
 This option makes it so if another chat plugin cancels a chat event, it doesn't get processed by DiscordSRV. Do not change this.  
 
-### `ForcedLanguage`[🔗](https://config.pkrok.me/config/ForcedLanguage)[¹]
+### `ForcedLanguage`[🔗](https://config.granny.dev/config/ForcedLanguage)[¹]
 This option forcefully changes the language to the specified type.  
 Currently Supported Languages: `[EN,FR,DE,JA,KO,NL,ES,RU,ET,ZH]`  
 
@@ -155,17 +155,17 @@ Currently Supported Languages: `[EN,FR,DE,JA,KO,NL,ES,RU,ET,ZH]`
 
 ### Experiment_Jdbc:
 This allows the ability to connect to SQL databases.
-#### `Experiment_JdbcAccountLinkBackend`[🔗](https://config.pkrok.me/config/Experiment_JdbcAccountLinkBackend)
+#### `Experiment_JdbcAccountLinkBackend`[🔗](https://config.granny.dev/config/Experiment_JdbcAccountLinkBackend)
 ```elm
 jdbc:mysql://HOST:PORT/DATABASE?autoReconnect=true&useSSL=false
 ```
 
 Replace the capitalized words with the designated information.
-#### `Experiment_JdbcTablePrefix`[🔗](https://config.pkrok.me/config/Experiment_JdbcTablePrefix)
+#### `Experiment_JdbcTablePrefix`[🔗](https://config.granny.dev/config/Experiment_JdbcTablePrefix)
 The table prefix for the database.
-#### `Experiment_JdbcUsername`[🔗](https://config.pkrok.me/config/Experiment_JdbcUsername)
+#### `Experiment_JdbcUsername`[🔗](https://config.granny.dev/config/Experiment_JdbcUsername)
 The username for the database.
-#### `Experiment_JdbcPassword`[🔗](https://config.pkrok.me/config/Experiment_JdbcPassword)
+#### `Experiment_JdbcPassword`[🔗](https://config.granny.dev/config/Experiment_JdbcPassword)
 You get the gist.
 
 ---
@@ -174,30 +174,30 @@ You get the gist.
 Replaces minecraft messages with a webhook of the minecraft player's username and skin.  
 *Note: You cannot modify the webhook message format*
 
-#### `Experiment_WebhookChatMessageDelivery`[🔗](https://config.pkrok.me/config/Experiment_WebhookChatMessageDelivery)
+#### `Experiment_WebhookChatMessageDelivery`[🔗](https://config.granny.dev/config/Experiment_WebhookChatMessageDelivery)
 Enable/disable the experimental webhook feature
-#### `Experiment_WebhookChatMessageAvatarUrl`[🔗](https://config.pkrok.me/config/Experiment_WebhookChatMessageAvatarUrl)
+#### `Experiment_WebhookChatMessageAvatarUrl`[🔗](https://config.granny.dev/config/Experiment_WebhookChatMessageAvatarUrl)
 The link to pull the player's skin from. 
 Placeholders: `{uuid}, {username}`
 
 ---
 
-### `Experiment_MCDiscordReserializer`[🔗](https://config.pkrok.me/config/Experiment_MCDiscordReserializer)
+### `Experiment_MCDiscordReserializer`[🔗](https://config.granny.dev/config/Experiment_MCDiscordReserializer)
 Transforms minecraft messages formatted with format codes into Discord format, and vice versa
 >`Minecraft Formatting` → "Output" ← `Discord Formatting`  
 `&lHello&r &oWorld&r` → "**Hello** _World_" ← `**Hello** *World*`  
-### `PrintGuildsAndChannels`[🔗](https://config.pkrok.me/config/PrintGuildsAndChannels)
+### `PrintGuildsAndChannels`[🔗](https://config.granny.dev/config/PrintGuildsAndChannels)
 Prints Guilds and Channels in the console on startup.  
 
-### `ForceTLSv12`[🔗](https://config.pkrok.me/config/ForceTLSv12)
+### `ForceTLSv12`[🔗](https://config.granny.dev/config/ForceTLSv12)
 Force set SSL to TLSv1.2
-### `PartnerPebbleHost`[🔗](https://config.pkrok.me/config/PartnerPebbleHost)
+### `PartnerPebbleHost`[🔗](https://config.granny.dev/config/PartnerPebbleHost)
 Sends a message on startup about our partner PebbleHost and how using our promo code `DiscordSRV` at checkout will give you 15% off the first three bills.  
 
-### `DisabledPluginHooks`[🔗](https://config.pkrok.me/config/DisabledPluginHooks)
+### `DisabledPluginHooks`[🔗](https://config.granny.dev/config/DisabledPluginHooks)
 It is highly recommended you don't mess with this option, as it can break the hooks for plugins.  
 [Available Hooks](Home#Plugins-we-hook-into)
-### `DiscordGameStatus`[🔗](https://config.pkrok.me/config/DiscordGameStatus)
+### `DiscordGameStatus`[🔗](https://config.granny.dev/config/DiscordGameStatus)
 This is the status "Playing ..." shown for the bot in Discord.
 Preface the status with "playing", "watching", or "listening to" to set the activity type
 Can be a single, static value, or cycle through multiple different options
@@ -213,45 +213,45 @@ DiscordGameStatus: "playing Minecraft"
 DiscordGameStatus: ["playing Minecraft","watching yourip.changeme.com", "listening to a song"]
 ```
 
-### `StatusUpdateRateInMinutes`[🔗](https://config.pkrok.me/config/StatusUpdateRateInMinutes)  
+### `StatusUpdateRateInMinutes`[🔗](https://config.granny.dev/config/StatusUpdateRateInMinutes)  
 This sets the frequency of the status update. It can't be set below 2 minutes.
 
 ---
 
 ### DiscordChatChannel:  
-#### `DiscordChatChannelDiscordToMinecraft`[🔗](https://config.pkrok.me/config/DiscordChatChannelDiscordToMinecraft)
+#### `DiscordChatChannelDiscordToMinecraft`[🔗](https://config.granny.dev/config/DiscordChatChannelDiscordToMinecraft)
 Whether or not to send messages from Discord to Minecraft. Either true or false.  
 
-#### `DiscordChatChannelMinecraftToDiscord`[🔗](https://config.pkrok.me/config/DiscordChatChannelMinecraftToDiscord)
+#### `DiscordChatChannelMinecraftToDiscord`[🔗](https://config.granny.dev/config/DiscordChatChannelMinecraftToDiscord)
 Whether or not to send messages from Minecraft to Discord. Either true or false.  
 
-#### `DiscordChatChannelTruncateLength`[🔗](https://config.pkrok.me/config/DiscordChatChannelTruncateLength)
+#### `DiscordChatChannelTruncateLength`[🔗](https://config.granny.dev/config/DiscordChatChannelTruncateLength)
 Maximum length of messages from Discord to Minecraft, longer messages are going to be cut off and the discord message will be reacted with "💬 ❗".  
 
-#### `DiscordChatChannelTranslateMentions`[🔗](https://config.pkrok.me/config/DiscordChatChannelTranslateMentions)
+#### `DiscordChatChannelTranslateMentions`[🔗](https://config.granny.dev/config/DiscordChatChannelTranslateMentions)
 Whether or not to translate mentions like @Person for Minecraft to Discord messages
-#### `DiscordChatChannelPrefix`[🔗](https://config.pkrok.me/config/DiscordChatChannelPrefix)
+#### `DiscordChatChannelPrefix`[🔗](https://config.granny.dev/config/DiscordChatChannelPrefix)
 The character(s) required at the start of a message for it to be sent from Minecraft to Discord. Set to "" to not require a prefix.  
 
-#### `DiscordChatChannelRolesAllowedToUseColorCodesInChat`[🔗](https://config.pkrok.me/config/DiscordChatChannelRolesAllowedToUseColorCodesInChat)
+#### `DiscordChatChannelRolesAllowedToUseColorCodesInChat`[🔗](https://config.granny.dev/config/DiscordChatChannelRolesAllowedToUseColorCodesInChat)
 States which roles are enabled to use colors when sending messages from Discord to Minecraft. Set to [] to disable.  
 
-#### `DiscordChatChannelBroadcastDiscordMessagesToConsole`[🔗](https://config.pkrok.me/config/DiscordChatChannelBroadcastDiscordMessagesToConsole)
+#### `DiscordChatChannelBroadcastDiscordMessagesToConsole`[🔗](https://config.granny.dev/config/DiscordChatChannelBroadcastDiscordMessagesToConsole)
 Whether or not to print messages sent to Discord in Minecraft console. 
 *This will broadcast into the console channel if the console channel is enabled.*  
 
-#### `DiscordChatChannelRequireLinkedAccount`[🔗](https://config.pkrok.me/config/DiscordChatChannelRequireLinkedAccount)
+#### `DiscordChatChannelRequireLinkedAccount`[🔗](https://config.granny.dev/config/DiscordChatChannelRequireLinkedAccount)
 Whether or not to require players have their Discord account linked to their Minecraft to have their Discord messages sent to Minecraft
-#### `DiscordChatChannelBlockBots`[🔗](https://config.pkrok.me/config/DiscordChatChannelBlockBots)
+#### `DiscordChatChannelBlockBots`[🔗](https://config.granny.dev/config/DiscordChatChannelBlockBots)
 Whether or not bots should be blocked from Discord -> MC chat
-#### `DiscordChatChannelBlockedIds`[🔗](https://config.pkrok.me/config/DiscordChatChannelBlockedIds)
+#### `DiscordChatChannelBlockedIds`[🔗](https://config.granny.dev/config/DiscordChatChannelBlockedIds)
 IDs of discord users (or bots) that should not have their messages processed & sent to MC
-#### `DiscordChatChannelColorTranslations`[🔗](https://config.pkrok.me/config/DiscordChatChannelColorTranslations)
+#### `DiscordChatChannelColorTranslations`[🔗](https://config.granny.dev/config/DiscordChatChannelColorTranslations)
 States which codes are replaced with which colors. Author needs to have at least one of the roles configured in `DiscordChatChannelRolesAllowedToUseColorCodesInChat` for this to work. Don't touch anything unless you know what you are doing.  
 
-#### `DiscordChatChannelRolesSelectionAsWhitelist`[🔗](https://config.pkrok.me/config/DiscordChatChannelRolesSelectionAsWhitelist)
+#### `DiscordChatChannelRolesSelectionAsWhitelist`[🔗](https://config.granny.dev/config/DiscordChatChannelRolesSelectionAsWhitelist)
 If the following list should be treated as a whitelist (true) or a blacklist (false)
-#### `DiscordChatChannelRolesSelection`[🔗](https://config.pkrok.me/config/DiscordChatChannelRolesSelection)
+#### `DiscordChatChannelRolesSelection`[🔗](https://config.granny.dev/config/DiscordChatChannelRolesSelection)
 List of roles that get filtered from all of a user's roles  
 
 ---
@@ -259,30 +259,30 @@ List of roles that get filtered from all of a user's roles
 ### DiscordConsoleChannel:
 The console channel is the text channel that receives messages which are then run as server commands by the console. This includes having the server's console being forwarded line by line.  
 
-#### `DiscordConsoleChannelLogRefreshRateInSeconds`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelLogRefreshRateInSeconds)
+#### `DiscordConsoleChannelLogRefreshRateInSeconds`[🔗](https://config.granny.dev/config/DiscordConsoleChannelLogRefreshRateInSeconds)
 Rate in seconds between new lines being sent. Unless you want really fast log, leave it at default. If you change it below 1.5 you can get ratelimited, so the bot is blocked from sending messages for a short time.  
 
-#### `DiscordConsoleChannelUsageLog`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelUsageLog)
+#### `DiscordConsoleChannelUsageLog`[🔗](https://config.granny.dev/config/DiscordConsoleChannelUsageLog)
 The file that logs all commands being executed by users in the console channel, and only those commands. Commands executed either in Minecraft or using the server console directly are not logged.  
 
-#### `DiscordConsoleChannelBlacklistActsAsWhitelist`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelBlacklistActsAsWhitelist)
+#### `DiscordConsoleChannelBlacklistActsAsWhitelist`[🔗](https://config.granny.dev/config/DiscordConsoleChannelBlacklistActsAsWhitelist)
 If the command blacklist should be interpreted as whitelist, so that only the commands on the list can be executed using the console channel. Either true (whitelist mode) or false (blacklist mode).  
 
-#### `DiscordConsoleChannelBlacklistedCommands`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelBlacklistedCommands)
+#### `DiscordConsoleChannelBlacklistedCommands`[🔗](https://config.granny.dev/config/DiscordConsoleChannelBlacklistedCommands)
 The blacklisted (or whitelisted) commands for the console channel. Include commands with huge outputs (Discord messages can only be 2000 characters long), commands bypassing the security system, etc. Replace with [] to not blacklist any commands.  
 
-#### `DiscordConsoleChannelDoNotSendPhrasesActsAsWhitelist`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelDoNotSendPhrasesActsAsWhitelist)
+#### `DiscordConsoleChannelDoNotSendPhrasesActsAsWhitelist`[🔗](https://config.granny.dev/config/DiscordConsoleChannelDoNotSendPhrasesActsAsWhitelist)
 If the `DiscordConsoleChannelDoNotSendPhrases` is used as a whitelist. If true, only matching messages are sent.  
 
-#### `DiscordConsoleChannelDoNotSendPhrases`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelDoNotSendPhrases)
+#### `DiscordConsoleChannelDoNotSendPhrases`[🔗](https://config.granny.dev/config/DiscordConsoleChannelDoNotSendPhrases)
 Phrases that should not be sent to the console channel
-#### `DiscordConsoleChannelRegexFilter`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelRegexFilter)
+#### `DiscordConsoleChannelRegexFilter`[🔗](https://config.granny.dev/config/DiscordConsoleChannelRegexFilter)
 The Regex-Filter to be applied to messages from the console sent to Discord. If you are unfamiliar with Regex, it is likely that you don't need this option.  
 
-#### `DiscordConsoleChannelRegexReplacement`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelRegexReplacement)
+#### `DiscordConsoleChannelRegexReplacement`[🔗](https://config.granny.dev/config/DiscordConsoleChannelRegexReplacement)
 What the Regex-Filter matches are replaced with.  
 
-#### `DiscordConsoleChannelLevels`[🔗](https://config.pkrok.me/config/DiscordConsoleChannelLevels)
+#### `DiscordConsoleChannelLevels`[🔗](https://config.granny.dev/config/DiscordConsoleChannelLevels)
 The different debug levels that are sent to the console.
 Options: `["debug", "info", "warn", "error"]`  
 
@@ -291,73 +291,73 @@ Options: `["debug", "info", "warn", "error"]`
 ### DiscordChatChannelConsoleCommand:
 These options control the ability to say "!c kick Notch", or whatever the prefix is to run a command, as the console, from a registered chat channel.  
 
-#### `DiscordChatChannelConsoleCommandEnabled`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandEnabled)
+#### `DiscordChatChannelConsoleCommandEnabled`[🔗](https://config.granny.dev/config/DiscordChatChannelConsoleCommandEnabled)
 If this feature is enabled at all. Set to false to disable.  
 
-#### `DiscordChatChannelConsoleCommandNotifyErrors`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandNotifyErrors)
+#### `DiscordChatChannelConsoleCommandNotifyErrors`[🔗](https://config.granny.dev/config/DiscordChatChannelConsoleCommandNotifyErrors)
 Whether or not to send a user who tries to run a command without permission a message that they don't have permission.  
 
-#### `DiscordChatChannelConsoleCommandPrefix`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandPrefix)
+#### `DiscordChatChannelConsoleCommandPrefix`[🔗](https://config.granny.dev/config/DiscordChatChannelConsoleCommandPrefix)
 Prefix to use for console commands in the chat channel.  
 
-#### `DiscordChatChannelConsoleCommandRolesAllowed`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandRolesAllowed)
+#### `DiscordChatChannelConsoleCommandRolesAllowed`[🔗](https://config.granny.dev/config/DiscordChatChannelConsoleCommandRolesAllowed)
 List of roles for which this feature is enabled. If you don't want anyone to be able to use it, set DiscordChatChannelConsoleCommandEnabled to false.  
 
-#### `DiscordChatChannelConsoleCommandWhitelist`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandWhitelist)
+#### `DiscordChatChannelConsoleCommandWhitelist`[🔗](https://config.granny.dev/config/DiscordChatChannelConsoleCommandWhitelist)
 List of commands that can be run using the prefix set in DiscordChatChannelConsoleCommandPrefix and the command, e.g. `!c tps`  
 
-#### `DiscordChatChannelConsoleCommandWhitelistBypassRoles`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandWhitelistBypassRoles)
+#### `DiscordChatChannelConsoleCommandWhitelistBypassRoles`[🔗](https://config.granny.dev/config/DiscordChatChannelConsoleCommandWhitelistBypassRoles)
 List of roles which can bypass the whitelist, e.g. execute any command. Set to [] to disable.  
 
-#### `DiscordChatChannelConsoleCommandWhitelistActsAsBlacklist`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandWhitelistActsAsBlacklist)
+#### `DiscordChatChannelConsoleCommandWhitelistActsAsBlacklist`[🔗](https://config.granny.dev/config/DiscordChatChannelConsoleCommandWhitelistActsAsBlacklist)
 Whether or not to use the whitelist in blacklist mode, e.g. all commands except for listed ones can be run.  
 
-#### `DiscordChatChannelConsoleCommandExpiration`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandExpiration)
+#### `DiscordChatChannelConsoleCommandExpiration`[🔗](https://config.granny.dev/config/DiscordChatChannelConsoleCommandExpiration)
 Time in seconds until the response to a command is automatically removed. Set to 0 to disable.  
 
-#### `DiscordChatChannelConsoleCommandExpirationDeleteRequest`[🔗](https://config.pkrok.me/config/DiscordChatChannelConsoleCommandExpirationDeleteRequest)
+#### `DiscordChatChannelConsoleCommandExpirationDeleteRequest`[🔗](https://config.granny.dev/config/DiscordChatChannelConsoleCommandExpirationDeleteRequest)
 Whether or not to also remove the original, user-sent command as well.  
 
 ---
 
 ### DiscordChatChannelListCommand:  
-#### `DiscordChatChannelListCommandEnabled`[🔗](https://config.pkrok.me/config/DiscordChatChannelListCommandEnabled)
+#### `DiscordChatChannelListCommandEnabled`[🔗](https://config.granny.dev/config/DiscordChatChannelListCommandEnabled)
 Whether or not this command is enabled.
-#### `DiscordChatChannelListCommandMessage`[🔗](https://config.pkrok.me/config/DiscordChatChannelListCommandMessage)
+#### `DiscordChatChannelListCommandMessage`[🔗](https://config.granny.dev/config/DiscordChatChannelListCommandMessage)
 The required message for the playerlist to be sent.  
 
-#### `DiscordChatChannelListCommandExpiration`[🔗](https://config.pkrok.me/config/DiscordChatChannelListCommandExpiration)
+#### `DiscordChatChannelListCommandExpiration`[🔗](https://config.granny.dev/config/DiscordChatChannelListCommandExpiration)
 Time in seconds until the playerlist-message is going to be deleted again. Set to 0 to disable.
-#### `DiscordChatChannelListCommandExpirationDeleteRequest`[🔗](https://config.pkrok.me/config/DiscordChatChannelListCommandExpirationDeleteRequest)
+#### `DiscordChatChannelListCommandExpirationDeleteRequest`[🔗](https://config.granny.dev/config/DiscordChatChannelListCommandExpirationDeleteRequest)
 hether or not the requesting message should be deleted as well.
 
 ---
 
 ### DiscordChatChannel:  
-#### `DiscordChatChannelBlockedPhrases`[🔗](https://config.pkrok.me/config/DiscordChatChannelBlockedPhrases)
+#### `DiscordChatChannelBlockedPhrases`[🔗](https://config.granny.dev/config/DiscordChatChannelBlockedPhrases)
 DiscordSRV will not process messages that include these phrases  
 
-#### `DiscordChatChannelCutPhrases`[🔗](https://config.pkrok.me/config/DiscordChatChannelCutPhrases)
+#### `DiscordChatChannelCutPhrases`[🔗](https://config.granny.dev/config/DiscordChatChannelCutPhrases)
 These phrases will be removed before being sent to Discord  
 
-#### `DiscordChatChannelRegex`[🔗](https://config.pkrok.me/config/DiscordChatChannelRegex)
+#### `DiscordChatChannelRegex`[🔗](https://config.granny.dev/config/DiscordChatChannelRegex)
 Filter what gets sent from Discord->Minecraft using Regex  
 
-#### `DiscordChatChannelRegexReplacement`[🔗](https://config.pkrok.me/config/DiscordChatChannelRegexReplacement)
+#### `DiscordChatChannelRegexReplacement`[🔗](https://config.granny.dev/config/DiscordChatChannelRegexReplacement)
 Regex replacement for above  
 
 ---
 
 ### ChannelTopicUpdater:  
-#### `ChannelTopicUpdaterChannelTopicsAtShutdownEnabled`[🔗](https://config.pkrok.me/config/ChannelTopicUpdaterChannelTopicsAtShutdownEnabled)
+#### `ChannelTopicUpdaterChannelTopicsAtShutdownEnabled`[🔗](https://config.granny.dev/config/ChannelTopicUpdaterChannelTopicsAtShutdownEnabled)
 whether or not the channel topics should be changed at server shutdown. set to false to disable  
 
-#### `ChannelTopicUpdaterRateInMinutes`[🔗](https://config.pkrok.me/config/ChannelTopicUpdaterRateInMinutes)
+#### `ChannelTopicUpdaterRateInMinutes`[🔗](https://config.granny.dev/config/ChannelTopicUpdaterRateInMinutes)
 amount of minutes between automatically updating the channel topics with fresh information. [Minimum is 5 minutes, which was suggested by a Discord Developer](../issues/238).  
 
 ---
 
-### `DiscordCannedResponses`[🔗](https://config.pkrok.me/config/DiscordCannedResponses)
+### `DiscordCannedResponses`[🔗](https://config.granny.dev/config/DiscordCannedResponses)
 These are commands that will be sent as a reply in the channel it was ran in. 
 Syntax is `{"TRIGGER": "RESPONSE", "TRIGGER": "RESPONSE", ...}` If you do not want any canned responses, set this to just `{}`.
 PlaceholderAPI placeholders are supported for the values  
@@ -365,53 +365,53 @@ PlaceholderAPI placeholders are supported for the values
 ---
 
 ### MinecraftDiscordAccount:  
-#### `MinecraftDiscordAccountLinkedConsoleCommands`[🔗](https://config.pkrok.me/config/MinecraftDiscordAccountLinkedConsoleCommands)
+#### `MinecraftDiscordAccountLinkedConsoleCommands`[🔗](https://config.granny.dev/config/MinecraftDiscordAccountLinkedConsoleCommands)
 commands to run when an account is linked
-#### `MinecraftDiscordAccountUnlinkedConsoleCommands`[🔗](https://config.pkrok.me/config/MinecraftDiscordAccountUnlinkedConsoleCommands)
+#### `MinecraftDiscordAccountUnlinkedConsoleCommands`[🔗](https://config.granny.dev/config/MinecraftDiscordAccountUnlinkedConsoleCommands)
 commands to run when an account is unlinked  
 
-#### `MinecraftDiscordAccountLinkedRoleNameToAddUserTo`[🔗](https://config.pkrok.me/config/MinecraftDiscordAccountLinkedRoleNameToAddUserTo)
+#### `MinecraftDiscordAccountLinkedRoleNameToAddUserTo`[🔗](https://config.granny.dev/config/MinecraftDiscordAccountLinkedRoleNameToAddUserTo)
 the name of a discord role to add a discord user to when they link their account  
 
-#### `MinecraftDiscordAccountLinkedSetDiscordNicknameAsInGameName`[🔗](https://config.pkrok.me/config/MinecraftDiscordAccountLinkedSetDiscordNicknameAsInGameName)
+#### `MinecraftDiscordAccountLinkedSetDiscordNicknameAsInGameName`[🔗](https://config.granny.dev/config/MinecraftDiscordAccountLinkedSetDiscordNicknameAsInGameName)
 whether or not to set the discord user's nickname to their in-game account name  
 the in-game account name will be overridden by their in-game nickname
 
-#### `MinecraftDiscordAccountLinkedAllowRelinkBySendingANewCode`[🔗](https://config.pkrok.me/config/MinecraftDiscordAccountLinkedAllowRelinkBySendingANewCode)
+#### `MinecraftDiscordAccountLinkedAllowRelinkBySendingANewCode`[🔗](https://config.granny.dev/config/MinecraftDiscordAccountLinkedAllowRelinkBySendingANewCode)
 allows sending a new code to the bot to unlink and relink with the new code  
 
 ---
 
 ### GroupRoleSynchronization:  
-#### `GroupRoleSynchronizationRoleIdsToSync`[🔗](https://config.pkrok.me/config/GroupRoleSynchronizationRoleIdsToSync)
+#### `GroupRoleSynchronizationRoleIdsToSync`[🔗](https://config.granny.dev/config/GroupRoleSynchronizationRoleIdsToSync)
 these are Discord role IDs that you want to be synchronized from Minecraft to Discord. If a role ID is not here, the permission for it (discordsrv.sync.[role id]) will not work. To get your Discord guild's role IDs, run "/discord debug" and look at the first section or right click on a role in someone's profile  
 
-#### `GroupRoleSynchronizationCycleTime`[🔗](https://config.pkrok.me/config/GroupRoleSynchronizationCycleTime)
+#### `GroupRoleSynchronizationCycleTime`[🔗](https://config.granny.dev/config/GroupRoleSynchronizationCycleTime)
 amount of minutes between repeatedly triggering synchronization for all online players  
 
-#### `GroupRoleSynchronizationRemoveRolesOnUnlink`[🔗](https://config.pkrok.me/config/GroupRoleSynchronizationRemoveRolesOnUnlink)
+#### `GroupRoleSynchronizationRemoveRolesOnUnlink`[🔗](https://config.granny.dev/config/GroupRoleSynchronizationRemoveRolesOnUnlink)
 whether or not to remove synced roles from a Discord user when unlinking accounts  
 
 ---
 
 ### ServerWatchdog:  
-#### `ServerWatchdogEnabled`[🔗](https://config.pkrok.me/config/ServerWatchdogEnabled)
+#### `ServerWatchdogEnabled`[🔗](https://config.granny.dev/config/ServerWatchdogEnabled)
 whether or not the watchdog is enabled at all  
-#### `ServerWatchdogTimeout`[🔗](https://config.pkrok.me/config/ServerWatchdogTimeout)
+#### `ServerWatchdogTimeout`[🔗](https://config.granny.dev/config/ServerWatchdogTimeout)
 time in seconds that need to elapse before the watchdog takes action (Spigot's crash detection uses 60 for this) the minimum for this value is 10  
-#### `ServerWatchdogMessageCount`[🔗](https://config.pkrok.me/config/ServerWatchdogMessageCount)
+#### `ServerWatchdogMessageCount`[🔗](https://config.granny.dev/config/ServerWatchdogMessageCount)
 the amount of times ServerWatchdogMessage is sent. useful if you really want to make sure you know something's up  
 
 ---
 
 ### BanSynchronization:  
-#### `BanSynchronizationDiscordToMinecraft`[🔗](https://config.pkrok.me/config/BanSynchronizationDiscordToMinecraft)
+#### `BanSynchronizationDiscordToMinecraft`[🔗](https://config.granny.dev/config/BanSynchronizationDiscordToMinecraft)
 whether or not to ban people on the Minecraft server if they get banned from the Discord server  
 
-#### `BanSynchronizationDiscordToMinecraftReason`[🔗](https://config.pkrok.me/config/BanSynchronizationDiscordToMinecraftReason)
+#### `BanSynchronizationDiscordToMinecraftReason`[🔗](https://config.granny.dev/config/BanSynchronizationDiscordToMinecraftReason)
 the message to be used as the ban reason for banning players from the Minecraft server  
 
-#### `BanSynchronizationMinecraftToDiscord`[🔗](https://config.pkrok.me/config/BanSynchronizationMinecraftToDiscord)
+#### `BanSynchronizationMinecraftToDiscord`[🔗](https://config.granny.dev/config/BanSynchronizationMinecraftToDiscord)
 whether or not to ban people on the Discord server if they get banned from the Minecraft server  
 
 ---

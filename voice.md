@@ -19,23 +19,23 @@ Clicking on `🔗` will lead you to the exact line it's located at in the config
 
 ---
 
-### `Voice enabled`[🔗](https://config.pkrok.me/voice/Voice%20enabled)
+### `Voice enabled`[🔗](https://config.granny.dev/voice/Voice%20enabled)
 Enables/Disables the voice module.
-### `Tick speed`[🔗](https://config.pkrok.me/voice/Tick%20speed)
+### `Tick speed`[🔗](https://config.granny.dev/voice/Tick%20speed)
 The tick delay between network updates.
-### `Voice category`[🔗](https://config.pkrok.me/voice/Voice%20category)
+### `Voice category`[🔗](https://config.granny.dev/voice/Voice%20category)
 The category that will handle voice channels in
-### `Lobby channel`[🔗](https://config.pkrok.me/voice/Lobby%20channel)
+### `Lobby channel`[🔗](https://config.granny.dev/voice/Lobby%20channel)
 The voice channel (inside the voice category) that people will be moved to  
 
 ---
 
-### `Network`[🔗](https://config.pkrok.me/voice/Network)
-#### `Strength`[🔗](https://config.pkrok.me/voice/Strength)
+### `Network`[🔗](https://config.granny.dev/voice/Network)
+#### `Strength`[🔗](https://config.granny.dev/voice/Strength)
 Maximum distance between players in order to be connected.
-#### `Falloff`[🔗](https://config.pkrok.me/voice/Falloff)
+#### `Falloff`[🔗](https://config.granny.dev/voice/Falloff)
 Once a player has joined a network, they can be `Strength` + `Falloff` blocks away from the other player before being disconnected.
-#### `Allow voice activation detection`[🔗](https://config.pkrok.me/voice/Allow%20voice%20activation%20detection)
+#### `Allow voice activation detection`[🔗](https://config.granny.dev/voice/Allow%20voice%20activation%20detection)
 Whether or not to allow VAD in voice channels.  
 
 ---

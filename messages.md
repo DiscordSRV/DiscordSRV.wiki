@@ -54,11 +54,11 @@ Placeholders:
 * `%toprolecolor%` The approximate color of that role defined in **`DiscordChatChannelColorTranslations`** [&4]
 * `%username%` The user's username/nickname if set [scarsz]
 * `%channelname%` The name of the Discord channel the message is coming from. []
-#### `DiscordToMinecraftChatMessageFormat`[🔗](https://config.pkrok.me/messages/DiscordToMinecraftChatMessageFormat)
+#### `DiscordToMinecraftChatMessageFormat`[🔗](https://config.granny.dev/messages/DiscordToMinecraftChatMessageFormat)
 The format used when sending messages from Discord to Minecraft.
-#### `DiscordToMinecraftChatMessageFormatNoRole`[🔗](https://config.pkrok.me/messages/DiscordToMinecraftChatMessageFormatNoRole)
+#### `DiscordToMinecraftChatMessageFormatNoRole`[🔗](https://config.granny.dev/messages/DiscordToMinecraftChatMessageFormatNoRole)
 The format used when sending messages from Discord to Minecraft for the user with no roles.
-#### `DiscordToMinecraftAllRolesSeparator`[🔗](https://config.pkrok.me/messages/DiscordToMinecraftAllRolesSeparator)
+#### `DiscordToMinecraftAllRolesSeparator`[🔗](https://config.granny.dev/messages/DiscordToMinecraftAllRolesSeparator)
 The separator used in between roles in `%allroles%`
 
 ---
@@ -73,14 +73,14 @@ Placeholders (PlaceholderAPI supported):
 * `%worldalias%` alias of world player is in via Multiverse-Core
 * `%date%` current date & time
 * `%channelname%` the name of the channel that the message was sent in, if the message was sent in a channel at all
-#### `MinecraftChatToDiscordMessageFormat`[🔗](https://config.pkrok.me/messages/MinecraftChatToDiscordMessageFormat)
+#### `MinecraftChatToDiscordMessageFormat`[🔗](https://config.granny.dev/messages/MinecraftChatToDiscordMessageFormat)
 the format used when sending messages from Minecraft to Discord.
-#### `MinecraftChatToDiscordMessageFormatNoPrimaryGroup`[🔗](https://config.pkrok.me/messages/MinecraftChatToDiscordMessageFormatNoPrimaryGroup)
+#### `MinecraftChatToDiscordMessageFormatNoPrimaryGroup`[🔗](https://config.granny.dev/messages/MinecraftChatToDiscordMessageFormatNoPrimaryGroup)
 used in place of `MinecraftChatToDiscordMessageFormat` when no primary group for the player was found.
 
 ---
 
-### `ChatChannelHookMessageFormat`[🔗](https://config.pkrok.me/messages/ChatChannelHookMessageFormat)
+### `ChatChannelHookMessageFormat`[🔗](https://config.granny.dev/messages/ChatChannelHookMessageFormat)
 This is a special message that's only used when a supported chat channel plugin is hooked.
 It modifies what the message would be like in-game to include information related to the channel the message is from.  
 Placeholders:
@@ -88,13 +88,13 @@ Placeholders:
 * `%channelname%` the literal name of the channel, usually the name only the server sees internally
 * `%channelnickname%` the formal nickname of the channel, usually the name of the channel that players see
 * `%message%` the message after processing through `DiscordToMinecraftChatMessageFormat`/`DiscordToMinecraftChatMessageFormatNoRole`
-### `DiscordConsoleChannelFormat`[🔗](https://config.pkrok.me/messages/DiscordConsoleChannelFormat)
+### `DiscordConsoleChannelFormat`[🔗](https://config.granny.dev/messages/DiscordConsoleChannelFormat)
 This is the format used when sending a line from the console to the console channel, if enabled  
 Placeholders:
 * `%date%` current date & time
 * `%level%` message severity level
 * `%line%` line from the console  
-### `DiscordChatChannelConsoleCommandNotifyErrorsFormat`[🔗](https://config.pkrok.me/messages/DiscordChatChannelConsoleCommandNotifyErrorsFormat)
+### `DiscordChatChannelConsoleCommandNotifyErrorsFormat`[🔗](https://config.granny.dev/messages/DiscordChatChannelConsoleCommandNotifyErrorsFormat)
 Used when an error occurs with permissions for the player to run the command, not an error running the command itself. This is sent as a PM to the user.  
 Placeholders:
 * `%user%` the name of the user that tried running the command.
@@ -103,11 +103,11 @@ Placeholders:
 ---
 
 ### DiscordChatChannelListCommand [Format]:
-#### `DiscordChatChannelListCommandFormatOnlinePlayers`[🔗](https://config.pkrok.me/messages/DiscordChatChannelListCommandFormatOnlinePlayers)
+#### `DiscordChatChannelListCommandFormatOnlinePlayers`[🔗](https://config.granny.dev/messages/DiscordChatChannelListCommandFormatOnlinePlayers)
 the message at the beginning of the list, before all of the player names.
-#### `DiscordChatChannelListCommandFormatNoOnlinePlayers`[🔗](https://config.pkrok.me/messages/DiscordChatChannelListCommandFormatNoOnlinePlayers)
+#### `DiscordChatChannelListCommandFormatNoOnlinePlayers`[🔗](https://config.granny.dev/messages/DiscordChatChannelListCommandFormatNoOnlinePlayers)
 used instead for when no players are online
-#### `DiscordChatChannelListCommandPlayerFormat`[🔗](https://config.pkrok.me/messages/DiscordChatChannelListCommandPlayerFormat)
+#### `DiscordChatChannelListCommandPlayerFormat`[🔗](https://config.granny.dev/messages/DiscordChatChannelListCommandPlayerFormat)
 the format of how each player should appear in the list  
 Placeholders (PlaceholderAPI supported):
 * `%username%`:     raw player username
@@ -115,7 +115,7 @@ Placeholders (PlaceholderAPI supported):
 * `%primarygroup%`: the name of the user's primary group
 * `%world%`:        name of world player is in
 * `%worldalias%`:   alias of world player is in via Multiverse-Core  
-#### `DiscordChatChannelListCommandAllPlayersSeparator`[🔗](https://config.pkrok.me/messages/DiscordChatChannelListCommandAllPlayersSeparator)
+#### `DiscordChatChannelListCommandAllPlayersSeparator`[🔗](https://config.granny.dev/messages/DiscordChatChannelListCommandAllPlayersSeparator)
 the separator used in between players  
 
 ---
@@ -125,19 +125,19 @@ Placeholders (PlaceholderAPI supported):
 * `%displayname%` display name from things like nicknames
 * `%username%` raw player username
 * `%date%` current date & time
-#### `MinecraftPlayerJoinMessageFormat`[🔗](https://config.pkrok.me/messages/MinecraftPlayerJoinMessageFormat)
+#### `MinecraftPlayerJoinMessageFormat`[🔗](https://config.granny.dev/messages/MinecraftPlayerJoinMessageFormat)
 * `%message%` join message as seen in-game
 The message that gets broadcasted when a player joins the server.
-#### `MinecraftPlayerFirstJoinMessageFormat`[🔗](https://config.pkrok.me/messages/MinecraftPlayerFirstJoinMessageFormat)
+#### `MinecraftPlayerFirstJoinMessageFormat`[🔗](https://config.granny.dev/messages/MinecraftPlayerFirstJoinMessageFormat)
 * `%message%` join message as seen in-game
 The message that gets broadcasted when a player joins for the first time.
-#### `MinecraftPlayerLeaveMessageFormat`[🔗](https://config.pkrok.me/messages/MinecraftPlayerLeaveMessageFormat)
+#### `MinecraftPlayerLeaveMessageFormat`[🔗](https://config.granny.dev/messages/MinecraftPlayerLeaveMessageFormat)
 The message that gets broadcasted when a player leaves.
-#### `MinecraftPlayerDeathMessageFormat`[🔗](https://config.pkrok.me/messages/MinecraftPlayerDeathMessageFormat)
+#### `MinecraftPlayerDeathMessageFormat`[🔗](https://config.granny.dev/messages/MinecraftPlayerDeathMessageFormat)
 The message that gets broadcasted on player death.  
 Placeholder specific to this option:
 * `%deathmessage%` Raw death message.  
-#### `MinecraftPlayerAchievementMessagesFormat`[🔗](https://config.pkrok.me/messages/MinecraftPlayerAchievementMessagesFormat)
+#### `MinecraftPlayerAchievementMessagesFormat`[🔗](https://config.granny.dev/messages/MinecraftPlayerAchievementMessagesFormat)
 The message that gets broadcasted when a player gets an achievement.
 Placeholder specific to this option:
 * `%achievement%` Title of the achievement/advancement.  
@@ -163,46 +163,46 @@ Placeholders:
 * `%totalmemorygb%` total memory of the JVM in GB
 * `%maxmemorygb%` max memory of the JVM in GB
 * `%tps%` average TPS of the server
-#### `ChannelTopicUpdaterChatChannelTopicFormat`[🔗](https://config.pkrok.me/messages/ChannelTopicUpdaterChatChannelTopicFormat)
+#### `ChannelTopicUpdaterChatChannelTopicFormat`[🔗](https://config.granny.dev/messages/ChannelTopicUpdaterChatChannelTopicFormat)
 message to set the chat channel's topic to every X seconds
-#### `ChannelTopicUpdaterConsoleChannelTopicFormat`[🔗](https://config.pkrok.me/messages/ChannelTopicUpdaterConsoleChannelTopicFormat)
+#### `ChannelTopicUpdaterConsoleChannelTopicFormat`[🔗](https://config.granny.dev/messages/ChannelTopicUpdaterConsoleChannelTopicFormat)
 message to set the console channel's topic to every X seconds
-#### `ChannelTopicUpdaterChatChannelTopicAtServerShutdownFormat`[🔗](https://config.pkrok.me/messages/ChannelTopicUpdaterChatChannelTopicAtServerShutdownFormat)
+#### `ChannelTopicUpdaterChatChannelTopicAtServerShutdownFormat`[🔗](https://config.granny.dev/messages/ChannelTopicUpdaterChatChannelTopicAtServerShutdownFormat)
 message to set the chat channel's topic when the server shuts down
-#### `ChannelTopicUpdaterConsoleChannelTopicAtServerShutdownFormat`[🔗](https://config.pkrok.me/messages/ChannelTopicUpdaterConsoleChannelTopicAtServerShutdownFormat)
+#### `ChannelTopicUpdaterConsoleChannelTopicAtServerShutdownFormat`[🔗](https://config.granny.dev/messages/ChannelTopicUpdaterConsoleChannelTopicAtServerShutdownFormat)
 message to set the console channel's topic when the server shuts down  
 
 ---
 
-### `DiscordCommandFormat`[🔗](https://config.pkrok.me/messages/DiscordCommandFormat)
+### `DiscordCommandFormat`[🔗](https://config.granny.dev/messages/DiscordCommandFormat)
 This is the message sent to players when they run "/discord". It's recommended to leave command syntax as a part of this.  
 
 ---
 
 ### DiscordChatChannelServer:
-#### `DiscordChatChannelServerStartupMessage`[🔗](https://config.pkrok.me/messages/DiscordChatChannelServerStartupMessage)
+#### `DiscordChatChannelServerStartupMessage`[🔗](https://config.granny.dev/messages/DiscordChatChannelServerStartupMessage)
 message to be sent when server starts; leave blank to disable
-#### `DiscordChatChannelServerShutdownMessage`[🔗](https://config.pkrok.me/messages/DiscordChatChannelServerShutdownMessage)
+#### `DiscordChatChannelServerShutdownMessage`[🔗](https://config.granny.dev/messages/DiscordChatChannelServerShutdownMessage)
 message to be sent when server shuts down; leave blank to disable  
 
 ---
 
-### `ServerWatchdogMessage`[🔗](https://config.pkrok.me/messages/ServerWatchdogMessage)
+### `ServerWatchdogMessage`[🔗](https://config.granny.dev/messages/ServerWatchdogMessage)
 The watchdog constantly monitors the last time your server performed a game tick.
 If the time since the last tick goes above the set interval in seconds, Discord messages can be triggered.  
 Placeholders:
 * `%guildowner%` The guild owner's mention tag.
 * `%date%` The date & time when the message gets sent.  
-### `CodeGenerated`[🔗](https://config.pkrok.me/messages/CodeGenerated)  
+### `CodeGenerated`[🔗](https://config.granny.dev/messages/CodeGenerated)  
 
 Placeholders:
 * `%code%` the code generated for the player to link their account with
 * `%botname%` the name of the bot on Discord  
-### `DiscordAccountLinked`[🔗](https://config.pkrok.me/messages/DiscordAccountLinked)  
+### `DiscordAccountLinked`[🔗](https://config.granny.dev/messages/DiscordAccountLinked)  
 Placeholders:
 * `%name%` the name of the Minecraft player that the user's Discord account was linked to
 * `%uuid%` the uuid of the Minecraft player that the user's Discord account was linked to  
-### `MinecraftAccountLinked`[🔗](https://config.pkrok.me/messages/MinecraftAccountLinked)  
+### `MinecraftAccountLinked`[🔗](https://config.granny.dev/messages/MinecraftAccountLinked)  
 Placeholders:
 * `%id%` the discord id of the Discord user that the user's Minecraft account was linked to
 * `%username%` the discord name of the Discord user that the user's Minecraft account was linked to  
