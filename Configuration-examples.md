@@ -46,7 +46,7 @@ DiscordConsoleChannelRegexReplacement: ""
 [Mon, 20. Apr 2020 04:20:69 CDT INFO] Scarsz[/192.168.1.2:58076] logged in with entity id 564875 at ([world]0.0, 0.0, 0.0)
 ```
 ```yml
-DiscordConsoleChannelRegexFilter: "\\[\\/[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+:[0-9]+\\]"
+DiscordConsoleChannelRegexFilter: "\\[\\/[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+(?::[0-9]+)?\\]"
 DiscordConsoleChannelRegexReplacement: ""
 ```  
 ```css
