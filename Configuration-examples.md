@@ -19,7 +19,7 @@ Some basic "placeholders" you have to know:
 ![](https://courses.cs.washington.edu/courses/cse154/19su/lectures/lec15-regex/hidden/regex-reference.png)
 *RegEx escaping must be done with `\\` instead of `\` in config files*  
 Here are some examples to visualize how it works:  
-<b> Example 1: Block output of `/save-all` </b>  
+#### Example 1: Block output of `/save-all`  
 ```css
  >> save-all
  [Mon, 20. Apr 2020 04:20:69 CDT INFO] Saving the game (this may take a moment!)
@@ -36,12 +36,12 @@ DiscordConsoleChannelRegexReplacement: ""
 -[Mon, 20. Apr 2020 04:20:69 CDT INFO] Saved the game
 ```
 
-<b> Example 2: Hide lines which contain the string `The updater found an update:` </b>  
+#### Example 2: Hide lines which contain the string `The updater found an update:`  
 ```yml
 DiscordConsoleChannelRegexFilter: "^.*The updater found an update:.*$"
 DiscordConsoleChannelRegexReplacement: ""
 ```  
-<b> Example 3: Replace the ip address of those that join the game:</b>  
+#### Example 3: Replace the ip address of those that join the game:  
 ```css
 [Mon, 20. Apr 2020 04:20:69 CDT INFO] Scarsz[/192.168.1.2:58076] logged in with entity id 564875 at ([world]0.0, 0.0, 0.0)
 ```
