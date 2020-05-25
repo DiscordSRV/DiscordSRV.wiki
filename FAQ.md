@@ -3,6 +3,8 @@
 ***  
 ### Table of Contents
 
+>* [Minecraft chat to Discord chat doesn't work](FAQ#Minecraft-chat-to-Discord-chat-doesnt-work)
+>* [I need help with Minecraft to Discord Role synchronization](FAQ#I-need-help-with-Minecraft-to-Discord-Role-synchronization)
 >* [How can I disable a feature/message?](FAQ#how-can-i-disable-a-featuremessage)  
 >* [Is DiscordSRV compatible with BungeeCord?](FAQ#is-discordsrv-compatible-with-bungeecord)
 >* [Why won't messages send from Minecraft to Discord? I have TownyChat installed btw.](FAQ#why-wont-messages-send-from-minecraft-to-discord-i-have-townychat-installed-btw)  
@@ -12,6 +14,16 @@
 >* [The plugin crashs at serverstart reporting "java.lang.NoClassDefFoundError: com/scarsz/discordsrv/jda/managers/AccountManager"](FAQ#the-plugin-crashs-at-serverstart-reporting-javalangnoclassdeffounderror-comscarszdiscordsrvjdamanagersaccountmanager)  
 >	* [Fix for Thermos, Cauldron and early KCauldron](FAQ#fix-for-thermos-cauldron-and-early-kcauldron)  
 >	* [Fix for KCauldron](FAQ#fix-for-kcauldron)  
+
+<hr>
+
+### Minecraft chat to Discord chat doesn't work
+![DiscordSRV Minecraft -> Discord chat flowchart](images/discordsrv_mc_to_discord_debugging_flowchart.png)
+
+<hr>
+
+### I need help with Minecraft to Discord Role synchronization
+![DiscordSRV Minecraft -> Discord chat flowchart](images/discordsrv_-_diagnosing_role_synchronization_2.png)
 
 <hr>
 
