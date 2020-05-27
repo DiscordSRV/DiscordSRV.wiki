@@ -6,7 +6,7 @@
 
 > * [Basic Installation](Installation#Basic-Installation)
 > * [Voice Setup](Installation#Voice-Setup)
-> * [Linking Setup](Installation#RequireLinked4Gameplay-Setup)
+> * [Linking Setup](Installation#Linking-Setup)
 
 
 ## Basic Installation
