@@ -22,7 +22,7 @@ Under the `Settings` tab, click `Bot`, then click `Add Bot` and confirm with `Ye
 ***  
 Install the plugin by putting the DiscordSRV.jar in the `plugins` folder and restarting your server. Then open the configuration file which can be found in `plugins/DiscordSRV/config.yml`  
 > Copy the `Token` of the bot from the application page. Keep `PUBLIC BOT` unchecked so only you can invite the bot to the servers you designate.
-> ![copy bot token](images/copy_client_id.png)  
+> ![copy bot token](images/copy_token.png)  
 
 > Make sure to enable `SERVER MEMBERS INTENT` to avoid running into issues with DiscordSRV later on.
 > ![d](images/enable_server_members_intent.png)
