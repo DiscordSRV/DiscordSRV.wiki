@@ -1,5 +1,6 @@
 ### Usage/Configuration:  
 * [Installation](Installation)  
+* Configs
 	* [config](config) [(`.yml`)](../blob/master/src/main/resources/config/en.yml)  
 	* [linking](linking) [(`.yml`)](../blob/master/src/main/resources/linking/en.yml)  
 	* [messages](messages) [(`.yml`)](../blob/master/src/main/resources/messages/en.yml)  
