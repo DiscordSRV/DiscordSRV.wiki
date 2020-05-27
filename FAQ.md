@@ -14,6 +14,8 @@
 >* [The plugin crashs at serverstart reporting "java.lang.NoClassDefFoundError: com/scarsz/discordsrv/jda/managers/AccountManager"](FAQ#the-plugin-crashs-at-serverstart-reporting-javalangnoclassdeffounderror-comscarszdiscordsrvjdamanagersaccountmanager)  
 >	* [Fix for Thermos, Cauldron and early KCauldron](FAQ#fix-for-thermos-cauldron-and-early-kcauldron)  
 >	* [Fix for KCauldron](FAQ#fix-for-kcauldron)  
+>* [Only show errors in console-channel](FAQ#Only-show-errors-in-console-channel)
+>* [Block special console-output from appearing in console-channel](FAQ#Block-special-console-output-from-appearing-in-console-channel)
 
 <hr>
 
@@ -93,3 +95,51 @@ Instructions for updating to ASM5:
 3. Download SpecialSource v1.7.4 from https://repo1.maven.org/maven2/net/md-5/SpecialSource/1.7.4/SpecialSource-1.7.4.jar
 4. Copy the jar file to the `bin\net\md-5\SpecialSource\1.7-SNAPSHOT` folder  
 5. Rename the jar file you just copied to SpecialSource-1.7-SNAPSHOT.jar  
+
+***  
+
+### Only show errors in console-channel  
+If you want to use your console-channel to only inform you about problems, you can achieve that by using:
+```yml
+DiscordConsoleChannelLevels: ["error"]
+```  
+***  
+### Block special console-output from appearing in console-channel  
+DiscordSRV allows you to hide phrases from appearing in console-channel. This can be achieved by making use of [regular expressions](https://en.wikipedia.org/wiki/Regular_expression).  
+Some basic "placeholders" you have to know:  
+![](https://courses.cs.washington.edu/courses/cse154/19su/lectures/lec15-regex/hidden/regex-reference.png)
+*RegEx escaping must be done with `\\` instead of `\` in config files*  
+Here are some examples to visualize how it works:  
+#### Example 1: Block output of `/save-all`  
+```css
+ >> save-all
+ [Mon, 20. Apr 2020 04:20:69 CDT INFO] Saving the game (this may take a moment!)
+ [Mon, 20. Apr 2020 04:20:69 CDT INFO] Saved the game
+```
+```yml
+DiscordConsoleChannelRegexFilter: "^Saving\\.\\.\\.$|^Saved the game$"
+DiscordConsoleChannelRegexReplacement: ""
+```  
+
+```diff
+ >> save-all
+-[Mon, 20. Apr 2020 04:20:69 CDT INFO] Saving the game (this may take a moment!)
+-[Mon, 20. Apr 2020 04:20:69 CDT INFO] Saved the game
+```
+
+#### Example 2: Hide lines which contain the string `The updater found an update:`  
+```yml
+DiscordConsoleChannelRegexFilter: "^.*The updater found an update:.*$"
+DiscordConsoleChannelRegexReplacement: ""
+```  
+#### Example 3: Replace the ip address of those that join the game:  
+```css
+[Mon, 20. Apr 2020 04:20:69 CDT INFO] Scarsz[/192.168.1.2:58076] logged in with entity id 564875 at ([world]0.0, 0.0, 0.0)
+```
+```yml
+DiscordConsoleChannelRegexFilter: "\\[\\/[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+(?::[0-9]+)?\\]"
+DiscordConsoleChannelRegexReplacement: ""
+```  
+```css
+[Mon, 20. Apr 2020 04:20:69 CDT INFO] Scarsz logged in with entity id 564875 at ([world]0.0, 0.0, 0.0)
+```  
