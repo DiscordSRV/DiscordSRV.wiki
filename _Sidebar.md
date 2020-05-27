@@ -5,7 +5,6 @@
 	* [linking](linking) [(`.yml`)](../blob/master/src/main/resources/linking/en.yml)  
 	* [messages](messages) [(`.yml`)](../blob/master/src/main/resources/messages/en.yml)  
 	* [voice](voice) [(`.yml`)](../blob/master/src/main/resources/voice/en.yml)  
-* [Config examples](Configuration-examples)  
 * [Commands](Commands)  
 * [Permissions](Permissions)  
 ### Troubleshooting:  
