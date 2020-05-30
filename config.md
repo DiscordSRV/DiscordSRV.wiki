@@ -196,7 +196,8 @@ Sends a message on startup about our partner PebbleHost and how using our promo 
 
 ### `DisabledPluginHooks`[🔗](https://config.discordsrv.com/config/DisabledPluginHooks)
 It is highly recommended you don't mess with this option, as it can break the hooks for plugins.  
-[Available Hooks](Home#Plugins-we-hook-into)
+* [Available Hooks](Home#Plugins-we-hook-into)
+* `LuckPerms-Contexts` - more info at [LPContext](LPContext)
 ### `DiscordGameStatus`[🔗](https://config.discordsrv.com/config/DiscordGameStatus)
 This is the status "Playing ..." shown for the bot in Discord.
 Preface the status with "playing", "watching", or "listening to" to set the activity type

@@ -24,8 +24,8 @@
 
 <hr>
 
-### I need help with Minecraft to Discord Role synchronization
-![DiscordSRV Minecraft -> Discord chat flowchart](images/discordsrv_-_diagnosing_role_synchronization_2.png)
+### I need help with Minecraft group <-> Discord Role synchronization
+![DiscordSRV Minecraft Chat <-> Discord chat flowchart](images/DiscordSRV_Group_Synchronization_Debugging.png)
 
 <hr>
 

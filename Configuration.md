@@ -8,3 +8,4 @@
 >* [linking](linking)[`.yml`](../blob/master/src/main/resources/config/en.yml)
 >* [messages](messages)[`.yml`](../blob/master/src/main/resources/config/en.yml)
 >* [voice](voice)[`.yml`](../blob/master/src/main/resources/config/en.yml)
+>* [synchronization](synchronization)[`.yml`](../blob/master/src/main/resources/config/en.yml)
