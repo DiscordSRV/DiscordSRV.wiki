@@ -5,7 +5,7 @@
 ### Table of Contents
 
 > * [Basic Installation](Installation#Basic-Installation)
-> * [Group <-> Role Sync](Installation##Group---Role-Sync)
+> * [Group <-> Role Sync](Installation#Group---Role-Sync)
 > * [Voice Setup](Installation#Voice-Setup)
 > * [Linking Setup](Installation#Linking-Setup)
 
