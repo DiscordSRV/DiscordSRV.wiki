@@ -9,3 +9,4 @@
 >* [messages](messages)[`.yml`](../blob/master/src/main/resources/messages/en.yml)
 >* [voice](voice)[`.yml`](../blob/master/src/main/resources/voice/en.yml)
 >* [synchronization](synchronization)[`.yml`](../blob/master/src/main/resources/synchronization/en.yml)
+>* [alerts](alerts)[`.yml`](../blob/master/src/main/resources/alerts/en.yml)

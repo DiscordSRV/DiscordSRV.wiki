@@ -6,6 +6,7 @@
 	* [messages](messages) [(`.yml`)](../blob/master/src/main/resources/messages/en.yml)  
 	* [synchronization](synchronization)[`.yml`](../blob/master/src/main/resources/config/en.yml)
 	* [voice](voice) [(`.yml`)](../blob/master/src/main/resources/voice/en.yml)  
+	* [alerts](alerts) [(`.yml`)](../blob/master/src/main/resources/alerts/en.yml)  
 * [Commands](Commands)  
 * [Permissions](Permissions)  
 * [LuckPerms Contexts](LPContext)
