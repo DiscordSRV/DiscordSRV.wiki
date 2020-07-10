@@ -9,7 +9,9 @@
 	* [alerts](alerts) [(`.yml`)](../blob/master/src/main/resources/alerts/en.yml)  
 * [Commands](Commands)  
 * [Permissions](Permissions)  
-* [LuckPerms Contexts](LPContext)
+* Hooked plugin specific features
+	* [LuckPerms Contexts](LPContext)
+	* [PlaceholderAPI Placeholders](PAPI-Placeholders)
 ### Troubleshooting:  
 * [Frequently Asked Questions](FAQ)  
 * [Report a bug](../issues)  

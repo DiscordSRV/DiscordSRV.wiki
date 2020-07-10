@@ -31,7 +31,7 @@ _We only give support for the latest release/dev builds; please update before as
     * [`Multiverse`](https://dev.bukkit.org/projects/multiverse-core/)
 * [`Vault`](https://www.spigotmc.org/resources/vault.34315/)  
 * [`LuckPerms`](https://luckperms.net/)
-* [`PlaceholderAPI`](https://www.spigotmc.org/resources/placeholderapi.6245/)  - [DiscordSRV Expansion Placeholders](https://github.com/DiscordSRV/DiscordSRV-PlaceholderAPI-Expansion#placeholders)
+* [`PlaceholderAPI`](https://www.spigotmc.org/resources/placeholderapi.6245/)  - [DiscordSRV Expansion Placeholders](PAPI-Placeholders)
 ### Plugins that use our API:
 * [DiscordSRV StaffChat](https://www.spigotmc.org/resources/discordsrv-staff-chat.44245/)
 * [ChatControlPro](https://www.spigotmc.org/resources/chatcontrol-pro.10258/)
