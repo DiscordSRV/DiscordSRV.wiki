@@ -9,7 +9,7 @@
 	* [alerts](alerts) [(`.yml`)](../blob/master/src/main/resources/alerts/en.yml)  
 * [Commands](Commands)  
 * [Permissions](Permissions)  
-* Hooked plugin specific features
+* Hooked plugin features
 	* [LuckPerms Contexts](LPContext)
 	* [PlaceholderAPI Placeholders](PAPI-Placeholders)
 ### Troubleshooting:  
