@@ -30,16 +30,56 @@
 <hr>
 
 ### How can I disable a feature/message?
-In most cases by clearing a value in the config. `option: ""`<br>
+In most cases by clearing a value in the config. `option: ""`
+
 For example:
 ```yml
-MinecraftPlayerDeathMessageFormat: ":skull: **%deathmessage%**"
+DiscordChatChannelServerStartupMessage: ":white_check_mark: **Server has started**"
 ```
 would be
 ```yml
-MinecraftPlayerDeathMessageFormat: ""
+DiscordChatChannelServerStartupMessage: ""
 ```
-if you wanted to disable player death messages
+
+For format options with embeds, you just set `Enabled` to `false`
+
+For example:
+```diff
+MinecraftPlayerLeaveMessage:
+-  Enabled: true
+  Webhook:
+    Enable: false
+    AvatarUrl: "%botavatarurl%"
+    Name: "%botname%"
+  Content: ""
+  Embed:
+    Enabled: true
+    Color: "#ff0000"
+    Author:
+      ImageUrl: "%embedavatarurl%"
+      Name: "%username% left the server"
+      Url: ""
+    ...
+```
+would be
+```diff
+MinecraftPlayerLeaveMessage:
++  Enabled: false
+  Webhook:
+    Enable: false
+    AvatarUrl: "%botavatarurl%"
+    Name: "%botname%"
+  Content: ""
+  Embed:
+    Enabled: true
+    Color: "#ff0000"
+    Author:
+      ImageUrl: "%embedavatarurl%"
+      Name: "%username% left the server"
+      Url: ""
+    ...
+```
+
 
 <hr>
 
