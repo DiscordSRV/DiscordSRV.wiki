@@ -6,6 +6,7 @@
 >* [Minecraft chat to Discord chat doesn't work](FAQ#Minecraft-chat-to-Discord-chat-doesnt-work)
 >* [I need help with Minecraft to Discord Role synchronization](FAQ#I-need-help-with-Minecraft-to-Discord-Role-synchronization)
 >* [How can I disable a feature/message?](FAQ#how-can-i-disable-a-featuremessage)  
+>* [How can I change a notification message embed back to plain text?](FAQ#how-can-i-change-a-notification-message-embed-back-to-plain-text)  
 >* [Is DiscordSRV compatible with BungeeCord?](FAQ#is-discordsrv-compatible-with-bungeecord)
 >* [Why won't messages send from Minecraft to Discord? I have TownyChat installed btw.](FAQ#why-wont-messages-send-from-minecraft-to-discord-i-have-townychat-installed-btw)  
 >* [I reloaded the plugin/server and now it won't work.](FAQ#i-reloaded-the-pluginserver-and-now-it-wont-work)  
@@ -80,6 +81,47 @@ MinecraftPlayerLeaveMessage:
     ...
 ```
 
+<hr>
+
+### How can I change a notification message embed back to plain text?
+By moving the value in `Embed.Author.Name` to `Content` and setting `Embed.Enabled` to `false`
+
+For example:
+```diff
+MinecraftPlayerLeaveMessage:
+  Enabled: true
+  Webhook:
+    Enable: false
+    AvatarUrl: "%botavatarurl%"
+    Name: "%botname%"
+-  Content: ""
+  Embed:
+-    Enabled: true
+    Color: "#ff0000"
+    Author:
+      ImageUrl: "%embedavatarurl%"
+-      Name: "%username% left the server"
+      Url: ""
+    ...
+```
+would be
+```diff
+MinecraftPlayerLeaveMessage:
+  Enabled: false
+  Webhook:
+    Enable: false
+    AvatarUrl: "%botavatarurl%"
+    Name: "%botname%"
++  Content: "%username% left the server"
+  Embed:
++    Enabled: false
+    Color: "#ff0000"
+    Author:
+      ImageUrl: "%embedavatarurl%"
++      Name: ""
+      Url: ""
+    ...
+```
 
 <hr>
 
