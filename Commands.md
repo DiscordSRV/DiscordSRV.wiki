@@ -5,12 +5,16 @@
     <thead>
         <tr>
             <th>Command</th>
+            <th>Permission</th>
             <th>Description</th>
         </tr>
     </thead>
     <tr>
         <td>
             <div><code>/discord</code><br><code>/discordsrv</code></div>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvdiscord"><code>discordsrv.discord</code></a> (true)
         </td>
         <td>
             Shows whatever is defined for <a href="https://config.discordsrv.com/messages/DiscordCommandFormat">DiscordCommandFormat</a> in the <a href="../blob/master/src/main/resources/messages/en.yml"><code>messages.yml</code></a> file

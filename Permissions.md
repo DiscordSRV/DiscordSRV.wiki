@@ -21,6 +21,7 @@ These are super permissions that grant a bunch of standard permissions for your 
             <div>discordsrv.help</div>
             <div>discordsrv.link</div>
             <div>discordsrv.linked</div>
+            <div>discordsrv.discord</div>
         </td>
     </tr>
     <tr>
@@ -49,6 +50,11 @@ These are individual permissions that can be given or taken away to fine tune wh
         <td><b>Permission</b></td>
         <td><b>Default</b></td>
         <td><b>Description</b></td>
+    </tr>
+    <tr>
+        <td><h4>discordsrv.discord</h4></td>
+        <td>true</td>
+        <td>allows access to the <code>/discord|/discordsrv</code> command</td>
     </tr>
     <tr>
         <td><h4>discordsrv.chat</h4></td>
