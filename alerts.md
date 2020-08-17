@@ -56,26 +56,26 @@ Helpful resources for learning how to use SpEL:
 * `%placeholder%` - any PlaceholderAPI placeholders, can only use player ones when alert is for a player event
 
 ### SpEL expression examples
-- Getting a player's IP: `${player.address.address.hostAddress}`
-- Getting a player's game mode: `${player.gameMode.name()}`
-- Getting a player's linked Discord account ID: `${discordsrv.accountLinkManager.getDiscordId(player.uniqueId)}`
-- Getting the online player count: `${server.onlinePlayers.size()}`
-- Getting the status of DiscordSRV's connection to Discord: `${jda.status.name()}`
-- Checking if a player is in a specific world: `${player.world.name == 'world_the_end'}`
-- Checking if it's day in the world that the player is in: `${player.world.time > 0 && player.world.time < 13000}`
+- Getting a player's IP: `${#player.address.address.hostAddress}`
+- Getting a player's game mode: `${#player.gameMode.name()}`
+- Getting a player's linked Discord account ID: `${#discordsrv.accountLinkManager.getDiscordId(player.uniqueId)}`
+- Getting the online player count: `${#server.onlinePlayers.size()}`
+- Getting the status of DiscordSRV's connection to Discord: `${#jda.status.name()}`
+- Checking if a player is in a specific world: `${#player.world.name == 'world_the_end'}`
+- Checking if it's day in the world that the player is in: `${#player.world.time > 0 && player.world.time < 13000}`
 
 ### Available SpEL expression placeholders
-* `plugins.<plugin>` - the specified plugin instance, <ins>null if doesn't exist</ins>
-* `event` - the event that's triggering the alert <ins>if this alert is an event alert</ins>
-* `server` - the Bukkit API server instance, equivalent to Bukkit#getServer
-* `discordsrv` - the DiscordSRV plugin instance
-* `player` - the player that the event is for, <ins>if this is a player event or command</ins>
-* `sender` - the command sender, <ins>if this is a command alert</ins>
-* `command` - the full command, with no leading slash, <ins>if this is a command alert</ins>
-* `args` - the command arguments, <ins>if this is a command alert</ins>
-* `allArgs` - the command arguments as one string, <ins>if this is a command alert</ins>
-* `channel` - the destination channel for this alert
-* `jda` - DiscordSRV's JDA instance that it uses to communicate with Discord
+* `#plugins.<plugin>` - the specified plugin instance, <ins>null if doesn't exist</ins>
+* `#event` - the event that's triggering the alert <ins>if this alert is an event alert</ins>
+* `#server` - the Bukkit API server instance, equivalent to Bukkit#getServer
+* `#discordsrv` - the DiscordSRV plugin instance
+* `#player` - the player that the event is for, <ins>if this is a player event or command</ins>
+* `#sender` - the command sender, <ins>if this is a command alert</ins>
+* `#command` - the full command, with no leading slash, <ins>if this is a command alert</ins>
+* `#args` - the command arguments, <ins>if this is a command alert</ins>
+* `#allArgs` - the command arguments as one string, <ins>if this is a command alert</ins>
+* `#channel` - the destination channel for this alert
+* `#jda` - DiscordSRV's JDA instance that it uses to communicate with Discord
 
 ### Usage examples
 
