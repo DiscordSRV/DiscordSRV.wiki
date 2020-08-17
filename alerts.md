@@ -17,21 +17,20 @@ Helpful resources for learning how to use SpEL:
 >* [SpEL expression examples](#SpEL-expression-examples)
 >* [Available SpEL expression placeholders](#Available-SpEL-expression-placeholders)
 >* [Usage examples](#Usage-examples)
->    * [Plugin examples](#Plugin-examples)
->       * [Matrix](#Matrix)
->          * PlayerViolationEvent
->       * [Spartan](#Spartan)
->          * PlayerViolationEvent
->       * [Essentials](#Essentials)
->          * AfkStatusChangeEvent
->       * [SuperVanish/PremiumVanish](#SuperVanishPremiumVanish)
->          * PlayerVanishStateChangeEvent
->          * PlayerShowEvent
->          * PlayerHideEvent
->       * [VanishNoPacket](#VanishNoPacket)
->          * VanishStatusChangeEvent
->       * [Essentials](#Essentials)
->          * VanishStatusChangeEvent
+>    * [Matrix](#Matrix)
+>       * PlayerViolationEvent
+>    * [Spartan](#Spartan)
+>       * PlayerViolationEvent
+>    * [Essentials](#Essentials)
+>       * AfkStatusChangeEvent
+>    * [SuperVanish/PremiumVanish](#SuperVanishPremiumVanish)
+>       * PlayerVanishStateChangeEvent
+>       * PlayerShowEvent
+>       * PlayerHideEvent
+>    * [VanishNoPacket](#VanishNoPacket)
+>       * VanishStatusChangeEvent
+>    * [Essentials](#Essentials)
+>       * VanishStatusChangeEvent
 >    * [Command Triggers](#Command-Triggers)
 >      * [/gamemode](#gamemode)
 >      * [/me](#me)
