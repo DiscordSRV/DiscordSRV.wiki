@@ -79,11 +79,9 @@ Helpful resources for learning how to use SpEL:
 
 ### Usage examples
 
-#### Plugin examples
+#### Matrix
 
-##### Matrix
-
-###### PlayerViolationEvent
+##### PlayerViolationEvent
 Reference: https://github.com/jiangdashao/matrix-api-repo/blob/master/matrix-api/src/main/java/me/rerere/matrix/api/events/PlayerViolationEvent.java
 ```yml
 - Trigger: PlayerViolationEvent
@@ -96,9 +94,9 @@ Reference: https://github.com/jiangdashao/matrix-api-repo/blob/master/matrix-api
       ImageUrl: "{embedavatarurl}"
       Name: "{username} failed ${hackType.name().toLowerCase()} check | ${component} | vl:${violations} ping:${player.handle.ping} tps:{tps}"
 ```
-##### Spartan
+#### Spartan
 
-###### PlayerViolationEvent
+##### PlayerViolationEvent
 Reference: https://pastebin.com/raw/a8cLdjGS
 ```yml
 - Trigger: PlayerViolationEvent
@@ -112,9 +110,9 @@ Reference: https://pastebin.com/raw/a8cLdjGS
       Name: "{username} failed ${hackType.name().toLowerCase()} check | ${message} | vl:${violation} ping:${player.handle.ping} tps:{tps}"
 ```
 
-##### Essentials
+#### Essentials
 
-###### AfkStatusChangeEvent
+##### AfkStatusChangeEvent
 Reference: https://github.com/EssentialsX/Essentials/blob/2.x/Essentials/src/net/ess3/api/events/AfkStatusChangeEvent.java
 ```yml
   # Send an AFK alert when someone is AFK / is no longer AFK
@@ -124,10 +122,10 @@ Reference: https://github.com/EssentialsX/Essentials/blob/2.x/Essentials/src/net
       Color: "#869600"
       Author:
         ImageUrl: "https://crafatar.com/avatars/${#event.getAffected().getBase().getUniqueId()}?overlay"
-        Name: '${#event.value ? #event.getAffected().getName() + " is AFK" : #event.getAffected().getName() + " is no longer AFK"}'
+        Name: '${#event.getAffected().getName() + " is " + (#event.value ? "now" : "no longer") + " AFK"}'
 ```
 
-###### VanishStatusChangeEvent
+##### VanishStatusChangeEvent
 
 Reference: https://github.com/EssentialsX/Essentials/blob/2.x/Essentials/src/net/ess3/api/events/VanishStatusChangeEvent.java
 ```yml
@@ -154,9 +152,9 @@ Reference: https://github.com/EssentialsX/Essentials/blob/2.x/Essentials/src/net
         Name: '${#event.getAffected().getName() + " left the server"}'
 ```
 
-##### SuperVanish/PremiumVanish
+#### SuperVanish/PremiumVanish
 
-###### PlayerVanishStateChangeEvent
+##### PlayerVanishStateChangeEvent
 Reference: https://github.com/MyzelYam/SuperVanish/blob/master/src/main/java/de/myzelyam/api/vanish/PlayerVanishStateChangeEvent.java
 ```yml
   # Send a fake join alert if vanished
@@ -181,7 +179,7 @@ Reference: https://github.com/MyzelYam/SuperVanish/blob/master/src/main/java/de/
         ImageUrl: "https://crafatar.com/avatars/${#event.getUUID()}?overlay"
         Name: '${#server.getPlayer(#event.getUUID()).getName() + " left the server"}'
 ```
-###### PlayerShowEvent
+##### PlayerShowEvent
 Reference: https://github.com/MyzelYam/SuperVanish/blob/master/src/main/java/de/myzelyam/api/vanish/PlayerShowEvent.java
 ```yml
   # Send a fake join alert if vanished
@@ -206,9 +204,9 @@ Reference: https://github.com/MyzelYam/SuperVanish/blob/master/src/main/java/de/
         ImageUrl: "https://crafatar.com/avatars/${#event.getUUID()}?overlay"
         Name: '{player} left the server'
 ```
-##### VanishNoPacket
+#### VanishNoPacket
 
-###### VanishStatusChangeEvent
+##### VanishStatusChangeEvent
 Reference: https://github.com/mbax/VanishNoPacket/blob/master/src/main/java/org/kitteh/vanish/event/VanishStatusChangeEvent.java
 ```yml
   # Send a fake join alert if vanished
