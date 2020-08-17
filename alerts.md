@@ -13,13 +13,33 @@ Helpful resources for learning how to use SpEL:
 * https://dzone.com/articles/learn-spring-expression-language-with-examples
 
 ### Table of Contents
->* [Available Placeholders](#Available%20Placeholders)
->* [SpEL expression examples](#SpEL%20expression%20examples)
->* [Available SpEL expression placeholders](#Available%20SpEL%20expression%20placeholders)
->* [Usage examples](#Usage%20examples)
->	* [Example of sending Matrix anti-cheat messages](#Example%20of%20sending%20Matrix%20anti-cheat%20messages)
->	* [Example of sending /gamemode messages](#Example%20of%20sending%20gamemode%20messages)
->	* [Example of sending `/me` commands](#Example%20of%20sending%20me%20commands)
+>* [Available Placeholders](#Available-Placeholders)
+>* [SpEL expression examples](#SpEL-expression-examples)
+>* [Available SpEL expression placeholders](#Available-SpEL-expression-placeholders)
+>* [Usage examples](#Usage-examples)
+>    * [Plugin examples](#Plugin-examples)
+>       * [Matrix](#Matrix)
+>          * PlayerViolationEvent
+>       * [Spartan](#Spartan)
+>          * PlayerViolationEvent
+>       * [Essentials](#Essentials)
+>          * AfkStatusChangeEvent
+>       * [SuperVanish/PremiumVanish](#SuperVanishPremiumVanish)
+>          * PlayerVanishStateChangeEvent
+>          * PlayerShowEvent
+>          * PlayerHideEvent
+>       * [VanishNoPacket](#VanishNoPacket)
+>          * VanishStatusChangeEvent
+>       * [Essentials](#Essentials)
+>          * VanishStatusChangeEvent
+>    * [Command Triggers](#Command-Triggers)
+>      * [/gamemode](#gamemode)
+>      * [/me](#me)
+>    * [Social Spy](#Social-Spy)
+>      * [Private messages](#Private-messages)
+>      * [Commands](#Commands)
+>      * [Sign placement](#Sign-placement)
+
 
 
 ### Available Placeholders
@@ -60,10 +80,14 @@ Helpful resources for learning how to use SpEL:
 
 ### Usage examples
 
-#### Example of sending Matrix anti-cheat messages
+#### Plugin examples
 
+##### Matrix
+
+###### PlayerViolationEvent
+Reference: https://github.com/jiangdashao/matrix-api-repo/blob/master/matrix-api/src/main/java/me/rerere/matrix/api/events/PlayerViolationEvent.java
 ```yml
-- Trigger: Player0ViolationEvent
+- Trigger: PlayerViolationEvent
   Channel: matrix
   Conditions:
     - violations >= 5 # don't send events for players with < 5 violations
@@ -73,27 +97,227 @@ Helpful resources for learning how to use SpEL:
       ImageUrl: "{embedavatarurl}"
       Name: "{username} failed ${hackType.name().toLowerCase()} check | ${component} | vl:${violations} ping:${player.handle.ping} tps:{tps}"
 ```
+##### Spartan
 
-#### Example of sending /gamemode messages
+###### PlayerViolationEvent
+Reference: https://pastebin.com/raw/a8cLdjGS
+```yml
+- Trigger: PlayerViolationEvent
+  Channel: spartan
+  Conditions:
+    - violation >= 5 # don't send events for players with < 5 violations
+  Embed:
+    Color: "#ff0000"
+    Author:
+      ImageUrl: "{embedavatarurl}"
+      Name: "{username} failed ${hackType.name().toLowerCase()} check | ${message} | vl:${violation} ping:${player.handle.ping} tps:{tps}"
+```
+
+##### Essentials
+
+###### AfkStatusChangeEvent
+Reference: https://github.com/EssentialsX/Essentials/blob/2.x/Essentials/src/net/ess3/api/events/AfkStatusChangeEvent.java
+```yml
+  # Send an AFK alert when someone is AFK / is no longer AFK
+  - Trigger: AfkStatusChangeEvent
+    Channel: afk
+    Embed:
+      Color: "#869600"
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${#event.getAffected().getBase().getUniqueId()}?overlay"
+        Name: '${#event.value ? #event.getAffected().getName() + " is AFK" : #event.getAffected().getName() + " is no longer AFK"}'
+```
+
+###### VanishStatusChangeEvent
+
+Reference: https://github.com/EssentialsX/Essentials/blob/2.x/Essentials/src/net/ess3/api/events/VanishStatusChangeEvent.java
+```yml
+  # Send a fake join alert if vanished
+  - Trigger: VanishStatusChangeEvent
+    Channel: global
+    Conditions:
+      - '!vanishing'
+    Embed:
+      Color: "#00ff00"
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${#event.getAffected().getBase().getUniqueId()}?overlay"
+        Name: '${#event.getAffected().getName() + " joined the server"}'
+
+  # Send a fake quit alert if vanished
+  - Trigger: VanishStatusChangeEvent
+    Channel: global
+    Conditions:
+      - 'vanishing'
+    Embed:
+      Color: "#ff0000"
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${#event.getAffected().getBase().getUniqueId()}?overlay"
+        Name: '${#event.getAffected().getName() + " left the server"}'
+```
+
+##### SuperVanish/PremiumVanish
+
+###### PlayerVanishStateChangeEvent
+Reference: https://github.com/MyzelYam/SuperVanish/blob/master/src/main/java/de/myzelyam/api/vanish/PlayerVanishStateChangeEvent.java
+```yml
+  # Send a fake join alert if vanished
+  - Trigger: PlayerVanishStateChangeEvent
+    Channel: global
+    Conditions:
+      - '!vanishing'
+    Embed:
+      Color: "#00ff00"
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${#event.getUUID()}?overlay"
+        Name: '${#server.getPlayer(#event.getUUID()).getName() + " joined the server"}'
+
+  # Send a fake quit alert if vanished
+  - Trigger: PlayerVanishStateChangeEvent
+    Channel: global
+    Conditions:
+      - 'vanishing'
+    Embed:
+      Color: "#ff0000"
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${#event.getUUID()}?overlay"
+        Name: '${#server.getPlayer(#event.getUUID()).getName() + " left the server"}'
+```
+###### PlayerShowEvent
+Reference: https://github.com/MyzelYam/SuperVanish/blob/master/src/main/java/de/myzelyam/api/vanish/PlayerShowEvent.java
+```yml
+  # Send a fake join alert if vanished
+  - Trigger: PlayerShowEvent
+    Channel: global
+    Embed:
+      Color: "#00ff00"
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${#event.getUUID()}?overlay"
+        Name: '{player} joined the server'
+```
+
+###### PlayerHideEvent
+Reference: https://github.com/MyzelYam/SuperVanish/blob/master/src/main/java/de/myzelyam/api/vanish/PlayerHideEvent.java
+```yml
+  # Send a fake quit alert if vanished
+  - Trigger: PlayerHideEvent
+    Channel: global
+    Embed:
+      Color: "#ff0000"
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${#event.getUUID()}?overlay"
+        Name: '{player} left the server'
+```
+##### VanishNoPacket
+
+###### VanishStatusChangeEvent
+Reference: https://github.com/mbax/VanishNoPacket/blob/master/src/main/java/org/kitteh/vanish/event/VanishStatusChangeEvent.java
+```yml
+  # Send a fake join alert if vanished
+  - Trigger: VanishStatusChangeEvent
+    Channel: global
+    Conditions:
+      - '!vanishing'
+    Embed:
+      Color: "#00ff00"
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${#event.getPlayer().getUniqueId()}?overlay"
+        Name: '${#event.getName() + " joined the server"}'
+
+  # Send a fake quit alert if vanished
+  - Trigger: VanishStatusChangeEvent
+    Channel: global
+    Conditions:
+      - 'vanishing'
+    Embed:
+      Color: "#ff0000"
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${#event.getPlayer().getUniqueId()}?overlay"
+        Name: '${#event.getName() + " left the server"}'
+```
+
+#### Command Triggers
+
+##### /gamemode
 
 ```yml
 - Trigger: /gamemode
   Channel: gamemode
+  Conditions:
+    - '#player.hasPermission("minecraft.command.gamemode")'
   Embed:
     Color: "#ff0000"
     Author:
       ImageUrl: "{embedavatarurl}"
-      Name: "{username} changed game mode to ${player.gameMode.name().toLowerCase()}"
+      Name: "{username} changed game mode to ${#args.get(0)}"
 ```
 
-#### Example of sending `/me` commands
+##### /me
 
 ```yml
-- Trigger: /me
-  Channel: me
-  Embed:
-    Color: "#ff0000"
-    Author:
-      ImageUrl: "{embedavatarurl}"
-      Name: "*{username} ${allArgs}*"
+  - Trigger: /me
+    Channel: me
+    Conditions:
+      - '#player.hasPermission("minecraft.command.me") || #player.hasPermission("essentials.me")'
+    Embed:
+      Color: "#ff0000"
+      Author:
+        ImageUrl: "{embedavatarurl}"
+        Name: "* {username} ${#allArgs}"
+```
+
+#### Social Spy
+
+##### Private messages
+
+```yml
+  - Trigger: [/msg, /w, /m, /pm, /emsg, /epm, /tell, /etell, /whisper, /ewhisper]
+    Channel: SocialSpy
+    Embed:
+      Color: "#000001"
+      Author:
+        ImageUrl: "{embedavatarurl}"
+        Name: "[{username}> ${#allArgs}]"
+```
+
+##### Commands
+
+```yml
+  - Trigger: PlayerCommandPreprocessEvent 
+    Channel: SocialSpy
+    Conditions:
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"msg\"))"      #ignores the /msg command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"w\"))"        #ignores the /w command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"m\"))"        #ignores the /m command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"pm\"))"       #ignores the /pm command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"emsg\"))"     #ignores the /emsg command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"epm\"))"      #ignores the /epm command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"tell\"))"     #ignores the /tell command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"etell\"))"    #ignores the /etell command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"whisper\"))"  #ignores the /whisper command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"ewhisper\"))" #ignores the /ewhisper command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"r\"))"        #ignores the /r command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"er\"))"       #ignores the /er command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"reply\"))"    #ignores the /reply command
+      - "!(#command.split(\"\\s+|$\")[0].equals(\"ereply\"))"   #ignores the /ereply command
+#      - "!(#command.split(\"\\s+|$\")[0].equals(\"example\"))"   #ignores the /example command
+    Embed:
+      Color: "#000001"
+      Author:
+        ImageUrl: "{embedavatarurl}"
+        Name: '{username} issued command: /${#command}'
+```
+
+##### Sign placement
+
+```yml
+  - Trigger: SignChangeEvent
+    Channel: SocialSpy
+    Conditions:
+      - 'getLine(0) + getLine(1) + getLine(2) + getLine(3) != ""'
+    Embed:
+      Color: "#000001"
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${#event.getPlayer().getUniqueId()}?overlay"
+        Name: '${#event.getPlayer().getName()}'
+      Description: "Coord: `[${#event.getBlock().getLocation().getBlockX() + \", \" + #event.getBlock().getLocation().getBlockY() + \", \" + #event.getBlock().getLocation().getBlockZ()}]`\n```\n${#event.getLine(0)}\n${#event.getLine(1)}\n${#event.getLine(2)}\n${#event.getLine(3)}```"
 ```
