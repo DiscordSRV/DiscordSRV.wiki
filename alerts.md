@@ -188,8 +188,8 @@ Reference: https://github.com/MyzelYam/SuperVanish/blob/master/src/main/java/de/
     Embed:
       Color: "#00ff00"
       Author:
-        ImageUrl: "https://crafatar.com/avatars/${#event.getUUID()}?overlay"
-        Name: '{player} joined the server'
+        ImageUrl: "https://crafatar.com/avatars/${#player.getUniqueId()}?overlay"
+        Name: '{username} joined the server'
 ```
 
 ###### PlayerHideEvent
@@ -201,8 +201,8 @@ Reference: https://github.com/MyzelYam/SuperVanish/blob/master/src/main/java/de/
     Embed:
       Color: "#ff0000"
       Author:
-        ImageUrl: "https://crafatar.com/avatars/${#event.getUUID()}?overlay"
-        Name: '{player} left the server'
+        ImageUrl: "https://crafatar.com/avatars/${#player.getUniqueId()}?overlay"
+        Name: '{username} left the server'
 ```
 #### VanishNoPacket
 
