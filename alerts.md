@@ -23,13 +23,12 @@ Helpful resources for learning how to use SpEL:
 >       * PlayerViolationEvent
 >    * [Essentials](#Essentials)
 >       * AfkStatusChangeEvent
+>       * VanishStatusChangeEvent
 >    * [SuperVanish/PremiumVanish](#SuperVanishPremiumVanish)
 >       * PlayerVanishStateChangeEvent
 >       * PlayerShowEvent
 >       * PlayerHideEvent
 >    * [VanishNoPacket](#VanishNoPacket)
->       * VanishStatusChangeEvent
->    * [Essentials](#Essentials)
 >       * VanishStatusChangeEvent
 >    * [Command Triggers](#Command-Triggers)
 >      * [/gamemode](#gamemode)
