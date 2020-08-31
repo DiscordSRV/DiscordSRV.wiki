@@ -4,7 +4,7 @@
 
 These placeholders are only available with [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) installed. They can be accessed by other plugins that have [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) placeholder compatibility.
 
-**Currently integrated in [snapshots](https://snapshot.discordsrv.com/) with an [archived expansion](https://github.com/DiscordSRV/DiscordSRV-PlaceholderAPI-Expansion) on current [release](https://get.discordsrv.com/).**
+**Currently integrated in [snapshots](https://snapshot.discordsrv.com/). The [archived expansion](https://github.com/DiscordSRV/DiscordSRV-PlaceholderAPI-Expansion) will no longer work. Make sure you update to the latest snapshot build to have working DiscordSRV PAPI placeholders.**
 
 ### Placeholders
 
