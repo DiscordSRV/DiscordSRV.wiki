@@ -280,6 +280,8 @@ Phrases that should not be sent to the console channel
 #### `DiscordConsoleChannelRegexFilter`[🔗](https://config.discordsrv.com/config/DiscordConsoleChannelRegexFilter)
 The Regex-Filter to be applied to messages from the console sent to Discord. If you are unfamiliar with Regex, it is likely that you don't need this option.  
 
+Some examples can be found in the FAQ: [Block special console-output from appearing in console-channel](FAQ#block-special-console-output-from-appearing-in-console-channel)  
+
 #### `DiscordConsoleChannelRegexReplacement`[🔗](https://config.discordsrv.com/config/DiscordConsoleChannelRegexReplacement)
 What the Regex-Filter matches are replaced with.  
 
