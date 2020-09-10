@@ -17,6 +17,8 @@ Helpful resources for learning how to use SpEL:
 >* [SpEL expression examples](#SpEL-expression-examples)
 >* [Available SpEL expression placeholders](#Available-SpEL-expression-placeholders)
 >* [Usage examples](#Usage-examples)
+>    * [AdvancedBan](#AdvancedBan)
+>       * PunishmentEvent
 >    * [Matrix](#Matrix)
 >       * PlayerViolationEvent
 >    * [Spartan](#Spartan)
@@ -77,6 +79,20 @@ Helpful resources for learning how to use SpEL:
 * `#jda` - DiscordSRV's JDA instance that it uses to communicate with Discord
 
 ### Usage examples
+
+#### AdvancedBan
+
+##### PunishmentEvent
+Reference: https://github.com/DevLeoko/AdvancedBan/blob/master/src/main/java/me/leoko/advancedban/bukkit/event/PunishmentEvent.java
+```yml
+  - Trigger: PunishmentEvent
+    Channel: punishments
+    Embed:
+      Color: "#4287f5"
+      Author:
+        ImageUrl: "https://www.spigotmc.org/data/resource_icons/8/8695.jpg"
+        Name: "${punishment.getName()} was punished with reason: ${punishment.getReason()}"
+```
 
 #### Matrix
 
