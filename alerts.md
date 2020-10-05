@@ -21,6 +21,8 @@ Helpful resources for learning how to use SpEL:
 >       * PunishmentEvent
 >    * [Matrix](#Matrix)
 >       * PlayerViolationEvent
+>    * [MythicMobs](#MythicMobs)
+>       * MythicMobSpawnEvent
 >    * [Spartan](#Spartan)
 >       * PlayerViolationEvent
 >    * [Essentials](#Essentials)
@@ -109,6 +111,24 @@ Reference: https://github.com/jiangdashao/matrix-api-repo/blob/master/matrix-api
       ImageUrl: "{embedavatarurl}"
       Name: "{username} failed ${hackType.name().toLowerCase()} check | ${component} | vl:${violations} ping:${player.handle.ping} tps:{tps}"
 ```
+
+#### MythicMobs
+
+##### MythicMobSpawnEvent
+Reference: https://mythicmobs.net/javadocs/io/lumine/xikage/mythicmobs/api/bukkit/events/MythicMobSpawnEvent.html
+```yml
+  # Example alert to send a message when a MythicMobs ender dragon spawns
+  - Trigger: MythicMobSpawnEvent
+    Channel: mobs
+    Conditions:
+      - 'entity.type.name() == "ENDER_DRAGON"'
+    Embed:
+      Color: "#4b064c"
+      Author:
+        ImageUrl: "https://vignette.wikia.nocookie.net/minecraft/images/0/0a/Ender_Dragon.gif/revision/latest?cb=20200819042230"
+        Name: "An ender dragon has spawned!"
+```
+
 #### Spartan
 
 ##### PlayerViolationEvent
