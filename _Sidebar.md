@@ -28,4 +28,5 @@
 * [DiscordSRV on Discord](https://discordsrv.com/discord)  
 * [DiscordSRV on SpigotMC](https://www.spigotmc.org/resources/discordsrv.18494/)  
 * [DiscordSRV on BukkitDev](https://dev.bukkit.org/projects/discordsrv)  
+
 ![DiscordSRV Logo](http://i.imgur.com/VTJtlli.png)  
