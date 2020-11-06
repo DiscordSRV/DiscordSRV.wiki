@@ -175,6 +175,20 @@
             Reloads the plugin. (Some changes require a server restart.)
         </td>
     </tr>
+    <tr>
+        <td>
+            <div><h4><code>resync</code></h4></div>
+        </td>
+        <td>
+            <!-- comment -->
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvresync"><code>discordsrv.resync</code></a> (op)
+        </td>
+        <td>
+            Triggers group synchronization (requires synchronization.yml)
+        </td>
+    </tr>
 </table>
 
 ## Deprecated Commands  

@@ -38,6 +38,8 @@ These are super permissions that grant a bunch of standard permissions for your 
             <div>discordsrv.linked.others</div>
             <div>discordsrv.unlink</div>
             <div>discordsrv.unlink.others</div>
+            <div>discordsrv.groupsyncwithcommands</div>
+            <div>discordsrv.resync</div>
         </td>
     </tr>
 </table>
@@ -125,6 +127,16 @@ These are individual permissions that can be given or taken away to fine tune wh
         <td><h4>discordsrv.linked.others</h4></td>
         <td>op</td>
         <td>whether or not the player is able to check what Discord account other Minecraft accounts are linked to</td>
+    </tr>
+    <tr>
+        <td><h4>discordsrv.groupsyncwithcommands</h4></td>
+        <td>op</td>
+        <td>whether or not the player can run a permission plugin command to force group sync to occur</td>
+    </tr>
+    <tr>
+        <td><h4>discordsrv.resync</h4></td>
+        <td>op</td>
+        <td>whether or not the player can run /discord resync to force a resync of all groups/roles</td>
     </tr>
     <tr>
         <td><h4>discordsrv.sync.&lt;RoleID&gt;</h4></td>
