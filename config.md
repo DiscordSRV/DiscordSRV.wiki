@@ -201,8 +201,8 @@ It is highly recommended you don't mess with this option, as it can break the ho
 ### `DiscordGameStatus`[🔗](https://config.discordsrv.com/config/DiscordGameStatus)
 This is the status "Playing ..." shown for the bot in Discord.
 Preface the status with "playing", "watching", or "listening to" to set the activity type
-Can be a single, static value, or cycle through multiple different options
-PlaceholderAPI placeholders are supported
+Can be a single, static value, or cycle through multiple different options.
+[PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) are supported.
 
 ```yaml
 DiscordGameStatus: "Minecraft" # The activity type is "playing" by default if not defined
@@ -212,6 +212,10 @@ DiscordGameStatus: "playing Minecraft"
 ```
 ```yaml
 DiscordGameStatus: ["playing Minecraft","watching yourip.changeme.com", "listening to a song"]
+```
+Example using [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) to show amount of online players (first one shows all, second one excludes the ones having the permission `discordsrv.hidden`). For this example you have to run `/papi ecloud download PlayerList` once to install the [required PlaceholderAPI extension](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#list-players).
+```yaml
+DiscordGameStatus: ["watching %playerlist_online,normal,yes,amount% players", "playing with %playerlist_online,perm,no,amount,discordsrv.hidden% players"]
 ```
 
 ### `StatusUpdateRateInMinutes`[🔗](https://config.discordsrv.com/config/StatusUpdateRateInMinutes)  
