@@ -169,10 +169,10 @@
             <!-- comment -->
         </td>
         <td>
-            <a href="../wiki/Permissions#discordsrvdebug"><code>discordsrv.debug</code></a> (op)
+            <a href="../wiki/Permissions#discordsrvresync"><code>discordsrv.resync</code></a> (op)
         </td>
         <td>
-            Sends information used for debugging to <a href="https://bin.scarsz.me">Scarsz' encrypted bin</a> and returns a debug link. If you need help with DiscordSRV, visit our <a href="https://discordsrv.com/discord">Discord server</a> and send us the link in the <code>#support</code> channel with a description of your problem.
+            Resynchronizes all groups & roles. For test purposes only.
         </td>
     </tr>
     <tr>
@@ -183,10 +183,10 @@
             <!-- comment -->
         </td>
         <td>
-            <a href="../wiki/Permissions#discordsrvresync"><code>discordsrv.resync</code></a> (op)
+            <a href="../wiki/Permissions#discordsrvreload"><code>discordsrv.reload</code></a> (op)
         </td>
         <td>
-            Resynchronizes all groups & roles. For test purposes only.
+            Reloads the plugin. (Some changes require a server restart.)
         </td>
     </tr>
 </table>
