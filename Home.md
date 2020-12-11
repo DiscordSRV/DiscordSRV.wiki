@@ -1,4 +1,4 @@
-![DiscordSRV](https://camo.githubusercontent.com/9cc1efdcac8dbb65b27fce0fd960e9bb306484d3/687474703a2f2f692e696d6775722e636f6d2f56544a746c6c692e706e67)  
+![DiscordSRV](https://lol.scarsz.me/AiKvTS/Logo-filled-stroke.png)  
 
 ***  
 **Note: 🏗 This wiki is under construction.**  
