@@ -96,13 +96,13 @@
             <div><h4><code>broadcast</code><hr><code>bcast</code></h4></div>
         </td>
         <td>
-            <code>&lt;ChannelID/ChannelName> &lt;Message></code>
+            <code>&lt;#ChannelID/#ChannelName> &lt;Message></code>
         </td>
         <td>
             <a href="../wiki/Permissions#discordsrvbcast"><code>discordsrv.bcast</code></a> (op)
         </td>
         <td>
-            Broadcasts a message to the &lt;ChannelID/ChannelName> Discord channel. (Main channel by default)
+            Broadcasts a message to the &lt;#ChannelID/#ChannelName> Discord channel. (Main channel by default)
         </td>
     </tr>
     <tr>
