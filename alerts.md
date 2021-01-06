@@ -162,29 +162,29 @@ Reference: https://github.com/EssentialsX/Essentials/blob/2.x/Essentials/src/net
 
 ##### VanishStatusChangeEvent
 
-Reference: https://github.com/EssentialsX/Essentials/blob/2.x/Essentials/src/net/ess3/api/events/VanishStatusChangeEvent.java
+Reference: https://github.com/EssentialsX/Essentials/blob/2.x/Essentials/src/main/java/net/ess3/api/events/VanishStatusChangeEvent.java
 ```yml
   # Send a fake join alert if vanished
   - Trigger: VanishStatusChangeEvent
     Channel: global
     Conditions:
-      - '!vanishing'
+      - '!#event.getValue()'
     Embed:
       Color: "#00ff00"
       Author:
-        ImageUrl: "https://crafatar.com/avatars/${#event.getAffected().getBase().getUniqueId()}?overlay"
-        Name: '${#event.getAffected().getName() + " joined the server"}'
+        ImageUrl: "http://cravatar.eu/helmavatar/${#event.getAffected().getBase().getUniqueId()}"
+        Name: '${#event.getAffected().getName()} joined the server'
 
   # Send a fake quit alert if vanished
   - Trigger: VanishStatusChangeEvent
     Channel: global
     Conditions:
-      - 'vanishing'
+      - '#event.getValue()'
     Embed:
       Color: "#ff0000"
       Author:
-        ImageUrl: "https://crafatar.com/avatars/${#event.getAffected().getBase().getUniqueId()}?overlay"
-        Name: '${#event.getAffected().getName() + " left the server"}'
+        ImageUrl: "http://cravatar.eu/helmavatar/${#event.getAffected().getBase().getUniqueId()}"
+        Name: '${#event.getAffected().getName()} left the server'
 ```
 
 #### SuperVanish/PremiumVanish

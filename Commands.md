@@ -96,13 +96,13 @@
             <div><h4><code>broadcast</code><hr><code>bcast</code></h4></div>
         </td>
         <td>
-            <code>&lt;ChannelID/ChannelName> &lt;Message></code>
+            <code>&lt;#ChannelID/#ChannelName> &lt;Message></code>
         </td>
         <td>
             <a href="../wiki/Permissions#discordsrvbcast"><code>discordsrv.bcast</code></a> (op)
         </td>
         <td>
-            Broadcasts a message to the &lt;ChannelID/ChannelName> Discord channel. (Main channel by default)
+            Broadcasts a message to the &lt;#ChannelID/#ChannelName> Discord channel. (Main channel by default)
         </td>
     </tr>
     <tr>
@@ -159,6 +159,20 @@
         </td>
         <td>
             Sends information used for debugging to <a href="https://bin.scarsz.me">Scarsz' encrypted bin</a> and returns a debug link. If you need help with DiscordSRV, visit our <a href="https://discordsrv.com/discord">Discord server</a> and send us the link in the <code>#support</code> channel with a description of your problem.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <div><h4><code>resync</code></h4></div>
+        </td>
+        <td>
+            <!-- comment -->
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvresync"><code>discordsrv.resync</code></a> (op)
+        </td>
+        <td>
+            Resynchronizes all groups & roles. For test purposes only.
         </td>
     </tr>
     <tr>

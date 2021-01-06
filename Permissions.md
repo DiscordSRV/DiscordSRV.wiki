@@ -34,6 +34,7 @@ These are super permissions that grant a bunch of standard permissions for your 
             <div>discordsrv.bcast</div>
             <div>discordsrv.setpicture</div>
             <div>discordsrv.reload</div>
+            <div>discordsrv.resync</div>
             <div>discordsrv.debug</div>
             <div>discordsrv.linked.others</div>
             <div>discordsrv.unlink</div>
@@ -97,6 +98,11 @@ These are individual permissions that can be given or taken away to fine tune wh
         <td><h4>discordsrv.reload</h4></td>
         <td>op</td>
         <td>whether or not the player is able to reload DiscordSRV's configuration</td>
+    </tr>
+    <tr>
+        <td><h4>discordsrv.resync</h4></td>
+        <td>op</td>
+        <td>whether or not the player is able to manually resynchronize all groups & roles</td>
     </tr>
     <tr>
         <td><h4>discordsrv.debug</h4></td>
