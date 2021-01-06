@@ -23,7 +23,12 @@
 > 	* Experiment_WebhookChatMessageDelivery
 > 	* Experiment_WebhookChatMessageAvatarUrl
 
-[`Experiment_MCDiscordReserializer`](config#Experiment_MCDiscordReserializer) | [`PrintGuildsAndChannels`](config#PrintGuildsAndChannels) | [`ForceTLSv12`](config#ForceTLSv12) | [`PartnerPebbleHost`](config#PartnerPebbleHost) | [`DisabledPluginHooks`](config#DisabledPluginHooks) | [`DiscordGameStatus`](config#DiscordGameStatus) | [`StatusUpdateRateInMinutes`](config#StatusUpdateRateInMinutes)  
+> * [Experiment_MCDiscordReserializer...](config#Experiment_MCDiscordReserializer)
+>   * Experiment_MCDiscordReserializer_ToDiscord
+>   * Experiment_MCDiscordReserializer_ToMinecraft
+>   * Experiment_MCDiscordReserializer_InBroadcast
+
+[`Experiment_Automatic_Color_Translations`](config#Experiment_Automatic_Color_Translations) | [`PrintGuildsAndChannels`](config#PrintGuildsAndChannels) | [`ForceTLSv12`](config#ForceTLSv12) | [`PartnerPebbleHost`](config#PartnerPebbleHost) | [`DisabledPluginHooks`](config#DisabledPluginHooks) | [`DiscordGameStatus`](config#DiscordGameStatus) | [`StatusUpdateRateInMinutes`](config#StatusUpdateRateInMinutes)  
 
 > * [DiscordChatChannel..](config#DiscordChatChannel)
 > 	* DiscordChatChannelDiscordToMinecraft
@@ -182,10 +187,25 @@ Placeholders: `{uuid}, {username}`
 
 ---
 
-### `Experiment_MCDiscordReserializer`[🔗](https://config.discordsrv.com/config/Experiment_MCDiscordReserializer)
-Transforms minecraft messages formatted with format codes into Discord format, and vice versa
+### `Experiment_MCDiscordReserializer`
+Converts formatting between Discord and Minecraft (bold, italics, strikethrough, underline)
 >`Minecraft Formatting` → "Output" ← `Discord Formatting`  
 `&lHello&r &oWorld&r` → "**Hello** _World_" ← `**Hello** *World*`  
+
+### `Experiment_MCDiscordReserializer_ToDiscord`[🔗](https://config.discordsrv.com/config/Experiment_MCDiscordReserializer_ToDiscord)
+Converts minecraft messages formatted with format codes into Discord format
+
+### `Experiment_MCDiscordReserializer_ToMinecraft`[🔗](https://config.discordsrv.com/config/Experiment_MCDiscordReserializer_ToMinecraft)
+Converts discord messages formatted with format codes into the Minecraft format
+
+### `Experiment_MCDiscordReserializer_InBroadcast`[🔗](https://config.discordsrv.com/config/Experiment_MCDiscordReserializer_InBroadcast)
+Converts minecraft messages formatted with format codes into Discord format
+
+---
+
+### `Experiment_Automatic_Color_Translations`[🔗](https://config.discordsrv.com/config/Experiment_Automatic_Color_Translations)
+Automatically determines the color to use for `%toprolecolor%`. This option will be removed as soon as we start using rgb for top role colors on mainstream builds.
+
 ### `PrintGuildsAndChannels`[🔗](https://config.discordsrv.com/config/PrintGuildsAndChannels)
 Prints Guilds and Channels in the console on startup.  
 
