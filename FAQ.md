@@ -17,6 +17,7 @@
 >	* [Fix for KCauldron](FAQ#fix-for-kcauldron)  
 >* [Only show errors in console-channel](FAQ#Only-show-errors-in-console-channel)
 >* [Block special console-output from appearing in console-channel](FAQ#Block-special-console-output-from-appearing-in-console-channel)
+>* [Can we op players from the discord console?](FAQ#Can-we-op-players-from-the-discord-console)
 
 <hr>
 
@@ -186,6 +187,7 @@ If you want to use your console-channel to only inform you about problems, you c
 DiscordConsoleChannelLevels: ["error"]
 ```  
 ***  
+
 ### Block special console-output from appearing in console-channel  
 DiscordSRV allows you to hide phrases from appearing in console-channel. This can be achieved by making use of [regular expressions](https://en.wikipedia.org/wiki/Regular_expression).  
 Some basic "placeholders" you have to know:  
@@ -225,3 +227,12 @@ DiscordConsoleChannelRegexReplacement: ""
 ```css
 [Mon, 20. Apr 2020 04:20:69 CDT INFO] Scarsz logged in with entity id 564875 at ([world]0.0, 0.0, 0.0)
 ```  
+
+### Can we op players from the discord console?  
+DiscordSRV by default blacklists the use of a handful of commands through the console channel. This is done through the [DiscordConsoleChannelBlacklistedCommands](https://config.discordsrv.com/config/DiscordConsoleChannelBlacklistedCommands) option. Remove the `"op"` option to allow the command to be used.
+```yml
+# DiscordConsoleChannelBlacklistedCommands: phrases wrapped in quotation marks that users should not be able to send as commands to the console
+...
+DiscordConsoleChannelBlacklistedCommands: ["?", "op", "deop", "execute"]
+```  
+***  
