@@ -36,6 +36,7 @@ These are super permissions that grant a bunch of standard permissions for your 
             <div>discordsrv.reload</div>
             <div>discordsrv.resync</div>
             <div>discordsrv.debug</div>
+            <div>discordsrv.link.others</div>
             <div>discordsrv.linked.others</div>
             <div>discordsrv.unlink</div>
             <div>discordsrv.unlink.others</div>
@@ -113,6 +114,11 @@ These are individual permissions that can be given or taken away to fine tune wh
         <td><h4>discordsrv.link</h4></td>
         <td>true</td>
         <td>whether or not the player is able to link their Minecraft account to their Discord account</td>
+    </tr>
+    <tr>
+        <td><h4>discordsrv.link.others</h4></td>
+        <td>op</td>
+        <td>whether or not the player is able to link other people's Minecraft accounts to Discord accounts</td>
     </tr>
     <tr>
         <td><h4>discordsrv.unlink</h4></td>

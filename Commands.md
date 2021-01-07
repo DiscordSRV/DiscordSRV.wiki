@@ -135,6 +135,20 @@
     </tr>
     <tr>
         <td>
+            <div><h4><code>link</code></h4></div>
+        </td>
+        <td>
+            <code>&lt;Name/UUID> &lt;DiscordID/DiscordTag></code>
+        </td>
+        <td>
+            <a href="../wiki/Permissions#discordsrvlinkothers"><code>discordsrv.link.others</code></a> (op)
+        </td>
+        <td>
+            Link a player's Minecraft account to a Discord account.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <div><h4><code>unlink</code><hr><code>clearlinked</code></h4></div>
         </td>
         <td>
