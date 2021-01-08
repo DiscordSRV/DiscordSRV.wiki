@@ -111,13 +111,13 @@ Clicking on `🔗` will lead you to the exact line it's located at in the config
 
 ---
 
-#### `ConfigVersion`[🔗](https://config.discordsrv.com/config/ConfigVersion)
+### `ConfigVersion`[🔗](https://config.discordsrv.com/config/ConfigVersion)
 This is for the plugin to handle config updates. This is not something you should modify manually.  
 
-#### `BotToken`[🔗](https://config.discordsrv.com/config/BotToken)[¹]
+### `BotToken`[🔗](https://config.discordsrv.com/config/BotToken)[¹]
 This is the token that your bot will use to connect to DiscordSRV. You can find it at the developer page for your bot. https://discord.com/developers/applications/me  
 
-#### `Channels`[🔗](https://config.discordsrv.com/config/Channels)
+### `Channels`[🔗](https://config.discordsrv.com/config/Channels)
 This is a list of Minecraft text channels and their discord equivalent. The first channel in the list is used as the main channel. All additional messages like start/stop/join/quit/death/etc go to it.  
 All of DiscordSRV's messages will go to the first channel unless there's a channel for that type of messages defined:
 | channel name | channel defined |
