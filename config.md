@@ -119,7 +119,21 @@ This is the token that your bot will use to connect to DiscordSRV. You can find 
 
 #### `Channels`[🔗](https://config.discordsrv.com/config/Channels)
 This is a list of Minecraft text channels and their discord equivalent. The first channel in the list is used as the main channel. All additional messages like start/stop/join/quit/death/etc go to it.  
+All of DiscordSRV's messages will go to the first channel unless there's a channel for that type of messages defined:
+| channel name | channel defined |
+| :----------: | :---------- |
+| `global` | for player chat messages <br> (when not using a chat plugin) |
+| `awards` | for achievement/advancement messages |
+| `deaths` | for death messages |
+| `join` | for join messages |
+| `leave` | for leave messages |
+| `dynmap` | for dynmap messages |
+| `watchdog` | for watchdog messages |
+| `broadcasts` <br> (unless specified in the command) | for /discord broadcast |
+The first part of channel pairs is not the Discord channel name!
+
 The format is `{"Minecraft-Channel-Name": "Discord-Channel-ID"}`. If you have no special chat channel plugin installed, the default is always global. In Discord you can get a channel's ID by right clicking a channel and choosing "Copy ID" after enabling Developer Mode in `Settings → Appearance → Developer Mode`.  
+
 If you have a plugin installed that supports additional chats, you can define more than one pair of linked channels. What you can't do is have multiple "Channels" with the same ID or Channel name.  
 Example:
 ```yml
