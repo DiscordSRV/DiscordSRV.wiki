@@ -4,7 +4,7 @@
 
 ### Table of Contents
 
-[`ConfigVersion`](config#ConfigVersion) | [`BotToken`](config#BotToken)[¹] | [`Channels`](config#Channels) | [`DiscordConsoleChannelId`](config#DiscordConsoleChannelId)[¹]  
+[`ConfigVersion`](config#ConfigVersion) | [`BotToken`](config#BotToken)[¹] | [`Channels`](config#Channels) | [`DiscordConsoleChannelId`](config#DiscordConsoleChannelId)[¹]  | [`DiscordInviteLink`](config#DiscordInviteLink)  
 
 > * [Debug..](config#Debug)
 > 	* DebugLevel
@@ -143,6 +143,9 @@ Supported chat channel plugins:
 Herochat, Legendchat, LunaChat, TownyChat, UltimateChat, VentureChat, and others.  
 #### `DiscordConsoleChannelId`[🔗](https://config.discordsrv.com/config/DiscordConsoleChannelId)[¹]  
 This is the ID of the channel in which the Minecraft server console will be forwarded. It is highly recommended that you do not use the same Discord channel for chat and console!  
+
+#### `DiscordInviteLink`[🔗](https://config.discordsrv.com/config/DiscordInviteLink)  
+Invitation link shown to players when using /discord ([DiscordCommandFormat](https://config.discordsrv.com/config/DiscordCommandFormat)) and on the message shown to unlinked players when linking is enforced.  
 
 --- 
 
