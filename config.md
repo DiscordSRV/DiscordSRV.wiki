@@ -20,8 +20,10 @@
 > 	* Experiment_JdbcPassword
 
 > * [Experiment_WebhookChatMessage..](config#Experiment_WebhookChatMessage)
-> 	* Experiment_WebhookChatMessageDelivery
-> 	* Experiment_WebhookChatMessageAvatarUrl
+>   * Experiment_WebhookChatMessageDelivery
+>   * Experiment_WebhookChatMessageUsernameFormat
+>   * Experiment_WebhookChatMessageUsernameFromDiscord
+>   * Experiment_EmbedAvatarUrl
 
 > * [Experiment_MCDiscordReserializer...](config#Experiment_MCDiscordReserializer)
 >   * Experiment_MCDiscordReserializer_ToDiscord
@@ -194,13 +196,17 @@ You get the gist.
 
 ### Experiment_Webhook:
 Replaces minecraft messages with a webhook of the minecraft player's username and skin.  
-*Note: You cannot modify the webhook message format*
 
 #### `Experiment_WebhookChatMessageDelivery`[🔗](https://config.discordsrv.com/config/Experiment_WebhookChatMessageDelivery)
 Enable/disable the experimental webhook feature
-#### `Experiment_WebhookChatMessageAvatarUrl`[🔗](https://config.discordsrv.com/config/Experiment_WebhookChatMessageAvatarUrl)
+#### `Experiment_WebhookChatMessageUsernameFormat`[🔗](https://config.discordsrv.com/config/Experiment_WebhookChatMessageUsernameFormat)
+The username format when the message delivery is set to webhooks.
+Placeholders: `%displayname%, %username%`
+#### `Experiment_WebhookChatMessageUsernameFromDiscord`[🔗](https://config.discordsrv.com/config/Experiment_WebhookChatMessageUsernameFromDiscord)
+Use the discord username instead of the minecraft username if the user is linked
+#### `Experiment_EmbedAvatarUrl`[🔗](https://config.discordsrv.com/config/Experiment_EmbedAvatarUrl)
 The link to pull the player's skin from. 
-Placeholders: `{uuid}, {username}`
+Placeholders: `{uuid-nodashes}, {uuid}, {username}, {timestamp}, {size}`
 
 ---
 
