@@ -48,7 +48,7 @@ By using this plugin, you are able to give players the ability to chat in-game w
 
 This plugin has a remote console feature. You can designate a text channel for the plugin to forward console messages, which also runs all messages sent into that channel as commands by the server console (You should restrict sending this channel to a developer or high ranking role only). Due to how Discord's permissions work, you can have some server roles have access to see the console, while also not allowing them to send messages in that channel, thus creating a read-only console for trusted staff members.  
 
-Both chat and console are toggleable through the configuration file. Some options can be refreshed with `/discordsrv:discord reload` by an OP or a player with the `discordsrv.reload` permission.  
+Both chat and console are toggleable through the configuration file. Some options can be refreshed with `/discordsrv reload` by an OP or a player with the `discordsrv.reload` permission.  
 
 ## Bot Permissions
 

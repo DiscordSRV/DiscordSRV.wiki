@@ -139,7 +139,7 @@ Towny's main channel's name is usually `general`, instead of DiscordSRV's defaul
 <hr>
 
 ### I reloaded the plugin/server and now it won't work.
-Only reload the plugin using the plugin's specified reload command. (`/discordsrv:discord reload`)
+Only reload the plugin using the plugin's specified reload command. (`/discordsrv reload`)
 If that doesn't work, restart your server. Some changes need this for them to take effect.  
 **Note: Plugins made specifically for reloading/stopping/starting plugins (and the built-in server `/reload` command) can make those plugins stop working properly.**  
 
