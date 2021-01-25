@@ -11,7 +11,7 @@
 > 	* DebugJDA
 > 	* DebugJDARestActionStacks
 
-[`CancelConsoleCommandIfLoggingFailed`](config#CancelConsoleCommandIfLoggingFailed) | [`RespectChatPlugins`](config#RespectChatPlugins) | [`ForcedLanguage`](config#ForcedLanguage)  
+[`CancelConsoleCommandIfLoggingFailed`](config#CancelConsoleCommandIfLoggingFailed) | [`RespectChatPlugins`](config#RespectChatPlugins) | [`ForcedLanguage`](config#ForcedLanguage) | [`AvatarUrl`](config#AvatarUrl)  
 
 > * [Experiment_Jdbc..](config#Experiment_Jdbc)
 > 	* Experiment_JdbcAccountLinkBackend
@@ -23,21 +23,22 @@
 >   * Experiment_WebhookChatMessageDelivery
 >   * Experiment_WebhookChatMessageUsernameFormat
 >   * Experiment_WebhookChatMessageUsernameFromDiscord
->   * Experiment_EmbedAvatarUrl
+>   * Experiment_WebhookChatMessageAvatarFromDiscord
 
 > * [Experiment_MCDiscordReserializer...](config#Experiment_MCDiscordReserializer)
 >   * Experiment_MCDiscordReserializer_ToDiscord
 >   * Experiment_MCDiscordReserializer_ToMinecraft
 >   * Experiment_MCDiscordReserializer_InBroadcast
 
-[`Experiment_Automatic_Color_Translations`](config#Experiment_Automatic_Color_Translations) | [`PrintGuildsAndChannels`](config#PrintGuildsAndChannels) | [`ForceTLSv12`](config#ForceTLSv12) | [`PartnerPebbleHost`](config#PartnerPebbleHost) | [`DisabledPluginHooks`](config#DisabledPluginHooks) | [`DiscordGameStatus`](config#DiscordGameStatus) | [`StatusUpdateRateInMinutes`](config#StatusUpdateRateInMinutes)  
+[`Experiment_Automatic_Color_Translations`](config#Experiment_Automatic_Color_Translations) | [`PrintGuildsAndChannels`](config#PrintGuildsAndChannels) | [`ForceTLSv12`](config#ForceTLSv12) | [`NoopHostnameVerifier`](config#NoopHostnameVerifier) | [`ParseEmojisToNames`](config#ParseEmojisToNames) | [`MaximumAttemptsForSystemDNSBeforeUsingFallbackDNS`](config#MaximumAttemptsForSystemDNSBeforeUsingFallbackDNS) | [`DisabledPluginHooks`](config#DisabledPluginHooks) | [`VentureChatBungee`](config#VentureChatBungee) | [`EnablePresenceInformation`](config#EnablePresenceInformation) | [`DiscordGameStatus`](config#DiscordGameStatus) | [`StatusUpdateRateInMinutes`](config#StatusUpdateRateInMinutes)  
 
 > * [DiscordChatChannel..](config#DiscordChatChannel)
 > 	* DiscordChatChannelDiscordToMinecraft
 > 	* DiscordChatChannelMinecraftToDiscord
 > 	* DiscordChatChannelTruncateLength
 > 	* DiscordChatChannelTranslateMentions
-> 	* DiscordChatChannelPrefix
+> 	* DiscordChatChannelAllowedMentions
+> 	* DiscordChatChannelPrefixRequiredToProcessMessage
 > 	* DiscordChatChannelRolesAllowedToUseColorCodesInChat
 > 	* DiscordChatChannelBroadcastDiscordMessagesToConsole
 > 	* DiscordChatChannelRequireLinkedAccount
@@ -52,11 +53,9 @@
 > 	* DiscordConsoleChannelUsageLog
 > 	* DiscordConsoleChannelBlacklistActsAsWhitelist
 > 	* DiscordConsoleChannelBlacklistedCommands
-> 	* DiscordConsoleChannelDoNotSendPhrasesActsAsWhitelist
-> 	* DiscordConsoleChannelDoNotSendPhrases
-> 	* DiscordConsoleChannelRegexFilter
-> 	* DiscordConsoleChannelRegexReplacement
+> 	* DiscordConsoleChannelFilters
 > 	* DiscordConsoleChannelLevels
+> 	* DiscordConsoleChannelAllowPluginUpload
 
 > * [DiscordChatChannelConsoleCommand..](config#DiscordChatChannelConsoleCommand)	
 > 	* DiscordChatChannelConsoleCommandEnabled
@@ -76,10 +75,8 @@
 > 	* DiscordChatChannelListCommandExpirationDeleteRequest
 
 > * [DiscordChatChannel..](config#DiscordChatChannel)
-> 	* DiscordChatChannelBlockedPhrases
-> 	* DiscordChatChannelCutPhrases
-> 	* DiscordChatChannelRegex
-> 	* DiscordChatChannelRegexReplacement
+> 	* DiscordChatChannelGameFilters
+> 	* DiscordChatChannelDiscordFilters
 
 > * [ChannelTopicUpdater..](config#ChannelTopicUpdater)
 > 	* ChannelTopicUpdaterChannelTopicsAtShutdownEnabled
@@ -91,23 +88,12 @@
 > 	* MinecraftDiscordAccountLinkedConsoleCommands
 > 	* MinecraftDiscordAccountUnlinkedConsoleCommands
 > 	* MinecraftDiscordAccountLinkedRoleNameToAddUserTo
-> 	* MinecraftDiscordAccountLinkedSetDiscordNicknameAsInGameName
 > 	* MinecraftDiscordAccountLinkedAllowRelinkBySendingANewCode
-
-> * [GroupRoleSynchronization..](config#GroupRoleSynchronization)
-> 	* GroupRoleSynchronizationRoleIdsToSync
-> 	* GroupRoleSynchronizationCycleTime
-> 	* GroupRoleSynchronizationRemoveRolesOnUnlink
 
 > * [ServerWatchdog..](config#ServerWatchdog)
 > 	* ServerWatchdogEnabled
 > 	* ServerWatchdogTimeout
 > 	* ServerWatchdogMessageCount
-
-> * [BanSynchronization..](config#BanSynchronization)
-> 	* DiscordToMinecraft
-> 	* DiscordToMinecraftReason
-> 	* MinecraftToDiscord
 
 Clicking on `🔗` will lead you to the exact line it's located at in the config
 
@@ -175,6 +161,10 @@ This option makes it so if another chat plugin cancels a chat event, it doesn't 
 This option forcefully changes the language to the specified type.  
 Currently Supported Languages: `[EN,FR,DE,JA,KO,NL,ES,RU,ET,ZH]`  
 
+#### `AvatarUrl`[🔗](https://config.discordsrv.com/config/AvatarUrl)
+The link to pull the player's skin from. 
+Placeholders: `{texture}, {username}, {uuid}, {uuid-nodashes}, {size}`
+
 ---
 
 ### Experiment_Jdbc:
@@ -204,9 +194,8 @@ The username format when the message delivery is set to webhooks.
 Placeholders: `%displayname%, %username%`
 #### `Experiment_WebhookChatMessageUsernameFromDiscord`[🔗](https://config.discordsrv.com/config/Experiment_WebhookChatMessageUsernameFromDiscord)
 Use the discord username instead of the minecraft username if the user is linked
-#### `Experiment_EmbedAvatarUrl`[🔗](https://config.discordsrv.com/config/Experiment_EmbedAvatarUrl)
-The link to pull the player's skin from. 
-Placeholders: `{uuid-nodashes}, {uuid}, {username}, {timestamp}, {size}`
+#### `Experiment_WebhookChatMessageAvatarFromDiscord`[🔗](https://config.discordsrv.com/config/Experiment_WebhookChatMessageUsernameFromDiscord)
+Use the discord avatar instead of the minecraft player skin if the user is linked
 
 ---
 
@@ -233,14 +222,30 @@ Automatically determines the color to use for `%toprolecolor%`. This option will
 Prints Guilds and Channels in the console on startup.  
 
 ### `ForceTLSv12`[🔗](https://config.discordsrv.com/config/ForceTLSv12)
-Force set SSL to TLSv1.2
-### `PartnerPebbleHost`[🔗](https://config.discordsrv.com/config/PartnerPebbleHost)
-Sends a message on startup about our partner PebbleHost and how using our promo code `DiscordSRV` at checkout will give you 15% off the first three bills.  
+Force SSL to TLSv1.2
+
+### `NoopHostnameVerifier`[🔗](https://config.discordsrv.com/config/NoopHostnameVerifier)
+Returns valid hostname without making an attempt to actually validate it (insecure)
+
+### `ParseEmojisToNames`[🔗](https://config.discordsrv.com/config/ParseEmojisToNames)
+Parses emojis from unicode to aliases (😒 -> :unamused:) if enabled. Disable if you'd like to strip emojis.
+
+### `MaximumAttemptsForSystemDNSBeforeUsingFallbackDNS`[🔗](https://config.discordsrv.com/config/MaximumAttemptsForSystemDNSBeforeUsingFallbackDNS)
+Maximum amount of attempts using system DNS servers before using fallback DNS servers.
 
 ### `DisabledPluginHooks`[🔗](https://config.discordsrv.com/config/DisabledPluginHooks)
 It is highly recommended you don't mess with this option, as it can break the hooks for plugins.  
 * [Available Hooks](Home#Plugins-we-hook-into)
 * `LuckPerms-Contexts` - more info at [LPContext](LPContext)
+
+### `VentureChatBungee`[🔗](https://config.discordsrv.com/config/VentureChatBungee)
+enables VentureChat hook's BungeeCord functionality. This will allow the use of only one bot for messaging across servers.
+Keep in mind this requires at least 1 player to be online for it to work.
+
+### `EnablePresenceInformation`[🔗](https://config.discordsrv.com/config/EnablePresenceInformation)
+Enables presence information which is required for some of our PlaceholderAPI placeholders. 
+Keep in mind this requires `Presence Intent` to be enabled from the Discord developer portal.
+
 ### `DiscordGameStatus`[🔗](https://config.discordsrv.com/config/DiscordGameStatus)
 This is the status "Playing ..." shown for the bot in Discord.
 Preface the status with "playing", "watching", or "listening to" to set the activity type
@@ -278,7 +283,12 @@ Maximum length of messages from Discord to Minecraft, longer messages are going 
 
 #### `DiscordChatChannelTranslateMentions`[🔗](https://config.discordsrv.com/config/DiscordChatChannelTranslateMentions)
 Whether or not to translate mentions like @Person for Minecraft to Discord messages
-#### `DiscordChatChannelPrefix`[🔗](https://config.discordsrv.com/config/DiscordChatChannelPrefix)
+
+#### `DiscordChatChannelAllowedMentions`[🔗](https://config.discordsrv.com/config/DiscordChatChannelAllowedMentions)
+Types of mentions allowed in Minecraft to Discord messages.
+Available values: `[user, channel, emote, role, here, everyone]`
+
+#### `DiscordChatChannelPrefixRequiredToProcessMessage`[🔗](https://config.discordsrv.com/config/DiscordChatChannelPrefixRequiredToProcessMessage)
 The character(s) required at the start of a message for it to be sent from Minecraft to Discord. Set to "" to not require a prefix.  
 
 #### `DiscordChatChannelRolesAllowedToUseColorCodesInChat`[🔗](https://config.discordsrv.com/config/DiscordChatChannelRolesAllowedToUseColorCodesInChat)
@@ -319,22 +329,17 @@ If the command blacklist should be interpreted as whitelist, so that only the co
 #### `DiscordConsoleChannelBlacklistedCommands`[🔗](https://config.discordsrv.com/config/DiscordConsoleChannelBlacklistedCommands)
 The blacklisted (or whitelisted) commands for the console channel. Include commands with huge outputs (Discord messages can only be 2000 characters long), commands bypassing the security system, etc. Replace with [] to not blacklist any commands.  
 
-#### `DiscordConsoleChannelDoNotSendPhrasesActsAsWhitelist`[🔗](https://config.discordsrv.com/config/DiscordConsoleChannelDoNotSendPhrasesActsAsWhitelist)
-If the `DiscordConsoleChannelDoNotSendPhrases` is used as a whitelist. If true, only matching messages are sent.  
-
-#### `DiscordConsoleChannelDoNotSendPhrases`[🔗](https://config.discordsrv.com/config/DiscordConsoleChannelDoNotSendPhrases)
-Phrases that should not be sent to the console channel
-#### `DiscordConsoleChannelRegexFilter`[🔗](https://config.discordsrv.com/config/DiscordConsoleChannelRegexFilter)
-The Regex-Filter to be applied to messages from the console sent to Discord. If you are unfamiliar with Regex, it is likely that you don't need this option.  
+#### `DiscordConsoleChannelFilters`[🔗](https://config.discordsrv.com/config/DiscordConsoleChannelFilters)
+The Regex filter to be applied to messages from the console sent to Discord. If you are unfamiliar with Regex, it is likely that you don't need this option.  
 
 Some examples can be found in the FAQ: [Block special console-output from appearing in console-channel](FAQ#block-special-console-output-from-appearing-in-console-channel)  
-
-#### `DiscordConsoleChannelRegexReplacement`[🔗](https://config.discordsrv.com/config/DiscordConsoleChannelRegexReplacement)
-What the Regex-Filter matches are replaced with.  
 
 #### `DiscordConsoleChannelLevels`[🔗](https://config.discordsrv.com/config/DiscordConsoleChannelLevels)
 The different debug levels that are sent to the console.
 Options: `["debug", "info", "warn", "error"]`  
+
+#### `DiscordConsoleChannelAllowPluginUpload`[🔗](https://config.discordsrv.com/config/DiscordConsoleChannelAllowPluginUpload)
+Enable for the ability to upload plugins through the console channel.
 
 ---
 
@@ -384,17 +389,12 @@ hether or not the requesting message should be deleted as well.
 ---
 
 ### DiscordChatChannel:  
-#### `DiscordChatChannelBlockedPhrases`[🔗](https://config.discordsrv.com/config/DiscordChatChannelBlockedPhrases)
-DiscordSRV will not process messages that include these phrases  
 
-#### `DiscordChatChannelCutPhrases`[🔗](https://config.discordsrv.com/config/DiscordChatChannelCutPhrases)
-These phrases will be removed before being sent to Discord  
+#### `DiscordChatChannelGameFilters`[🔗](https://config.discordsrv.com/config/DiscordChatChannelGameFilters)
+Filter what gets sent from Minecraft -> Discord using Regex expressions  
 
-#### `DiscordChatChannelRegex`[🔗](https://config.discordsrv.com/config/DiscordChatChannelRegex)
-Filter what gets sent from Discord->Minecraft using Regex  
-
-#### `DiscordChatChannelRegexReplacement`[🔗](https://config.discordsrv.com/config/DiscordChatChannelRegexReplacement)
-Regex replacement for above  
+#### `DiscordChatChannelDiscordFilters`[🔗](https://config.discordsrv.com/config/DiscordChatChannelDiscordFilters)
+Filter what gets sent from Discord -> Minecraft using Regex expression  
 
 ---
 
@@ -403,7 +403,7 @@ Regex replacement for above
 whether or not the channel topics should be changed at server shutdown. set to false to disable  
 
 #### `ChannelTopicUpdaterRateInMinutes`[🔗](https://config.discordsrv.com/config/ChannelTopicUpdaterRateInMinutes)
-amount of minutes between automatically updating the channel topics with fresh information. [Minimum is 5 minutes, which was suggested by a Discord Developer](../issues/238).  
+amount of minutes between automatically updating the channel topics with fresh information. Minimum is 10 minutes because of a recent change in Discord's rate limit. Originally the [limit was 5 which was suggested by a Discord Developer](../issues/238).  
 
 ---
 
@@ -423,24 +423,8 @@ commands to run when an account is unlinked
 #### `MinecraftDiscordAccountLinkedRoleNameToAddUserTo`[🔗](https://config.discordsrv.com/config/MinecraftDiscordAccountLinkedRoleNameToAddUserTo)
 the name of a discord role to add a discord user to when they link their account  
 
-#### `MinecraftDiscordAccountLinkedSetDiscordNicknameAsInGameName`[🔗](https://config.discordsrv.com/config/MinecraftDiscordAccountLinkedSetDiscordNicknameAsInGameName)
-whether or not to set the discord user's nickname to their in-game account name  
-the in-game account name will be overridden by their in-game nickname
-
 #### `MinecraftDiscordAccountLinkedAllowRelinkBySendingANewCode`[🔗](https://config.discordsrv.com/config/MinecraftDiscordAccountLinkedAllowRelinkBySendingANewCode)
 allows sending a new code to the bot to unlink and relink with the new code  
-
----
-
-### GroupRoleSynchronization:  
-#### `GroupRoleSynchronizationRoleIdsToSync`[🔗](https://config.discordsrv.com/config/GroupRoleSynchronizationRoleIdsToSync)
-these are Discord role IDs that you want to be synchronized from Minecraft to Discord. If a role ID is not here, the permission for it (discordsrv.sync.[role id]) will not work. To get your Discord guild's role IDs, run "/discord debug" and look at the first section or right click on a role in someone's profile  
-
-#### `GroupRoleSynchronizationCycleTime`[🔗](https://config.discordsrv.com/config/GroupRoleSynchronizationCycleTime)
-amount of minutes between repeatedly triggering synchronization for all online players  
-
-#### `GroupRoleSynchronizationRemoveRolesOnUnlink`[🔗](https://config.discordsrv.com/config/GroupRoleSynchronizationRemoveRolesOnUnlink)
-whether or not to remove synced roles from a Discord user when unlinking accounts  
 
 ---
 
@@ -451,18 +435,6 @@ whether or not the watchdog is enabled at all
 time in seconds that need to elapse before the watchdog takes action (Spigot's crash detection uses 60 for this) the minimum for this value is 10  
 #### `ServerWatchdogMessageCount`[🔗](https://config.discordsrv.com/config/ServerWatchdogMessageCount)
 the amount of times ServerWatchdogMessage is sent. useful if you really want to make sure you know something's up  
-
----
-
-### BanSynchronization:  
-#### `BanSynchronizationDiscordToMinecraft`[🔗](https://config.discordsrv.com/config/BanSynchronizationDiscordToMinecraft)
-whether or not to ban people on the Minecraft server if they get banned from the Discord server  
-
-#### `BanSynchronizationDiscordToMinecraftReason`[🔗](https://config.discordsrv.com/config/BanSynchronizationDiscordToMinecraftReason)
-the message to be used as the ban reason for banning players from the Minecraft server  
-
-#### `BanSynchronizationMinecraftToDiscord`[🔗](https://config.discordsrv.com/config/BanSynchronizationMinecraftToDiscord)
-whether or not to ban people on the Discord server if they get banned from the Minecraft server  
 
 ---
 
