@@ -201,8 +201,7 @@ Here are some examples to visualize how it works:
  [Mon, 20. Apr 2020 04:20:69 CDT INFO] Saved the game
 ```
 ```yml
-DiscordConsoleChannelRegexFilter: "^Saving\\.\\.\\.$|^Saved the game$"
-DiscordConsoleChannelRegexReplacement: ""
+DiscordConsoleChannelFilters: {"^Saving\\.\\.\\.$|^Saved the game$": ""}
 ```  
 
 ```diff
@@ -213,16 +212,14 @@ DiscordConsoleChannelRegexReplacement: ""
 
 #### Example 2: Hide lines which contain the string `The updater found an update:`  
 ```yml
-DiscordConsoleChannelRegexFilter: "^.*The updater found an update:.*$"
-DiscordConsoleChannelRegexReplacement: ""
+DiscordConsoleChannelFilters: {"^.*The updater found an update:.*$": ""}
 ```  
 #### Example 3: Replace the ip address of those that join the game:  
 ```css
 [Mon, 20. Apr 2020 04:20:69 CDT INFO] Scarsz[/192.168.1.2:58076] logged in with entity id 564875 at ([world]0.0, 0.0, 0.0)
 ```
 ```yml
-DiscordConsoleChannelRegexFilter: "\\[\\/[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+(?::[0-9]+)?\\]"
-DiscordConsoleChannelRegexReplacement: ""
+DiscordConsoleChannelFilters: {"\\[\\/[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+(?::[0-9]+)?\\]": ""}
 ```  
 ```css
 [Mon, 20. Apr 2020 04:20:69 CDT INFO] Scarsz logged in with entity id 564875 at ([world]0.0, 0.0, 0.0)
