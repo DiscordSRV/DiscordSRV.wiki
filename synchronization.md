@@ -11,10 +11,12 @@
 > * [GroupRoleSynchronization](#GroupRoleSynchronization)
 > 	* GroupRoleSynchronizationGroupsAndRolesToSync
 > 	* GroupRoleSynchronizationMinecraftIsAuthoritative
+> 	* GroupRoleSynchronizationOneWay
 > 	* GroupRoleSynchronizationEnableDenyPermission
 > 	* GroupRoleSynchronizationPrimaryGroupOnly
 > 	* GroupRoleSynchronizationOnLink
 > 	* GroupRoleSynchronizationCycleTime
+> 	* GroupRoleSynchronizationCycleCompletely
 > * [BanSynchronization](#BanSynchronization)
 > 	* BanSynchronizationDiscordToMinecraft
 > 	* BanSynchronizationDiscordToMinecraftReason
@@ -40,6 +42,8 @@ these are roles/groups you'd like synchronized between Discord and Minecraft
 
 #### `GroupRoleSynchronizationMinecraftIsAuthoritative`[🔗](https://config.discordsrv.com/synchronization/GroupRoleSynchronizationMinecraftIsAuthoritative)
 whether or not Minecraft group changes override Discord role changes
+#### `GroupRoleSynchronizationOneWay`[🔗](https://config.discordsrv.com/synchronization/GroupRoleSynchronizationOneWay)
+whether or not to synchronise only one way, the way it is synchronised depends on the value of GroupRoleSynchronizationMinecraftIsAuthoritative.
 #### `GroupRoleSynchronizationEnableDenyPermission`[🔗](https://config.discordsrv.com/synchronization/GroupRoleSynchronizationEnableDenyPermission)
 whether or not discordsrv.sync.deny.<role id> permissions are enabled
 
@@ -51,6 +55,9 @@ whether or not to resync when a player links
 
 #### `GroupRoleSynchronizationCycleTime`[🔗](https://config.discordsrv.com/synchronization/GroupRoleSynchronizationCycleTime)
 amount of minutes between repeatedly triggering synchronization for all online players
+
+#### `GroupRoleSynchronizationCycleCompletely`[🔗](https://config.discordsrv.com/synchronization/GroupRoleSynchronizationCycleCompletely)
+whether or not synchronizations running on a timer should synchronize every member in the bots Discord servers
 
 ### BanSynchronization:
 #### `BanSynchronizationDiscordToMinecraft`[🔗](https://config.discordsrv.com/synchronization/BanSynchronizationDiscordToMinecraft)
