@@ -107,20 +107,6 @@
     </tr>
     <tr>
         <td>
-            <div><h4><code>setpicture</code></h4> </div>
-        </td>
-        <td>
-            <code>&lt;URL></code>
-        </td>
-        <td>
-            <a href="../wiki/Permissions#discordsrvsetpicture"><code>discordsrv.setpicture</code></a> (op)
-        </td>
-        <td>
-            Sets the avatar for the bot within Discord.
-        </td>
-    </tr>
-    <tr>
-        <td>
             <div><h4><code>linked</code></h4></div>
         </td>
         <td>

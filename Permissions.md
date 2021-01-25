@@ -32,7 +32,6 @@ These are super permissions that grant a bunch of standard permissions for your 
             <div>discordsrv.player</div>
             <div>discordsrv.updatenotification</div>
             <div>discordsrv.bcast</div>
-            <div>discordsrv.setpicture</div>
             <div>discordsrv.reload</div>
             <div>discordsrv.resync</div>
             <div>discordsrv.debug</div>
@@ -89,11 +88,6 @@ These are individual permissions that can be given or taken away to fine tune wh
         <td><h4>discordsrv.bcast</h4></td>
         <td>op</td>
         <td>whether or not the player is able to run DiscordSRV's broadcast command</td>
-    </tr>
-    <tr>
-        <td><h4>discordsrv.setpicture</h4></td>
-        <td>op</td>
-        <td>whether or not the player is able to set the bot's avatar picture</td>
     </tr>
     <tr>
         <td><h4>discordsrv.reload</h4></td>
