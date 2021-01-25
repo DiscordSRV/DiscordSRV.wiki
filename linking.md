@@ -23,7 +23,7 @@ The plugin has been removed & is no longer required, the functionality is built 
 
 
 ### Table of Contents
-[`Enabled`](linking#Enabled) | [`Listener priority`](linking#Listener-priority) | [`Listener event`](linking#Listener-event) | [`Bypass names`](linking#Bypass-names) | [`Whitelisted players bypass check`](linking#Whitelisted-players-bypass-check) | [`Not linked message`](linking#Not-linked-message)  
+[`Enabled`](linking#Enabled) | [`Listener priority`](linking#Listener-priority) | [`Listener event`](linking#Listener-event) | [`Bypass names`](linking#Bypass-names) | [`Whitelisted players bypass check`](linking#Whitelisted-players-bypass-check) | [`Check banned players`](linking#Check-banned-players) | [`Only check banned players`](linking#Only-check-banned-players) | [`Not linked message`](linking#Not-linked-message) | [`Must be in Discord server`](linking#Must-be-in-Discord-server)  
 >* [Subscriber role](linking#Subscriber-role)  
 >	* `Require subscriber role to join`  
 >	* `Subscriber roles`  
@@ -53,11 +53,28 @@ Available values are [`AsyncPlayerPreLoginEvent`,`PlayerLoginEvent`]
 Minecraft IGNs to always allow (overrides)
 ### `Whitelisted players bypass check`[🔗](https://config.discordsrv.com/linking/Whitelisted%20players%20bypass%20check)
 Whether to bypass players listed in the vanilla whitelist or not.
+### `Check banned players`[🔗](https://config.discordsrv.com/linking/Check%20banned%20players)
+Whether or not to let players in the VANILLA banlist be able to link their accounts
+### `Only check banned players`[🔗](https://config.discordsrv.com/linking/Only%20check%20banned%20players)
+Whether or not players not in the VANILLA banlist will bypass the need to link their accounts/have a sub role
 ### `Not linked message`[🔗](https://config.discordsrv.com/linking/Not%20linked%20message)
 The kick message that gets displayed if the user's account isn't linked
 Placeholders:
 * `{BOT}` The Bot's name. [DiscordSRVBot#1234]
 * `{CODE}` The verification code required for DMing the bot. [4321]
+
+### `Must be in Discord server`[🔗](https://config.discordsrv.com/linking/Must%20be%20in%20Discord%20server)
+If enabled, players will not only need to have their accounts linked but will also be required to be a member of a Discord server that the bot is also in.
+Acceptable formats:
+```
+  true/false: linked account must be in at least one Discord server that the bot is also in
+    ex: true
+  <server id>: linked account must be in the given Discord server
+    ex: 135634590575493120
+  [<server id>, <server id>, ...]: linked account must be in ALL of the given Discord servers
+    ex: [135634590575493120, 690411863766466590]
+```
+This option's value is superseded when you have subscriber roles enforced below.
 
 ---
 
