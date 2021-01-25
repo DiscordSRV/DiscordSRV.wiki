@@ -9,8 +9,10 @@ https://www.youtube.com/watch?v=R3GRFPUIqGE
 
 ### Table of Contents
 
-* [`Voice enabled`](voice#Voice-enabled) | [`Tick speed`](voice#Tick-speed) | [`Voice category`](voice#Voice-category) | [`Lobby channel`](voice#Lobby-channel)  
+* [`Voice enabled`](voice#Voice-enabled) | [`Tick speed`](voice#Tick-speed) | [`Voice category`](voice#Voice-category) | [`Lobby channel`](voice#Lobby-channel) | [`Mute users who bypass speak permissions in the lobby`](voice#Mute-users-who-bypass-speak-permissions-in-the-lobby)  
 * [Network](voice#Network)  
+	* `Vertical Strength`  
+	* `Horizontal Strength`  
 	* `Strength`  
 	* `Falloff`  
 	* `Allow voice activation detection`  
@@ -27,10 +29,16 @@ The tick delay between network updates.
 The category that will handle voice channels in
 ### `Lobby channel`[🔗](https://config.discordsrv.com/voice/Lobby%20channel)
 The voice channel (inside the voice category) that people will be moved to  
+### `Mute users who bypass speak permissions in the lobby`[🔗](https://config.discordsrv.com/voice/Mute%20users%20who%20bypass%20speak%20permissions%20in%20the%20lobby)
+The voice channel (inside the voice category) that people will be moved to  
 
 ---
 
 ### `Network`[🔗](https://config.discordsrv.com/voice/Network)
+#### `Vertical Strength`[🔗](https://config.discordsrv.com/voice/Vertical%20Strength)
+Maximum vertical distance between players in order to be connected.
+#### `Horizontal Strength`[🔗](https://config.discordsrv.com/voice/Horizontal%20Strength)
+Maximum horizontal distance between players in order to be connected.
 #### `Strength`[🔗](https://config.discordsrv.com/voice/Strength)
 Maximum distance between players in order to be connected.
 #### `Falloff`[🔗](https://config.discordsrv.com/voice/Falloff)
