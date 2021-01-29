@@ -228,7 +228,7 @@ Force SSL to TLSv1.2
 Returns valid hostname without making an attempt to actually validate it (insecure)
 
 ### `ParseEmojisToNames`[🔗](https://config.discordsrv.com/config/ParseEmojisToNames)
-Parses emojis from unicode to aliases (😒 -> :unamused:) if enabled. Disable if you'd like to strip emojis.
+Parses emojis from unicode to aliases (😒 -> `:unamused:`) if enabled. Disable if you'd like to strip emojis.
 
 ### `MaximumAttemptsForSystemDNSBeforeUsingFallbackDNS`[🔗](https://config.discordsrv.com/config/MaximumAttemptsForSystemDNSBeforeUsingFallbackDNS)
 Maximum amount of attempts using system DNS servers before using fallback DNS servers.

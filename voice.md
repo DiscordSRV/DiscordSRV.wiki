@@ -22,15 +22,15 @@ Clicking on `🔗` will lead you to the exact line it's located at in the config
 ---
 
 ### `Voice enabled`[🔗](https://config.discordsrv.com/voice/Voice%20enabled)
-Enables/Disables the voice module.
+Enables/disables the voice module.
 ### `Tick speed`[🔗](https://config.discordsrv.com/voice/Tick%20speed)
 The tick delay between network updates.
 ### `Voice category`[🔗](https://config.discordsrv.com/voice/Voice%20category)
-The category that will handle voice channels in
+The category that the plugin will handle voice channels in
 ### `Lobby channel`[🔗](https://config.discordsrv.com/voice/Lobby%20channel)
-The voice channel (inside the voice category) that people will be moved to  
+The voice channel (inside the voice category) that people will join to connect to the voice system
 ### `Mute users who bypass speak permissions in the lobby`[🔗](https://config.discordsrv.com/voice/Mute%20users%20who%20bypass%20speak%20permissions%20in%20the%20lobby)
-The voice channel (inside the voice category) that people will be moved to  
+If the plugin should server mute people who bypass speaking permission overrides in the lobby channel (the server owner, for example)
 
 ---
 
@@ -42,7 +42,7 @@ Maximum horizontal distance between players in order to be connected.
 #### `Strength`[🔗](https://config.discordsrv.com/voice/Strength)
 Maximum distance between players in order to be connected.
 #### `Falloff`[🔗](https://config.discordsrv.com/voice/Falloff)
-Once a player has joined a network, they can be `Strength` + `Falloff` blocks away from the other player before being disconnected.
+Once a player has joined a network, they can be `Strength` + `Falloff` blocks away from the other players before being disconnected.
 #### `Allow voice activation detection`[🔗](https://config.discordsrv.com/voice/Allow%20voice%20activation%20detection)
 Whether or not to allow VAD in voice channels.  
 
