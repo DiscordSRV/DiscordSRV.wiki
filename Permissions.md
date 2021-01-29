@@ -145,9 +145,10 @@ These are individual permissions that can be given or taken away to fine tune wh
         <td>whether or not the player can run /discord resync to force a resync of all groups/roles</td>
     </tr>
     <tr>
-        <td><h4>discordsrv.sync.&lt;RoleID&gt;</h4></td>
+        <td><h4>discordsrv.sync.&lt;group&gt;</h4></td>
         <td>true</td>
-        <td>roles which should be added to the player after account was linked, each RoleID must be added to the <a href="../blob/master/src/main/resources/config/en.yml">config.yml</a> first</td>
+        <td>Groups that should be added to the player if their discord account is linked.<br>Each group must be added to the <a href="https://config.discordsrv.com/synchronization/GroupRoleSynchronizationGroupsAndRolesToSync">GroupRoleSynchronizationGroupsAndRolesToSync</a> option in <code>synchronization.yml</code> first</td>
+    </tr>
     </tr>
 </table>
 
