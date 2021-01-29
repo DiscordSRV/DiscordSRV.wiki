@@ -149,6 +149,10 @@ These are individual permissions that can be given or taken away to fine tune wh
         <td>true</td>
         <td>Groups that should be added to the player if their discord account is linked.<br>Each group must be added to the <a href="https://config.discordsrv.com/synchronization/GroupRoleSynchronizationGroupsAndRolesToSync">GroupRoleSynchronizationGroupsAndRolesToSync</a> option in <code>synchronization.yml</code> first</td>
     </tr>
+    <tr>
+        <td><h4>discordsrv.sync.deny.&lt;group&gt;</h4></td>
+        <td>true</td>
+        <td>Groups that should be removed from the player if their discord account is linked.<br>Permissions need to be enabled through the <a href="https://config.discordsrv.com/synchronization/GroupRoleSynchronizationEnableDenyPermission">GroupRoleSynchronizationEnableDenyPermission</a> option in <code>synchronization.yml</code> </td>
     </tr>
 </table>
 
