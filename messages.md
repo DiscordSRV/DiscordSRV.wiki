@@ -12,19 +12,29 @@
 > 	* `Format`
 > 	* `FormatNoPrimaryGroup`  
 
-[`ChatChannelHookMessageFormat`](messages#ChatChannelHookMessageFormat) | [`DiscordConsoleChannelFormat`](messages#DiscordConsoleChannelFormat) | [`DiscordChatChannelConsoleCommandNotifyErrorsFormat`](messages#DiscordChatChannelConsoleCommandNotifyErrorsFormat)  
+[`ChatChannelHookMessageFormat`](messages#ChatChannelHookMessageFormat)
+
+> * [Dynmap..](messages#Dynmap)
+> 	* `NameFormat`
+> 	* `ChatFormat`  
+> 	* `DiscordFormat`  
+
+> * [DiscordConsoleChannel..](messages#DiscordConsoleChannel)
+> 	* `Format`
+> 	* `MessagePrefix`
+> 	* `MessageSuffix`  
+
+[`DiscordChatChannelConsoleCommandNotifyErrorsFormat`](messages#DiscordChatChannelConsoleCommandNotifyErrorsFormat)  
+
 
 > * [DiscordChatChannelListCommand..](messages#DiscordChatChannelListCommand)
 > 	* `FormatOnlinePlayers`
 > 	* `FormatNoOnlinePlayers`
 > 	* `PlayerFormat`
 > 	* `AllPlayersSeparator`)  
-> * [MinecraftPlayer..](messages#MinecraftPlayer)
-> 	* `JoinMessageFormat`
-> 	* `FirstJoinMessageFormat`
-> 	* `LeaveMessageFormat`
-> 	* `DeathMessageFormat`
-> 	* `AchievementMessagesFormat`
+
+[`MinecraftPlayerJoinMessage`](messages#MinecraftPlayerJoinMessage) | [`MinecraftPlayerFirstJoinMessage`](messages#MinecraftPlayerFirstJoinMessage) | [`MinecraftPlayerLeaveMessage`](messages#MinecraftPlayerLeaveMessage) | [`MinecraftPlayerDeathMessage`](messages#MinecraftPlayerDeathMessage) | [`MinecraftPlayerAchievementMessage`](messages#MinecraftPlayerAchievementMessage)
+
 > * [ChannelTopicUpdater..](messages#ChannelTopicUpdater)
 > 	* `ChatChannelTopicFormat`
 > 	* `ConsoleChannelTopicFormat`
@@ -37,7 +47,7 @@
 > 	* `StartupMessage`
 > 	* `ShutdownMessage`  
 
-[`ServerWatchdogMessage`](messages#ServerWatchdogMessage) | [`CodeGenerated`](messages#CodeGenerated) | [`DiscordAccountLinked`](messages#DiscordAccountLinked) | [`MinecraftAccountLinked`](messages#MinecraftAccountLinked)
+[`ServerWatchdogMessage`](messages#ServerWatchdogMessage) | [`CodeGenerated`](messages#CodeGenerated) | [`UnknownCode`](messages#UnknownCode) | [`InvalidCode`](messages#InvalidCode) | [`DiscordAccountLinked`](messages#DiscordAccountLinked) | [`DiscordAccountAlreadyLinked`](messages#DiscordAccountAlreadyLinked) | [`DiscordLinkedAccountRequired`](messages#DiscordLinkedAccountRequired) | [`DiscordLinkedAccountCheckFailed`](messages#DiscordLinkedAccountCheckFailed) | [`ClickToCopyCode`](messages#ClickToCopyCode) | [`MinecraftAccountLinked`](messages#MinecraftAccountLinked) | [`MinecraftAccountAlreadyLinked`](messages#MinecraftAccountAlreadyLinked) | [`LinkedCommandSuccess`](messages#LinkedCommandSuccess) | [`UnlinkCommandSuccess`](messages#UnlinkCommandSuccess) | [`MinecraftNoLinkedAccount`](messages#MinecraftNoLinkedAccount) | [`LinkingError`](messages#LinkingError) | [`MinecraftNobodyFound`](messages#MinecraftNobodyFound)
 
 Clicking on `🔗` will lead you to the exact line it's located at in the config of our source
 
@@ -88,12 +98,51 @@ Placeholders:
 * `%channelname%` the literal name of the channel, usually the name only the server sees internally
 * `%channelnickname%` the formal nickname of the channel, usually the name of the channel that players see
 * `%message%` the message after processing through `DiscordToMinecraftChatMessageFormat`/`DiscordToMinecraftChatMessageFormatNoRole`
-### `DiscordConsoleChannelFormat`[🔗](https://config.discordsrv.com/messages/DiscordConsoleChannelFormat)
+
+ChatChannelHookMessageFormat
+NameFormat
+ChatFormat
+DiscordFormat
+MessagePrefix
+MessageSuffix
+
+
+### Dynmap:
+Placeholders for `DynmapNameFormat` & `DynmapChatFormat`:
+* `%allroles%` All the user's roles separated by **`DiscordToMinecraftAllRolesSeparator`**
+[Owner | Developer | Boss man]
+* `%message%` The Message content. [Hello!]
+* `%toprole%` The user's highest ranking role. [Owner]
+* `%toproleinitial%` The first initial of the user's highest ranking role. [O]
+* `%toprolecolor%` The approximate color of that role defined in **`DiscordChatChannelColorTranslations`** [&4]
+* `%username%` The user's username/nickname if set [scarsz]
+* `%channelname%` The name of the Discord channel the message is coming from. []
+PlaceholderAPI placeholders are also supported
+
+#### `DynmapNameFormat`[🔗](https://config.discordsrv.com/messages/DynmapNameFormat)
+The format for the username part of the message sent to Dynmap (this may be hidden depending on dynmap settings).
+#### `DynmapChatFormat`[🔗](https://config.discordsrv.com/messages/DynmapChatFormat)
+The format for the message part of the message sent to Dynmap.
+#### `DynmapDiscordFormat`[🔗](https://config.discordsrv.com/messages/DynmapDiscordFormat)
+Placeholders for `DynmapDiscordFormat`:
+* `%message%` The Message content. [Hello!]
+* `%name%` The username for the message sent on the Dynmap web chat (could be blank) [scarsz]
+The format for Dynmap messages going to Discord
+
+---
+
+### DiscordConsoleChannel:
+#### `DiscordConsoleChannelFormat`[🔗](https://config.discordsrv.com/messages/DiscordConsoleChannelFormat)
 This is the format used when sending a line from the console to the console channel, if enabled  
 Placeholders:
 * `%date%` current date & time
 * `%level%` message severity level
 * `%line%` line from the console  
+#### `DiscordConsoleChannelMessagePrefix`[🔗](https://config.discordsrv.com/messages/DiscordConsoleChannelMessagePrefix)
+The literal prefix to prepend to a batch of lines.
+#### `DiscordConsoleChannelMessageSuffix`[🔗](https://config.discordsrv.com/messages/DiscordConsoleChannelMessageSuffix)
+The literal suffix to append to a batch of lines.
+
 ### `DiscordChatChannelConsoleCommandNotifyErrorsFormat`[🔗](https://config.discordsrv.com/messages/DiscordChatChannelConsoleCommandNotifyErrorsFormat)
 Used when an error occurs with permissions for the player to run the command, not an error running the command itself. This is sent as a PM to the user.  
 Placeholders:
@@ -102,7 +151,7 @@ Placeholders:
 
 ---
 
-### DiscordChatChannelListCommand [Format]:
+### DiscordChatChannelListCommand:
 #### `DiscordChatChannelListCommandFormatOnlinePlayers`[🔗](https://config.discordsrv.com/messages/DiscordChatChannelListCommandFormatOnlinePlayers)
 the message at the beginning of the list, before all of the player names.
 #### `DiscordChatChannelListCommandFormatNoOnlinePlayers`[🔗](https://config.discordsrv.com/messages/DiscordChatChannelListCommandFormatNoOnlinePlayers)
@@ -193,19 +242,79 @@ If the time since the last tick goes above the set interval in seconds, Discord 
 Placeholders:
 * `%guildowner%` The guild owner's mention tag.
 * `%date%` The date & time when the message gets sent.  
-### `CodeGenerated`[🔗](https://config.discordsrv.com/messages/CodeGenerated)  
 
-Placeholders:
-* `%code%` the code generated for the player to link their account with
-* `%botname%` the name of the bot on Discord  
-### `DiscordAccountLinked`[🔗](https://config.discordsrv.com/messages/DiscordAccountLinked)  
-Placeholders:
-* `%name%` the name of the Minecraft player that the user's Discord account was linked to
+### `CodeGenerated`[🔗](https://config.discordsrv.com/messages/CodeGenerated)
+The message that appears in minecraft when a player runs the `/discordsrv link` command.  
+
+Placeholders:  
+* `%code%` the code generated for the player to link their account with  
+* `%botname%` the name of the bot on Discord    
+
+### `UnknownCode`[🔗](https://config.discordsrv.com/messages/UnknownCode)
+The message that appears in the bot's discord DMs if a user sends a 4 character message that isn't a generated code.  
+
+### `InvalidCode`[🔗](https://config.discordsrv.com/messages/InvalidCode)
+The message that appears in the bot's discord DMs if a user sends any message that isn't a generated code.  
+
+### `DiscordAccountLinked`[🔗](https://config.discordsrv.com/messages/DiscordAccountLinked)
+The bot's DM response when a user gets their discord account linked.  
+
+Placeholders:  
+* `%name%` the name of the Minecraft player that the user's Discord account was linked to  
 * `%uuid%` the uuid of the Minecraft player that the user's Discord account was linked to  
-### `MinecraftAccountLinked`[🔗](https://config.discordsrv.com/messages/MinecraftAccountLinked)  
-Placeholders:
-* `%id%` the discord id of the Discord user that the user's Minecraft account was linked to
-* `%username%` the discord name of the Discord user that the user's Minecraft account was linked to  
+
+### `DiscordAccountAlreadyLinked`[🔗](https://config.discordsrv.com/messages/DiscordAccountAlreadyLinked)
+The bot's DM response if a user tries to link their minecraft account but they're already linked.  
+
+Placeholders:  
+* `%uuid%` the Minecraft uuid of the user's linked Minecraft account  
+* `%username%` the Minecraft username of the user's linked Minecraft account  
+
+### `DiscordLinkedAccountRequired`[🔗](https://config.discordsrv.com/messages/DiscordLinkedAccountRequired)
+The bot's reply if a player that isn't linked tries to send a discord message through the registered text channel.  
+
+Placeholders:  
+* `%message%` the message the user was not able to send because they were not linked  
+
+### `DiscordLinkedAccountCheckFailed`[🔗](https://config.discordsrv.com/messages/DiscordLinkedAccountCheckFailed)
+The bot's reply if it can't check if a player is linked.  
+
+### `ClickToCopyCode`[🔗](https://config.discordsrv.com/messages/ClickToCopyCode)
+The hover text for [CodeGenerated](#CodeGenerated)'s `%code%` placeholder.
+
+### `MinecraftAccountLinked`[🔗](https://config.discordsrv.com/messages/MinecraftAccountLinked)
+The message to the player that gets sent when the player links their discord account.  
+
+Placeholders:  
+* `%id%` the discord id of the Discord user that the user's Minecraft account was linked to  
+* `%username%` the discord name of the Discord user that the user's Minecraft account was linked to    
+
+### `MinecraftAccountAlreadyLinked`[🔗](https://config.discordsrv.com/messages/MinecraftAccountAlreadyLinked)
+The message to the player if they try to link their discord account but they're already linked.  
+
+### `LinkedCommandSuccess`[🔗](https://config.discordsrv.com/messages/LinkedCommandSuccess)
+The message that appears to a linked player when they run `/discordsrv linked`.
+
+Placeholders:  
+* `%name%` the discord username of the Discord user that the user's Minecraft account is linked to  
+
+### `UnlinkCommandSuccess`[🔗](https://config.discordsrv.com/messages/UnlinkCommandSuccess)
+The message that appears to a linked player when they run `/discordsrv unlink`.
+
+Placeholders:  
+* `%name%` the discord username of the Discord user that the user's Minecraft account was linked to  
+
+### `MinecraftNoLinkedAccount`[🔗](https://config.discordsrv.com/messages/MinecraftNoLinkedAccount)
+The message that appears to an unlinked player when they try to use `/discordsrv linked` or `/discordsrv unlink`
+
+### `LinkingError`[🔗](https://config.discordsrv.com/messages/LinkingError)
+The message that appears to a player if the linking system did not register.
+
+### `MinecraftNobodyFound`[🔗](https://config.discordsrv.com/messages/MinecraftNobodyFound)
+The message that appears to the player/console if `/discord linked %target%` is not found.
+
+Placeholders:  
+* `%target%` the input that led to no results being found  
 
 ---
 
