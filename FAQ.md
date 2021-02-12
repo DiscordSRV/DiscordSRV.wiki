@@ -18,6 +18,13 @@
 >* [Only show errors in console-channel](FAQ#Only-show-errors-in-console-channel)  
 >* [Block special console-output from appearing in console-channel](FAQ#Block-special-console-output)  
 >* [Can we op players from the discord console?](FAQ#op-players-discord-console)  
+>* [Why can't I control my music bot from Minecraft?](FAQ#music-bot-from-minecraft)
+>* [Where is the bot hosted?](FAQ#bot-hosted)
+>* [Can I modify the bot using javascript?](FAQ#modify-bot-javascript)
+>* [How can I show the player count in the game status?](FAQ#player-count-game-status)
+>* [Why is the plugin red in the <code>/plugins</code> output?](FAQ#plugins-output-red)
+>	* [Where can I find the server log?](FAQ#find-log)
+>	* [What should I do with the server log?](FAQ#do-with-log)
 
 <hr>
 
@@ -245,4 +252,60 @@ DiscordSRV by default blacklists the use of a handful of commands through the co
 ...
 DiscordConsoleChannelBlacklistedCommands: ["?", "op", "deop", "execute"]
 ```  
+***  
+
+<h3 id="music-bot-from-minecraft">Why can't I control my music bot from Minecraft?</h3>
+It's bad practice for a bot to listen to another bot's messages. That's why most if not all public music bots can't be controlled through another bot.  
+
+***  
+
+<h3 id="bot-hosted">Where is the bot hosted?</h3>  
+On the server that DiscordSRV is used on. The bot is online when the server is online.  
+
+***  
+
+<h3 id="add-bot-javascript">Can I add to the bot using javascript?</h3>  
+No. It's programmed in Java, not Javascript.  
+
+***  
+
+<h3 id="player-count-game-status">How can I show the player count in the game status?</h3>  
+
+This can be done by using [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)'s `%playerlist_<type>,<subtype>,<include>,<output>,<subtype_value>%` placeholder in our [DiscordGameStatus](https://config.discordsrv.com/config/DiscordGameStatus) option.  
+
+1. Make sure you have [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) installed.
+2. Once the PlaceholderAPI plugin is loaded, run `/papi ecloud download PlayerList` to install the [PlayerList](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#playerlist) expansion.
+3. Run `/papi reload` to reload the PlaceholderAPI expansions.
+4. Read through the [PlayerList documentation](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#playerlist) on how to use the `%playerlist_<type>,<subtype>,<include>,<output>,<subtype_value>%` placeholder.
+5. You can test the output of the placeholder using the `/papi parse me <placeholder>` command.
+
+
+***  
+
+<h3 id="plugins-output-red">Why is the plugin red in the <code>/plugins</code> output?</h3>
+
+| if the plugin is green | if the plugin is red |
+| ----- | ----- |
+| the plugin is working | the plugin is not working |  
+
+First thing you should do is check your <u>server logs</u>. If you need further help understanding the errors you can send a copy of what you find or the whole logfile in one of the support channels in our [discord server](https://discordsrv.com/discord).  
+
+<h4 id="find-log">Where can I find the server log?</h4>  
+
+Minecraft servers store their logs in `<server_directory>/logs/`. Search for a file explorer in your server's management interface and navigate to that directory. If you find a `logs` folder search for the `latest.log` file. Some providers have a separate page for logs and may hide the `logs` folder.  
+
+On Aternos:  
+• Go to https://aternos.org/log/.  
+
+On Minehut and server.pro:  
+• Go to the "files" tab in the left menu.  
+• Navigate to the root directory of your server.  
+• From there navigate to /logs/latest.log.  
+
+<h4 id="do-with-log">What should I do with the server log?</h4>  
+
+• First of all, read it! I mean, that's what you do all the time when you run a server, isn't it? Try to locate any errors that have anything to do with DiscordSRV. If you're having trouble scrolling through the file you can use `Ctrl+F` to search the file for the phrase "DiscordSRV". This will highlight all occurrences of "DiscordSRV" which will make locating the error less difficult.  
+• If you got the `latest.log` file or created a `.txt` file with the necessary errors you can upload these in one of the support channels in our [discord server](https://discordsrv.com/discord).  
+• If you have trouble downloading the log file, copy/paste the text to a paste service (like [GitHub Gist](https://gist.github.com)). Copy the link that it gives you and send it in one of the support channels in our [discord server](https://discordsrv.com/discord).  
+
 ***  
