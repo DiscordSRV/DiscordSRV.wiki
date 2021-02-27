@@ -170,6 +170,7 @@ groups:
     - '*' #<-- "positive" permissions like this one should be AFTER the negated permissions
 ```  
 <h3 id="unsupported-majorminor-version">How do I fix the error "Unsupported major.minor version 52.0?"</h3>
+
 Update the server's Java JRE version to `Java 8` or contact your server provider and request an upgrade.  
 
 <hr>
@@ -246,6 +247,7 @@ DiscordConsoleChannelFilters: {"\\[\\/[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+(?::[0-9]
 ```  
 
 <h3 id="op-players-discord-console">Can we op players from the discord console?</h3>  
+
 DiscordSRV by default blacklists the use of a handful of commands through the console channel. This is done through the [DiscordConsoleChannelBlacklistedCommands](https://config.discordsrv.com/config/DiscordConsoleChannelBlacklistedCommands) option. Remove the `"op"` option to allow the command to be used.
 ```yml
 # DiscordConsoleChannelBlacklistedCommands: phrases wrapped in quotation marks that users should not be able to send as commands to the console
@@ -255,16 +257,19 @@ DiscordConsoleChannelBlacklistedCommands: ["?", "op", "deop", "execute"]
 ***  
 
 <h3 id="music-bot-from-minecraft">Why can't I control my music bot from Minecraft?</h3>
+
 It's bad practice for a bot to listen to another bot's messages. That's why most if not all public music bots can't be controlled through another bot.  
 
 ***  
 
 <h3 id="bot-hosted">Where is the bot hosted?</h3>  
+
 On the server that DiscordSRV is used on. The bot is online when the server is online.  
 
 ***  
 
 <h3 id="add-bot-javascript">Can I add to the bot using javascript?</h3>  
+
 No. It's programmed in Java, not Javascript.  
 
 ***  
