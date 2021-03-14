@@ -2,7 +2,9 @@
 **Note: 🏗 This page is under construction.**
 ***  
 
-# Parent Permissions
+A permissions plugin (preferably [LuckPerms](https://luckperms.net)) is highly recommended to use these permissions effectively. If this is your first time setting up permissions and you're planning on using LuckPerms, [read this section of LuckPerms' wiki](https://luckperms.net/wiki/Usage).
+
+## Parent Permissions
 These are super permissions that grant a bunch of standard permissions for your use case. Generally, these two parent permissions are the ones you should use.  
 
 <table>
@@ -45,7 +47,7 @@ These are super permissions that grant a bunch of standard permissions for your 
     </tr>
 </table>
 
-# Permissions
+## Permissions
 These are individual permissions that can be given or taken away to fine tune what players are able to do.  
 
 <table>
@@ -158,7 +160,7 @@ These are individual permissions that can be given or taken away to fine tune wh
 
 
 
-# Deprecated Permissions
+## Deprecated Permissions
 
 <table>
     <tr>
