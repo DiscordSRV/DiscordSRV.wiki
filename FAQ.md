@@ -268,7 +268,7 @@ On the server that DiscordSRV is used on. The bot is online when the server is o
 
 ***  
 
-<h3 id="add-bot-javascript">Can I add to the bot using javascript?</h3>  
+<h3 id="modify-bot-javascript">Can I modify the bot using javascript?</h3>  
 
 No. It's programmed in Java, not Javascript.  
 
