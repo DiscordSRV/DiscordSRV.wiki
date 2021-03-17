@@ -41,6 +41,7 @@ _We only give support for the latest release/dev builds; please update before as
 * [ChatReplay](https://www.spigotmc.org/resources/chatreplay.28982/)
 * [AuctionHouse](https://www.spigotmc.org/resources/auctionhouse.61836/)
 * [Staff Facilities](https://www.spigotmc.org/resources/staff-facilities.13097/)
+* [Staff++](https://www.spigotmc.org/resources/staff.83562/)
 * [LiteBansBridge](https://www.spigotmc.org/resources/litebansbridge.76326/)
 * If you would like your plugin listed here, please bring it to `granny`'s attention in our [Discord](https://discordsrv.com/discord) server.
 ## Intended usage
