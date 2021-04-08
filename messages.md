@@ -7,6 +7,8 @@
 > * [DiscordToMinecraft..](messages#DiscordToMinecraft)
 > 	* `ChatMessageFormat`
 > 	* `ChatMessageFormatNoRole`
+> 	* `ChatMessageFormat_<channel>`
+> 	* `ChatMessageFormatNoRole_<channel>`
 > 	* `AllRolesSeparator`
 > * [MinecraftChatToDiscordMessage..](messages#MinecraftChatToDiscordMessage)
 > 	* `Format`
@@ -60,6 +62,7 @@ Placeholders:
 [Owner | Developer | Boss man]
 * `%message%` The Message content. [Hello!]
 * `%toprole%` The user's highest ranking role. [Owner]
+* `%toprolealias%` the alias for the role from `DiscordChatChannelRoleAliases`, otherwise the role's name [Owner]
 * `%toproleinitial%` The first initial of the user's highest ranking role. [O]
 * `%toprolecolor%` The approximate color of that role defined in **`DiscordChatChannelColorTranslations`** [&4]
 * `%username%` The user's username/nickname if set [scarsz]
@@ -68,6 +71,10 @@ Placeholders:
 The format used when sending messages from Discord to Minecraft.
 #### `DiscordToMinecraftChatMessageFormatNoRole`[🔗](https://config.discordsrv.com/messages/DiscordToMinecraftChatMessageFormatNoRole)
 The format used when sending messages from Discord to Minecraft for the user with no roles.
+#### `DiscordToMinecraftChatMessageFormat_<channel>`
+The format used when sending messages from Discord to Minecraft for &lt;channel>.
+#### `DiscordToMinecraftChatMessageFormatNoRole_<channel>`
+The format used when sending messages from Discord to Minecraft for the user with no roles for &lt;channel>.
 #### `DiscordToMinecraftAllRolesSeparator`[🔗](https://config.discordsrv.com/messages/DiscordToMinecraftAllRolesSeparator)
 The separator used in between roles in `%allroles%`
 
@@ -135,7 +142,7 @@ The format for Dynmap messages going to Discord
 #### `DiscordConsoleChannelFormat`[🔗](https://config.discordsrv.com/messages/DiscordConsoleChannelFormat)
 This is the format used when sending a line from the console to the console channel, if enabled  
 Placeholders:
-* `%date%` current date & time
+* `%datetime%` current date & time
 * `%level%` message severity level
 * `%line%` line from the console  
 #### `DiscordConsoleChannelMessagePrefix`[🔗](https://config.discordsrv.com/messages/DiscordConsoleChannelMessagePrefix)

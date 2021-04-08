@@ -22,6 +22,7 @@
 > * [Experiment_WebhookChatMessage..](config#Experiment_WebhookChatMessage)
 >   * Experiment_WebhookChatMessageDelivery
 >   * Experiment_WebhookChatMessageUsernameFormat
+>   * Experiment_WebhookChatMessageFormat
 >   * Experiment_WebhookChatMessageUsernameFromDiscord
 >   * Experiment_WebhookChatMessageAvatarFromDiscord
 
@@ -30,7 +31,7 @@
 >   * Experiment_MCDiscordReserializer_ToMinecraft
 >   * Experiment_MCDiscordReserializer_InBroadcast
 
-[`Experiment_Automatic_Color_Translations`](config#Experiment_Automatic_Color_Translations) | [`PrintGuildsAndChannels`](config#PrintGuildsAndChannels) | [`ForceTLSv12`](config#ForceTLSv12) | [`NoopHostnameVerifier`](config#NoopHostnameVerifier) | [`ParseEmojisToNames`](config#ParseEmojisToNames) | [`MaximumAttemptsForSystemDNSBeforeUsingFallbackDNS`](config#MaximumAttemptsForSystemDNSBeforeUsingFallbackDNS) | [`DisabledPluginHooks`](config#DisabledPluginHooks) | [`VentureChatBungee`](config#VentureChatBungee) | [`EnablePresenceInformation`](config#EnablePresenceInformation) | [`DiscordGameStatus`](config#DiscordGameStatus) | [`StatusUpdateRateInMinutes`](config#StatusUpdateRateInMinutes)  
+[`PrintGuildsAndChannels`](config#PrintGuildsAndChannels) | [`ForceTLSv12`](config#ForceTLSv12) | [`NoopHostnameVerifier`](config#NoopHostnameVerifier) | [`ParseEmojisToNames`](config#ParseEmojisToNames) | [`MaximumAttemptsForSystemDNSBeforeUsingFallbackDNS`](config#MaximumAttemptsForSystemDNSBeforeUsingFallbackDNS) | [`DisabledPluginHooks`](config#DisabledPluginHooks) | [`VentureChatBungee`](config#VentureChatBungee) | [`EnablePresenceInformation`](config#EnablePresenceInformation) | [`DiscordGameStatus`](config#DiscordGameStatus) | [`StatusUpdateRateInMinutes`](config#StatusUpdateRateInMinutes) | [`TimestampFormat`](config#TimestampFormat) | [`DateFormat`](config#DateFormat) | [`Timezone`](config#Timezone)  
 
 > * [DiscordChatChannel..](config#DiscordChatChannel)
 > 	* DiscordChatChannelDiscordToMinecraft
@@ -47,6 +48,7 @@
 > 	* DiscordChatChannelColorTranslations
 > 	* DiscordChatChannelRolesSelectionAsWhitelist
 > 	* DiscordChatChannelRolesSelection
+> 	* DiscordChatChannelRoleAliases
 
 > * [DiscordConsoleChannel..](config#DiscordConsoleChannel)
 > 	* DiscordConsoleChannelLogRefreshRateInSeconds
@@ -154,8 +156,6 @@ Enables/Disables the creation of exceptions for **every** JDA execution.
 ### `CancelConsoleCommandIfLoggingFailed`[🔗](https://config.discordsrv.com/config/CancelConsoleCommandIfLoggingFailed)
 This option disables running a console command through discord if logging is unsuccessful.  
 
-### `RespectChatPlugins`[🔗](https://config.discordsrv.com/config/RespectChatPlugins)
-This option makes it so if another chat plugin cancels a chat event, it doesn't get processed by DiscordSRV. Do not change this.  
 
 ### `ForcedLanguage`[🔗](https://config.discordsrv.com/config/ForcedLanguage)[¹]
 This option forcefully changes the language to the specified type.  
@@ -192,6 +192,9 @@ Enable/disable the experimental webhook feature
 #### `Experiment_WebhookChatMessageUsernameFormat`[🔗](https://config.discordsrv.com/config/Experiment_WebhookChatMessageUsernameFormat)
 The username format when the message delivery is set to webhooks.
 Placeholders: `%displayname%, %username%`
+#### `Experiment_WebhookChatMessageFormat`[🔗](https://config.discordsrv.com/config/Experiment_WebhookChatMessageFormat)
+The message format when the message delivery is set to webhooks.
+Placeholders: `%message%`
 #### `Experiment_WebhookChatMessageUsernameFromDiscord`[🔗](https://config.discordsrv.com/config/Experiment_WebhookChatMessageUsernameFromDiscord)
 Use the discord username instead of the minecraft username if the user is linked
 #### `Experiment_WebhookChatMessageAvatarFromDiscord`[🔗](https://config.discordsrv.com/config/Experiment_WebhookChatMessageUsernameFromDiscord)
@@ -214,9 +217,6 @@ Converts discord messages formatted with format codes into the Minecraft format
 Converts minecraft messages formatted with format codes into Discord format
 
 ---
-
-### `Experiment_Automatic_Color_Translations`[🔗](https://config.discordsrv.com/config/Experiment_Automatic_Color_Translations)
-Automatically determines the color to use for `%toprolecolor%`. This option will be removed as soon as we start using rgb for top role colors on mainstream builds.
 
 ### `PrintGuildsAndChannels`[🔗](https://config.discordsrv.com/config/PrintGuildsAndChannels)
 Prints Guilds and Channels in the console on startup.  
@@ -269,6 +269,15 @@ DiscordGameStatus: ["watching %playerlist_online,normal,yes,amount% players", "p
 ### `StatusUpdateRateInMinutes`[🔗](https://config.discordsrv.com/config/StatusUpdateRateInMinutes)  
 This sets the frequency of the status update. It can't be set below 2 minutes.
 
+### `TimestampFormat`[🔗](https://config.discordsrv.com/config/TimestampFormat)  
+This sets the format of the `%time%` and `%date%` placeholders used in message formats, notification messages, the topic updater, and the server watchdog.
+
+### `DateFormat`[🔗](https://config.discordsrv.com/config/DateFormat)  
+This sets the format of the `%date%` placeholder used in the [`DiscordConsoleChannelUsageLog`](https://config.discordsrv.com/config/DiscordConsoleChannelUsageLog) option.
+
+### `Timezone`[🔗](https://config.discordsrv.com/config/Timezone)  
+This sets the timezone used for the `DateFormat` and `TimestampFormat` options
+
 ---
 
 ### DiscordChatChannel:  
@@ -311,6 +320,8 @@ States which codes are replaced with which colors. Author needs to have at least
 If the following list should be treated as a whitelist (true) or a blacklist (false)
 #### `DiscordChatChannelRolesSelection`[🔗](https://config.discordsrv.com/config/DiscordChatChannelRolesSelection)
 List of roles that get filtered from all of a user's roles  
+#### `DiscordChatChannelRoleAliases`[🔗](https://config.discordsrv.com/config/DiscordChatChannelRoleAliases)
+List of role aliases that allows you to replace the role name displayed in minecraft if the role in discord uses characters not supported by minecraft  
 
 ---
 
