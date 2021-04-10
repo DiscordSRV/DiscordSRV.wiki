@@ -36,6 +36,7 @@ _We only give support for the latest release/dev builds; please update before as
 * [DiscordSRV StaffChat](https://www.spigotmc.org/resources/discordsrv-staff-chat.44245/)
 * [ChatControlPro](https://www.spigotmc.org/resources/chatcontrol-pro.10258/)
 * [CMI](https://www.spigotmc.org/resources/cmi.3742/)
+* [Plan](https://www.spigotmc.org/resources/plan-player-analytics.32536/)
 * [EmojiChat](https://www.spigotmc.org/resources/emojichat.50955/)
 * [PurpleIRC](https://www.spigotmc.org/resources/purpleirc.2836/)
 * [ChatReplay](https://www.spigotmc.org/resources/chatreplay.28982/)
