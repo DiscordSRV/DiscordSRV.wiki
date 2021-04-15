@@ -238,9 +238,11 @@ It is highly recommended you don't mess with this option, as it can break the ho
 * [Available Hooks](Home#Plugins-we-hook-into)
 * `LuckPerms-Contexts` - more info at [LPContext](LPContext)
 
-### `VentureChatBungee`[🔗](https://config.discordsrv.com/config/VentureChatBungee)
-enables VentureChat hook's BungeeCord functionality. This will allow the use of only one bot for messaging across servers.
-Keep in mind this requires at least 1 player to be online for it to work.
+### `VentureChatBungee`[🔗](https://config.discordsrv.com/config/VentureChatBungee)  
+Enables VentureChat's optional BungeeCord functionality. This will allow the use of only one bot for messaging across multiple servers. (messages are received from every server via VentureChat and passed to a single instance of DiscordSRV)  
+
+Make sure to install DiscordSRV on the server with the most consistent players online.  
+Keep in mind this requires at least 1 player to be online (on the server with DiscordSRV installed) for this feature to operate properly.  
 
 ### `EnablePresenceInformation`[🔗](https://config.discordsrv.com/config/EnablePresenceInformation)
 Enables presence information which is required for some of our PlaceholderAPI placeholders. 
