@@ -27,13 +27,6 @@ Helpful resources for learning how to use SpEL:
 >       * PlayerViolationEvent
 >    * [Essentials](#Essentials)
 >       * AfkStatusChangeEvent
->       * VanishStatusChangeEvent
->    * [SuperVanish/PremiumVanish](#SuperVanishPremiumVanish)
->       * PlayerVanishStateChangeEvent
->       * PlayerShowEvent
->       * PlayerHideEvent
->    * [VanishNoPacket](#VanishNoPacket)
->       * VanishStatusChangeEvent
 >    * [Command Triggers](#Command-Triggers)
 >      * [/gamemode](#gamemode)
 >      * [/me](#me)
@@ -160,113 +153,6 @@ Reference: https://github.com/EssentialsX/Essentials/blob/2.x/Essentials/src/net
       Author:
         ImageUrl: "https://crafatar.com/avatars/${#event.getAffected().getBase().getUniqueId()}?overlay"
         Name: '${#event.getAffected().getName() + " is " + (#event.value ? "now" : "no longer") + " AFK"}'
-```
-
-##### VanishStatusChangeEvent
-
-Reference: https://github.com/EssentialsX/Essentials/blob/2.x/Essentials/src/main/java/net/ess3/api/events/VanishStatusChangeEvent.java
-```yml
-  # Send a fake join alert if vanished
-  - Trigger: VanishStatusChangeEvent
-    Channel: global
-    Conditions:
-      - '!#event.getValue()'
-    Embed:
-      Color: "#00ff00"
-      Author:
-        ImageUrl: "http://cravatar.eu/helmavatar/${#event.getAffected().getBase().getUniqueId()}"
-        Name: '${#event.getAffected().getName()} joined the server'
-
-  # Send a fake quit alert if vanished
-  - Trigger: VanishStatusChangeEvent
-    Channel: global
-    Conditions:
-      - '#event.getValue()'
-    Embed:
-      Color: "#ff0000"
-      Author:
-        ImageUrl: "http://cravatar.eu/helmavatar/${#event.getAffected().getBase().getUniqueId()}"
-        Name: '${#event.getAffected().getName()} left the server'
-```
-
-#### SuperVanish/PremiumVanish
-
-##### PlayerVanishStateChangeEvent
-Reference: https://github.com/MyzelYam/SuperVanish/blob/master/src/main/java/de/myzelyam/api/vanish/PlayerVanishStateChangeEvent.java
-```yml
-  # Send a fake join alert if vanished
-  - Trigger: PlayerVanishStateChangeEvent
-    Channel: global
-    Conditions:
-      - '!vanishing'
-    Embed:
-      Color: "#00ff00"
-      Author:
-        ImageUrl: "https://crafatar.com/avatars/${#event.getUUID()}?overlay"
-        Name: '${#server.getPlayer(#event.getUUID()).getName() + " joined the server"}'
-
-  # Send a fake quit alert if vanished
-  - Trigger: PlayerVanishStateChangeEvent
-    Channel: global
-    Conditions:
-      - 'vanishing'
-    Embed:
-      Color: "#ff0000"
-      Author:
-        ImageUrl: "https://crafatar.com/avatars/${#event.getUUID()}?overlay"
-        Name: '${#server.getPlayer(#event.getUUID()).getName() + " left the server"}'
-```
-##### PlayerShowEvent
-Reference: https://github.com/MyzelYam/SuperVanish/blob/master/src/main/java/de/myzelyam/api/vanish/PlayerShowEvent.java
-```yml
-  # Send a fake join alert if vanished
-  - Trigger: PlayerShowEvent
-    Channel: global
-    Embed:
-      Color: "#00ff00"
-      Author:
-        ImageUrl: "https://crafatar.com/avatars/${#player.getUniqueId()}?overlay"
-        Name: '{username} joined the server'
-```
-
-###### PlayerHideEvent
-Reference: https://github.com/MyzelYam/SuperVanish/blob/master/src/main/java/de/myzelyam/api/vanish/PlayerHideEvent.java
-```yml
-  # Send a fake quit alert if vanished
-  - Trigger: PlayerHideEvent
-    Channel: global
-    Embed:
-      Color: "#ff0000"
-      Author:
-        ImageUrl: "https://crafatar.com/avatars/${#player.getUniqueId()}?overlay"
-        Name: '{username} left the server'
-```
-#### VanishNoPacket
-
-##### VanishStatusChangeEvent
-Reference: https://github.com/mbax/VanishNoPacket/blob/master/src/main/java/org/kitteh/vanish/event/VanishStatusChangeEvent.java
-```yml
-  # Send a fake join alert if vanished
-  - Trigger: VanishStatusChangeEvent
-    Channel: global
-    Conditions:
-      - '!vanishing'
-    Embed:
-      Color: "#00ff00"
-      Author:
-        ImageUrl: "https://crafatar.com/avatars/${#event.getPlayer().getUniqueId()}?overlay"
-        Name: '${#event.getName() + " joined the server"}'
-
-  # Send a fake quit alert if vanished
-  - Trigger: VanishStatusChangeEvent
-    Channel: global
-    Conditions:
-      - 'vanishing'
-    Embed:
-      Color: "#ff0000"
-      Author:
-        ImageUrl: "https://crafatar.com/avatars/${#event.getPlayer().getUniqueId()}?overlay"
-        Name: '${#event.getName() + " left the server"}'
 ```
 
 #### Command Triggers
