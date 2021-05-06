@@ -4,9 +4,6 @@
 
 Require players to link their account to Discord before letting them play and optionally require a subscriber role.
 
-## RequireLink4Gameplay is built in
-The plugin has been removed & is no longer required, the functionality is built into DiscordSRV.
-
 # Screenshots
 <details>
 <summary><code>📷 Kick Message</code></summary>
