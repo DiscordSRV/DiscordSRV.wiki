@@ -43,7 +43,7 @@ Go to the following URL and paste your `Client ID` to the page with `Ctrl + V`: 
 Open Discord. Go to settings by clicking on the cog on the bottom left of Discord.  
 
 >![open discord settings](images/open_discord_settings.png)  
-Go to the `Appearance` tab and enable `Developer Mode`  
+Go to the `Advanced` tab and enable `Developer Mode`  
 
 >![enable developer mode](images/enable_developer_mode.png)  
 Right click the Discord-channel you want to use for chat between Discord and Minecraft and click on `Copy ID`  
