@@ -24,6 +24,7 @@ These are super permissions that grant a bunch of standard permissions for your 
             <div>discordsrv.link</div>
             <div>discordsrv.linked</div>
             <div>discordsrv.discord</div>
+            <div>discordsrv.nicknamesync</div>
         </td>
     </tr>
     <tr>
@@ -80,6 +81,11 @@ These are individual permissions that can be given or taken away to fine tune wh
         <td><h4>discordsrv.help</h4></td>
         <td>true</td>
         <td>whether or not the player is able to run DiscordSRV's help command</td>
+    </tr>
+    <tr>
+        <td><h4>discordsrv.nicknamesync</h4></td>
+        <td>true</td>
+        <td>whether or not the player should have their nickname synced with Discord, if doing so is enabled in synchronization.yml</td>
     </tr>
     <tr>
         <td><h4>discordsrv.updatenotification</h4></td>
