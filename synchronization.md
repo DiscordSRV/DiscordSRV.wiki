@@ -34,6 +34,8 @@ the nickname format (keep in mind this shouldn't go over 32 characters)
 | --- | --- |
 | %displayname%: player's display name | example: Jeb
 | %username%:    player's username | example: Jeb_
+| %discord_name%:    player's discord username | example: Jeb
+| %discord_discriminator%:    player's discord discriminator | example: 4988
 PlaceholderAPI placeholders are supported
 
 ### GroupRoleSynchronization:
