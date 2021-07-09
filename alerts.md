@@ -23,6 +23,10 @@ Helpful resources for learning how to use SpEL:
 >       * PlayerViolationEvent
 >    * [MythicMobs](#MythicMobs)
 >       * MythicMobSpawnEvent
+>    * [PlayerAuctions](#PlayerAuctions)
+>       * PlayerAuctionBuyEvent
+>       * PlayerAuctionSellEvent
+>       * PlayerAuctionExpireEvent
 >    * [Spartan](#Spartan)
 >       * PlayerViolationEvent
 >    * [Essentials](#Essentials)
@@ -122,6 +126,81 @@ Reference: https://mythicmobs.net/javadocs/io/lumine/xikage/mythicmobs/api/bukki
       Author:
         ImageUrl: "https://vignette.wikia.nocookie.net/minecraft/images/0/0a/Ender_Dragon.gif/revision/latest?cb=20200819042230"
         Name: "An ender dragon has spawned!"
+```
+
+#### PlayerAuctions
+
+##### PlayerAuctionBuyEvent
+Reference: https://javadocs.olziedev.com/playerauctions/com/olziedev/playerauctions/api/events/PlayerAuctionBuyEvent.html
+```yml
+  # Example alert to send a message when a player buys something from the auction
+  - Trigger: PlayerAuctionBuyEvent
+    Async: false
+    Channel: auctions
+    Embed:
+      Color: "#48f542" #Green
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${buyer.getUniqueId()}/"
+        Name: "${buyer.getName()} bought ${playerAuction.getItem().getType()} for $${price}"
+      Title:
+        Text: "Auction Information:"
+        Url: ""
+      Fields:
+        - "Buyer;${buyer.getName()};true"
+        - "Seller;${playerAuction.getAuctionPlayer().getName()};true"
+        - "Item;${itemStack.getType()};true"
+        - "Amount;${playerAuction.getItem().getAmount()};true"
+        - "Price;$${price};true"
+      Footer:
+        Text: "Auction ID: ${playerAuction.getID()}"
+```
+
+##### PlayerAuctionSellEvent
+Reference: https://javadocs.olziedev.com/playerauctions/com/olziedev/playerauctions/api/events/PlayerAuctionSellEvent.html
+```yml
+  # Example alert to send a message when a player starts selling something from the auction
+  - Trigger: PlayerAuctionSellEvent
+    Channel: auctions
+    Embed:
+      Color: "#4287f5" #Blue
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${getSeller().getUniqueId()}/"
+        Name: "${seller.getName()} is selling ${playerAuction.getItem().getType()} for $${playerAuction.getPrice()}"
+      Title:
+        Text: "Auction Information:"
+        Url: ""
+      Fields:
+        - "Seller;${seller.getName()};true"
+        - "Item;${playerAuction.getItem().getType()};true"
+        - "Amount;${playerAuction.getItem().getAmount()};true"
+        - "Price;$${playerAuction.getPrice()};true"
+      Footer:
+        Text: "Auction ID: ${playerAuction.getID()}"
+```
+
+##### PlayerAuctionExpireEvent
+Reference: https://javadocs.olziedev.com/playerauctions/com/olziedev/playerauctions/api/events/PlayerAuctionExpireEvent.html
+```yml
+  # Example alert to send a message when a player's item gets removed from the auction
+  - Trigger: PlayerAuctionExpireEvent
+    Channel: auctions
+    Conditions: 
+       - 'playerAuction.getExpireTime() == null'
+    Embed:
+      Color: "#bf2a2a" #Red
+      Author:
+        ImageUrl: "https://crafatar.com/avatars/${getPlayerAuction().getAuctionPlayer().getUUID()}/"
+        Name: "${playerAuction.getAuctionPlayer().getName()} removed ${getPlayerAuction().getItem().getType()} from the Auction House."
+      Title:
+        Text: "Auction Information:"
+        Url: ""
+      Fields:
+        - "Owner;${playerAuction.getAuctionPlayer().getName()};true"
+        - "Item;${playerAuction.getItem().getType()};true"
+        - "Amount;${playerAuction.getItem().getAmount()};true"
+        - "Price;$${playerAuction.getPrice()};true"
+      Footer:
+        Text: "Auction ID: ${playerAuction.getID()}"
 ```
 
 #### Spartan
