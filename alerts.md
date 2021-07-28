@@ -108,7 +108,7 @@ Reference: https://github.com/jiangdashao/matrix-api-repo/blob/master/matrix-api
     Color: "#ff0000"
     Author:
       ImageUrl: "{embedavatarurl}"
-      Name: "{username} failed ${hackType.name().toLowerCase()} check | ${component} | vl:${violations} ping:${player.handle.ping} tps:{tps}"
+      Name: "{username} failed ${hackType.name().toLowerCase()} check | ${component} | vl:${violations} ping:${player.ping} tps:{tps}"
 ```
 
 #### MythicMobs
@@ -216,7 +216,7 @@ Reference: https://pastebin.com/raw/a8cLdjGS
     Color: "#ff0000"
     Author:
       ImageUrl: "{embedavatarurl}"
-      Name: "{username} failed ${hackType.name().toLowerCase()} check | ${message} | vl:${violation} ping:${player.handle.ping} tps:{tps}"
+      Name: "{username} failed ${hackType.name().toLowerCase()} check | ${message} | vl:${violation} ping:${player.ping} tps:{tps}"
 ```
 
 #### Essentials
