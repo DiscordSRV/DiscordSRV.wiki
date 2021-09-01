@@ -1,5 +1,5 @@
 ***
-**Note: 🏗 This page is outdated. Please refer to https://docs.discordsrv.com for more up-to-date information.**
+**Note: This page is outdated. Please refer to https://docs.discordsrv.com for more up-to-date information.**
 ***  
 
 ### Table of Contents
