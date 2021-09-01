@@ -1,8 +1,8 @@
 ![DiscordSRV](https://lol.scarsz.me/AiKvTS/Logo-filled-stroke.png)  
 
 ***  
-**Note: 🏗 This wiki is under construction.**  
-**If any mistakes are found, if something isn't clear, or if you have suggestions for improvements, please ping `@granny` in the `#development` channel of our [Discord](https://discordsrv.com/discord) server.**  
+**Note: This wiki is outdated. Please refer to https://docs.discordsrv.com for more up-to-date information.**  
+ 
 ***
 
 # DiscordSRV
