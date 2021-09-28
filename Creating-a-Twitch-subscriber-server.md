@@ -1,5 +1,3 @@
 ***
-**Note: 🏗 This page has been abandoned.**  
-***  
-
-[linking.yml](linking)
+**Note: 🏗 This page has been abandoned. https://docs.discordsrv.com/**
+***
